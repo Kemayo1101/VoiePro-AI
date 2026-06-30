@@ -10,9 +10,9 @@ const router = Router();
 
 const PLAN_FEATURES: Record<string, string[]> = {
   free: ["top3"],
-  metiers: ["top10", "market", "salaires", "plan_action"],
-  formations: ["top10", "market", "salaires", "plan_action", "formations", "activites", "simulateur", "pdf"],
-  premium: ["top10", "market", "salaires", "plan_action", "formations", "activites", "simulateur", "pdf", "email", "compare", "history"],
+  metiers: ["top10", "pdf_metiers"],
+  formations: ["top10", "formations", "activites", "market_trends", "pdf_formations"],
+  premium: ["top10", "formations", "activites", "market_trends", "simulateur", "salaires", "pdf_premium", "email"],
 };
 
 router.post("/payments/checkout", async (req, res) => {
