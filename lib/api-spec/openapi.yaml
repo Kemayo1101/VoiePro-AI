@@ -1,22 +1,29 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: VoiePro AI API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
-    description: Health operations
+  - name: auth
+  - name: quiz
+  - name: results
+  - name: plans
+  - name: payments
+  - name: careers
+  - name: pdf
+  - name: email
+  - name: currency
+
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,13 +31,892 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /auth/profile:
+    get:
+      operationId: getProfile
+      tags: [auth]
+      summary: Get user profile
+      parameters:
+        - name: uid
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: User profile
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserProfile"
+        "404":
+          description: Not found
+    post:
+      operationId: upsertProfile
+      tags: [auth]
+      summary: Create or update user profile
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserProfileInput"
+      responses:
+        "200":
+          description: Upserted profile
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserProfile"
+
+  /quiz/questions:
+    get:
+      operationId: getQuestions
+      tags: [quiz]
+      summary: Get adaptive questions for quiz session
+      parameters:
+        - name: sessionId
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: mode
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [standard, intelligent, hybrid]
+        - name: answeredIds
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: scores
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Next questions batch
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuestionsResponse"
+
+  /quiz/session:
+    post:
+      operationId: createSession
+      tags: [quiz]
+      summary: Create a new quiz session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SessionInput"
+      responses:
+        "201":
+          description: Session created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuizSession"
+
+  /quiz/answer:
+    post:
+      operationId: submitAnswer
+      tags: [quiz]
+      summary: Submit an answer and get next question
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AnswerInput"
+      responses:
+        "200":
+          description: Answer recorded, next step returned
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AnswerResponse"
+
+  /quiz/analyze-text:
+    post:
+      operationId: analyzeText
+      tags: [quiz]
+      summary: Analyze free text for hybrid/free mode
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TextAnalysisInput"
+      responses:
+        "200":
+          description: Analysis result with follow-up questions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TextAnalysisResponse"
+
+  /results/{sessionId}:
+    get:
+      operationId: getResults
+      tags: [results]
+      summary: Get analysis results for a quiz session
+      parameters:
+        - name: sessionId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Career analysis results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AnalysisResults"
+
+  /results/history/{uid}:
+    get:
+      operationId: getUserHistory
+      tags: [results]
+      summary: Get user's test history
+      parameters:
+        - name: uid
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of past results
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HistoryItem"
+
+  /plans:
+    get:
+      operationId: getPlans
+      tags: [plans]
+      summary: Get all subscription plans with pricing by currency
+      parameters:
+        - name: currency
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: country
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Plans list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Plan"
+
+  /payments/checkout:
+    post:
+      operationId: createCheckout
+      tags: [payments]
+      summary: Create a simulated checkout session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CheckoutInput"
+      responses:
+        "200":
+          description: Checkout session created (simulated)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CheckoutSession"
+
+  /payments/confirm:
+    post:
+      operationId: confirmPayment
+      tags: [payments]
+      summary: Confirm a simulated payment and unlock plan
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/PaymentConfirmInput"
+      responses:
+        "200":
+          description: Payment confirmed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PaymentConfirmResult"
+
+  /payments/subscription/{uid}:
+    get:
+      operationId: getUserSubscription
+      tags: [payments]
+      summary: Get user's active subscription
+      parameters:
+        - name: uid
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: User subscription info
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserSubscription"
+
+  /careers:
+    get:
+      operationId: getCareers
+      tags: [careers]
+      summary: Get careers list
+      parameters:
+        - name: sector
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Careers list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Career"
+
+  /careers/{careerId}:
+    get:
+      operationId: getCareer
+      tags: [careers]
+      summary: Get career details including market trends and life simulator
+      parameters:
+        - name: careerId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Career details
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CareerDetail"
+
+  /careers/compare:
+    post:
+      operationId: compareCareers
+      tags: [careers]
+      summary: Compare multiple careers side by side
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CareerCompareInput"
+      responses:
+        "200":
+          description: Comparison data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CareerComparison"
+
+  /pdf/generate:
+    post:
+      operationId: generatePdf
+      tags: [pdf]
+      summary: Generate PDF report
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/PdfInput"
+      responses:
+        "200":
+          description: PDF URL
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PdfResult"
+
+  /email/send-report:
+    post:
+      operationId: sendReportEmail
+      tags: [email]
+      summary: Send report by email using Resend
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/EmailInput"
+      responses:
+        "200":
+          description: Email sent
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/EmailResult"
+
+  /currency/rates:
+    get:
+      operationId: getCurrencyRates
+      tags: [currency]
+      summary: Get pricing in user's local currency by country
+      parameters:
+        - name: country
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Currency info
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CurrencyInfo"
+
 components:
   schemas:
     HealthStatus:
       type: object
+      required: [status]
       properties:
         status:
           type: string
-      required:
-        - status
 
+    UserProfile:
+      type: object
+      required: [uid, email, name, createdAt]
+      properties:
+        uid:
+          type: string
+        email:
+          type: string
+        name:
+          type: string
+        country:
+          type: ["string", "null"]
+        currency:
+          type: ["string", "null"]
+        avatarUrl:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    UserProfileInput:
+      type: object
+      required: [uid, email, name]
+      properties:
+        uid:
+          type: string
+        email:
+          type: string
+        name:
+          type: string
+        country:
+          type: ["string", "null"]
+        currency:
+          type: ["string", "null"]
+        avatarUrl:
+          type: ["string", "null"]
+
+    QuizSession:
+      type: object
+      required: [id, mode, status, createdAt]
+      properties:
+        id:
+          type: string
+        uid:
+          type: ["string", "null"]
+        mode:
+          type: string
+        status:
+          type: string
+          enum: [in_progress, completed]
+        answeredCount:
+          type: integer
+        totalQuestions:
+          type: integer
+        createdAt:
+          type: string
+
+    SessionInput:
+      type: object
+      required: [mode]
+      properties:
+        uid:
+          type: ["string", "null"]
+        mode:
+          type: string
+          enum: [standard, intelligent, hybrid]
+        country:
+          type: ["string", "null"]
+
+    Question:
+      type: object
+      required: [id, texte, type, module]
+      properties:
+        id:
+          type: string
+        texte:
+          type: string
+        sous_texte:
+          type: ["string", "null"]
+        type:
+          type: string
+        module:
+          type: string
+        options:
+          type: ["array", "null"]
+          items:
+            type: object
+            properties:
+              valeur:
+                type: string
+              label:
+                type: string
+            required: [valeur, label]
+        scaleMin:
+          type: ["integer", "null"]
+        scaleMax:
+          type: ["integer", "null"]
+        scaleLabels:
+          type: ["array", "null"]
+          items:
+            type: string
+        maxChoices:
+          type: ["integer", "null"]
+        obligatoire:
+          type: boolean
+        progressPercent:
+          type: integer
+        questionNumber:
+          type: integer
+        totalQuestions:
+          type: integer
+
+    QuestionsResponse:
+      type: object
+      required: [question, isComplete, progress]
+      properties:
+        question:
+          $ref: "#/components/schemas/Question"
+        isComplete:
+          type: boolean
+        progress:
+          type: integer
+        sessionId:
+          type: ["string", "null"]
+
+    AnswerInput:
+      type: object
+      required: [sessionId, questionId, answer]
+      properties:
+        sessionId:
+          type: string
+        questionId:
+          type: string
+        answer:
+          type: string
+        uid:
+          type: ["string", "null"]
+
+    AnswerResponse:
+      type: object
+      required: [isComplete, progress]
+      properties:
+        isComplete:
+          type: boolean
+        progress:
+          type: integer
+        nextQuestion:
+          $ref: "#/components/schemas/Question"
+        sessionId:
+          type: string
+        resultId:
+          type: ["string", "null"]
+
+    TextAnalysisInput:
+      type: object
+      required: [text, sessionId]
+      properties:
+        text:
+          type: string
+        sessionId:
+          type: string
+        uid:
+          type: ["string", "null"]
+
+    TextAnalysisResponse:
+      type: object
+      required: [detectedTraits, followUpQuestions]
+      properties:
+        detectedTraits:
+          type: array
+          items:
+            type: string
+        followUpQuestions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Question"
+        sessionId:
+          type: string
+
+    CareerMatch:
+      type: object
+      required: [id, metier, secteur, score, compatibilite]
+      properties:
+        id:
+          type: string
+        metier:
+          type: string
+        secteur:
+          type: string
+        description:
+          type: ["string", "null"]
+        score:
+          type: integer
+        compatibilite:
+          type: string
+        tendance:
+          type: ["string", "null"]
+        salaireMoyen:
+          type: ["string", "null"]
+        tauxEmploi:
+          type: ["integer", "null"]
+
+    AnalysisResults:
+      type: object
+      required: [sessionId, topCareers, confidenceScore, profileSummary]
+      properties:
+        sessionId:
+          type: string
+        uid:
+          type: ["string", "null"]
+        topCareers:
+          type: array
+          items:
+            $ref: "#/components/schemas/CareerMatch"
+        confidenceScore:
+          type: integer
+        confidenceLabel:
+          type: string
+        profileSummary:
+          type: string
+        personalityTraits:
+          type: array
+          items:
+            type: string
+        recommendedFormations:
+          type: array
+          items:
+            type: string
+        recommendedActivities:
+          type: array
+          items:
+            type: string
+        unlockedPlan:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    HistoryItem:
+      type: object
+      required: [sessionId, createdAt, topCareers, confidenceScore]
+      properties:
+        sessionId:
+          type: string
+        createdAt:
+          type: string
+        mode:
+          type: string
+        topCareers:
+          type: array
+          items:
+            $ref: "#/components/schemas/CareerMatch"
+        confidenceScore:
+          type: integer
+        unlockedPlan:
+          type: ["string", "null"]
+
+    Plan:
+      type: object
+      required: [id, name, priceUsd, currency, priceLocal, features]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        description:
+          type: string
+        priceUsd:
+          type: number
+        currency:
+          type: string
+        priceLocal:
+          type: number
+        priceDisplay:
+          type: string
+        features:
+          type: array
+          items:
+            type: string
+        highlightedFeatures:
+          type: array
+          items:
+            type: string
+        isPopular:
+          type: boolean
+
+    CheckoutInput:
+      type: object
+      required: [uid, planId, sessionId]
+      properties:
+        uid:
+          type: string
+        planId:
+          type: string
+        sessionId:
+          type: ["string", "null"]
+        currency:
+          type: ["string", "null"]
+        country:
+          type: ["string", "null"]
+
+    CheckoutSession:
+      type: object
+      required: [checkoutId, planId, status, expiresAt]
+      properties:
+        checkoutId:
+          type: string
+        planId:
+          type: string
+        status:
+          type: string
+        priceDisplay:
+          type: string
+        expiresAt:
+          type: string
+
+    PaymentConfirmInput:
+      type: object
+      required: [checkoutId, uid]
+      properties:
+        checkoutId:
+          type: string
+        uid:
+          type: string
+        sessionId:
+          type: ["string", "null"]
+
+    PaymentConfirmResult:
+      type: object
+      required: [success, planId, unlockedFeatures]
+      properties:
+        success:
+          type: boolean
+        planId:
+          type: string
+        unlockedFeatures:
+          type: array
+          items:
+            type: string
+        message:
+          type: string
+
+    UserSubscription:
+      type: object
+      required: [uid, planId, status]
+      properties:
+        uid:
+          type: string
+        planId:
+          type: string
+        status:
+          type: string
+        purchasedAt:
+          type: ["string", "null"]
+        sessionIds:
+          type: array
+          items:
+            type: string
+
+    Career:
+      type: object
+      required: [id, metier, secteur]
+      properties:
+        id:
+          type: string
+        metier:
+          type: string
+        secteur:
+          type: string
+        description:
+          type: ["string", "null"]
+        tendance:
+          type: ["string", "null"]
+        tauxEmploi:
+          type: ["integer", "null"]
+        niveauEtudes:
+          type: ["string", "null"]
+        popularite:
+          type: ["integer", "null"]
+
+    CareerDetail:
+      type: object
+      required: [id, metier, secteur]
+      properties:
+        id:
+          type: string
+        metier:
+          type: string
+        secteur:
+          type: string
+        description:
+          type: ["string", "null"]
+        competencesRequises:
+          type: array
+          items:
+            type: string
+        softSkills:
+          type: array
+          items:
+            type: string
+        niveauEtudes:
+          type: ["string", "null"]
+        formationsRecommandees:
+          type: array
+          items:
+            type: string
+        tendance:
+          type: ["string", "null"]
+        tendanceGlobale:
+          type: object
+        tendanceMarche:
+          type: object
+        salairesByCountry:
+          type: object
+        simulateurVie:
+          type: object
+        planAction:
+          type: array
+          items:
+            type: object
+        statsEmploi:
+          type: object
+        scoreMarche:
+          type: ["integer", "null"]
+
+    CareerCompareInput:
+      type: object
+      required: [careerIds]
+      properties:
+        careerIds:
+          type: array
+          items:
+            type: string
+        country:
+          type: ["string", "null"]
+
+    CareerComparison:
+      type: object
+      required: [careers]
+      properties:
+        careers:
+          type: array
+          items:
+            $ref: "#/components/schemas/CareerDetail"
+
+    PdfInput:
+      type: object
+      required: [sessionId, uid, planId]
+      properties:
+        sessionId:
+          type: string
+        uid:
+          type: string
+        planId:
+          type: string
+        userName:
+          type: ["string", "null"]
+        country:
+          type: ["string", "null"]
+
+    PdfResult:
+      type: object
+      required: [url, fileName]
+      properties:
+        url:
+          type: string
+        fileName:
+          type: string
+
+    EmailInput:
+      type: object
+      required: [to, userName, sessionId, planId]
+      properties:
+        to:
+          type: string
+        userName:
+          type: string
+        sessionId:
+          type: string
+        planId:
+          type: string
+        pdfUrl:
+          type: ["string", "null"]
+
+    EmailResult:
+      type: object
+      required: [success]
+      properties:
+        success:
+          type: boolean
+        messageId:
+          type: ["string", "null"]
+
+    CurrencyInfo:
+      type: object
+      required: [country, currency, symbol, rate]
+      properties:
+        country:
+          type: string
+        currency:
+          type: string
+        symbol:
+          type: string
+        rate:
+          type: number
+        locale:
+          type: string

@@ -1,4 +1,4 @@
-modules = ["nodejs-24"]
+modules = ["nodejs-24", "python-3.11"]
 
 [deployment]
 router = "application"
@@ -18,3 +18,21 @@ expertMode = true
 [postMerge]
 path = "scripts/post-merge.sh"
 timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+FIREBASE_API_KEY = "AIzaSyDKuviqcx2_8rnG7nLym53m-t08szp-4NQ"
+FIREBASE_AUTH_DOMAIN = "careerdna-ai.firebaseapp.com"
+FIREBASE_PROJECT_ID = "careerdna-ai"
+FIREBASE_STORAGE_BUCKET = "careerdna-ai.firebasestorage.app"
+FIREBASE_MESSAGING_SENDER_ID = "596002687612"
+FIREBASE_APP_ID = "1:596002687612:web:98d26f20ebb6e8978f17f9"
+JEKO_SIMULATED = "true"
+VITE_FIREBASE_API_KEY = "AIzaSyDKuviqcx2_8rnG7nLym53m-t08szp-4NQ"
+VITE_FIREBASE_AUTH_DOMAIN = "careerdna-ai.firebaseapp.com"
+VITE_FIREBASE_PROJECT_ID = "careerdna-ai"
+VITE_FIREBASE_STORAGE_BUCKET = "careerdna-ai.firebasestorage.app"
+VITE_FIREBASE_MESSAGING_SENDER_ID = "596002687612"
+VITE_FIREBASE_APP_ID = "1:596002687612:web:98d26f20ebb6e8978f17f9"
+VITE_API_BASE_URL = "/api"

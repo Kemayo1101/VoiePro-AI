@@ -1,0 +1,4 @@
+- [VoiePro PDFKit bundling](voiepro-pdfkit.md) — pdfkit + fontkit + brotli must be external in build.mjs or @swc/helpers crash
+- [VoiePro Firebase config](voiepro-firebase.md) — Firebase frontend config is public; embed with fallbacks, no need for env vars
+- [VoiePro Express returns](voiepro-express-returns.md) — Express 5 + noImplicitReturns requires `res.json(); return;` not `return res.json()`
+- [VoiePro questions schema](voiepro-questions.md) — questions JSON uses `{modules:[{id,nom,questions:[]}]}`, not a flat array

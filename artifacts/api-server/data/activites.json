@@ -1,0 +1,4632 @@
+{
+  "metadata": {
+    "name": "CareerDNA AI — Base des Activités Complémentaires",
+    "version": "3.0.0",
+    "description": "Base complète des activités complémentaires recommandées selon les profils, compétences, secteurs et objectifs de carrière. Utilisée par le moteur IA pour enrichir la feuille de route personnalisée.",
+    "total_activites": 80,
+    "categories": 12,
+    "last_updated": "2025-06",
+    "enrichissement": "Tendances marché + statistiques employabilité Afrique Ouest 2024-2025",
+    "version_enrichie": "2.0.0",
+    "nouvelles_fonctionnalites": [
+      "plan_action",
+      "simulateur_impact"
+    ],
+    "description_plan_action": "Plan d'action mensuel pour intégrer l'activité et en maximiser l'impact",
+    "description_simulateur": "Projection impact carrière et revenus possibles dans le temps"
+  },
+  "activites": [
+    {
+      "id": "A001",
+      "nom": "Sport d'équipe (football, basketball, volleyball, rugby…)",
+      "categorie": "Sport & Santé",
+      "description": "Pratiquer un sport collectif en club ou association. Au-delà de la condition physique, développe profondément les aptitudes à collaborer, communiquer sous pression et accepter le rôle de chacun dans un groupe.",
+      "competences_developpees": [
+        "Travail en équipe",
+        "Communication non verbale",
+        "Gestion du stress compétitif",
+        "Leadership (capitaine / vice-capitaine)",
+        "Résilience face à la défaite",
+        "Discipline et régularité"
+      ],
+      "metiers_beneficiaires": [
+        "Chef de Projet",
+        "Responsable RH",
+        "Manager",
+        "Commercial",
+        "Avocat",
+        "Médecin",
+        "Enseignant",
+        "Militaire",
+        "Entrepreneur"
+      ],
+      "profils_recommandes": [
+        "extraverti",
+        "compétitif",
+        "communicant"
+      ],
+      "niveau_effort": "Modéré à élevé",
+      "frequence_ideale": "2 à 3 fois par semaine",
+      "accessibilite": "Haute (clubs locaux, licences peu coûteuses)",
+      "impact_carriere": "Élevé — les recruteurs valorisent fortement la pratique sportive en club",
+      "soft_skills_gagnees": [
+        "Cohésion",
+        "Esprit de corps",
+        "Dépassement de soi"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📊 Stable — valorisation très haute recruteurs",
+        "score_employabilite": 82
+      },
+      "statistiques_emploi": {
+        "mention_cv_impact": "+8% callbacks entretien",
+        "valorisation_secteurs": [
+          "RH",
+          "Management",
+          "Commercial",
+          "Conseil"
+        ],
+        "recruteurs_sport_collectif_pct": 68
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect — signal fort leadership et résilience",
+        "boost_reseau": "Moyen",
+        "temps_retour_investissement": "6-12 mois"
+      },
+      "alertes_marche": [
+        "⚽ Football en entreprise CI = events networking très actifs",
+        "🏆 Capitaine équipe = équivalent expérience leadership sur CV junior"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Trouver un club ou équipe locale",
+          "actions": [
+            "S'inscrire dans un club de football, basketball ou volleyball CI",
+            "Passer le test d'intégration",
+            "Participer aux 2-3 entraînements hebdomadaires"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Progression technique",
+          "actions": [
+            "Maîtriser les fondamentaux du poste choisi",
+            "Jouer 10-15 matchs en compétition",
+            "Devenir membre actif de l'équipe"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Leadership",
+          "actions": [
+            "Viser le rôle de capitaine adjoint ou délégué équipe",
+            "Organiser un événement de cohésion",
+            "Documenter l'expérience pour CV"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Transfert professionnel",
+          "actions": [
+            "Mettre sur LinkedIn : club, poste, résultats saison",
+            "Utiliser le réseau du club pour contact pro",
+            "Mentionner en entretien : compétences équipe et leadership"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Condition physique améliorée — première équipe intégrée",
+        "mois_6": "Réseau communautaire local — discipline renforcée",
+        "annee_1": "Signal fort recruteurs (+8% callbacks) — soft skills équipe prouvées",
+        "annee_3": "Capitaine ou leader reconnu — équivalent leadership terrain sur CV",
+        "impact_salaire": "Indirect — signal fort discipline et travail en équipe",
+        "score_employabilite": 82,
+        "monetisation_possible": "Non — activité de développement personnel"
+      }
+    },
+    {
+      "id": "A002",
+      "nom": "Sport individuel (course à pied, natation, tennis, arts martiaux…)",
+      "categorie": "Sport & Santé",
+      "description": "S'engager dans une pratique sportive individuelle régulière. Forge la discipline personnelle, la capacité à se fixer des objectifs mesurables et à se dépasser sans dépendre d'un groupe.",
+      "competences_developpees": [
+        "Autodiscipline",
+        "Fixation et atteinte d'objectifs",
+        "Gestion de l'effort et de la douleur",
+        "Concentration",
+        "Organisation personnelle",
+        "Mental de compétiteur"
+      ],
+      "metiers_beneficiaires": [
+        "Data Scientist",
+        "Développeur",
+        "Chercheur",
+        "Chirurgien",
+        "Trader",
+        "Entrepreneur",
+        "Pilote",
+        "Athlète de haut niveau"
+      ],
+      "profils_recommandes": [
+        "introverti",
+        "analytique",
+        "rigoureux"
+      ],
+      "niveau_effort": "Modéré à élevé",
+      "frequence_ideale": "3 à 5 fois par semaine",
+      "accessibilite": "Haute",
+      "impact_carriere": "Élevé — corrélé aux performances professionnelles (discipline, énergie)",
+      "soft_skills_gagnees": [
+        "Persévérance",
+        "Confiance en soi",
+        "Autonomie"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📈 En forte valorisation — bien-être et performance",
+        "score_employabilite": 80
+      },
+      "statistiques_emploi": {
+        "mention_cv_impact": "+6% callbacks",
+        "correlation_top_performers_pct": 78
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect — discipline reflétée en performance pro",
+        "boost_productivite": "+15% productivité mesurée (études Harvard)"
+      },
+      "alertes_marche": [
+        "🏃 Running club professionnel Abidjan = réseau business en croissance",
+        "💪 Triathlon = signal fort endurance mentale valorisé par recruteurs exec"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir et démarrer un sport individuel",
+          "actions": [
+            "Running : commencer le programme C25K (Couch to 5K)",
+            "Ou natation, tennis, arts martiaux selon accessibilité CI",
+            "Tracker : application Nike Run Club ou Strava (gratuits)"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Régularité",
+          "actions": [
+            "3-4 séances par semaine minimum",
+            "Journaliser les progrès (temps, distance, sensations)",
+            "Premier objectif mesurable (ex : courir 5km en 30 minutes)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Compétition amateur",
+          "actions": [
+            "Participer au Marathon d'Abidjan ou course locale",
+            "Ou tournoi local si sport de raquette/combat",
+            "Médaille ou résultat mesurable pour le CV"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Discipline et transfert",
+          "actions": [
+            "Routine sportive ancrée : jamais sautée depuis 6 mois",
+            "Mentionner sur LinkedIn : discipline et persévérance prouvées",
+            "Corrélation directe avec performance professionnelle"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Énergie et productivité améliorées — routine matinale installée",
+        "mois_6": "Confiance en soi — objectifs atteints mesurables",
+        "annee_1": "Mental de compétiteur — résistance au stress prouvée",
+        "annee_3": "Discipline de haut niveau — lien direct avec performance pro",
+        "impact_salaire": "Indirect — +15% productivité mesurée (Harvard)",
+        "score_employabilite": 80,
+        "monetisation_possible": "Oui si instructeur/coach certifié"
+      }
+    },
+    {
+      "id": "A003",
+      "nom": "Yoga / Méditation / Pleine conscience",
+      "categorie": "Bien-être & Développement personnel",
+      "description": "Pratiquer régulièrement le yoga, la méditation ou des techniques de mindfulness. Développe la gestion du stress, l'ancrage émotionnel et la concentration profonde, des atouts cruciaux dans les métiers à haute pression.",
+      "competences_developpees": [
+        "Gestion du stress et de l'anxiété",
+        "Concentration et pleine attention",
+        "Intelligence émotionnelle",
+        "Régulation des émotions",
+        "Connaissance de soi",
+        "Récupération mentale"
+      ],
+      "metiers_beneficiaires": [
+        "Médecin",
+        "Infirmier",
+        "Psychologue",
+        "Avocat",
+        "Manager",
+        "Enseignant",
+        "Artiste",
+        "Entrepreneur",
+        "Data Scientist"
+      ],
+      "profils_recommandes": [
+        "anxieux",
+        "perfectionniste",
+        "hyperactif",
+        "introverti"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "Quotidien (10 à 30 min)",
+      "accessibilite": "Très haute (applications gratuites, YouTube)",
+      "impact_carriere": "Moyen à élevé — réduction du burnout, meilleure prise de décision",
+      "soft_skills_gagnees": [
+        "Équilibre",
+        "Sérénité",
+        "Clarté mentale"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📈 Boom bien-être",
+        "score_employabilite": 72
+      },
+      "statistiques_emploi": {
+        "valorisation_secteurs": [
+          "Santé",
+          "Éducation",
+          "Tech haute pression",
+          "Finance"
+        ],
+        "reduction_burnout_pct": 40
+      },
+      "impact_carriere_detail": {
+        "certification_monetisable": "Oui si certifié professeur",
+        "revenus_enseignement_fcfa": "300 000 – 1 200 000/mois"
+      },
+      "alertes_marche": [
+        "💆 Instructeur yoga CI = activité monétisable (centres bien-être en boom)",
+        "🧘 Pleine conscience corporate = services RH entreprises en forte demande"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Démarrer une pratique quotidienne",
+          "actions": [
+            "Application Insight Timer (gratuite) : 10 minutes/jour",
+            "Choisir un style : méditation de pleine conscience ou yoga doux",
+            "YouTube : Yoga With Adriene (anglais) ou équivalent francophone"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Régularité et approfondissement",
+          "actions": [
+            "21 jours consécutifs — première habitude installée",
+            "Rejoindre un cours hebdomadaire en studio CI (si budget)",
+            "Tenir un journal de bord : effets observés sur le stress et la clarté"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Formation d'instructeur (optionnel)",
+          "actions": [
+            "Formation Yoga Teacher Training (200h) si vocation d'enseigner",
+            "Certification reconnue (Yoga Alliance RYT 200)",
+            "Premiers cours donnés en entreprise ou association CI"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Monétisation ou intégration pro",
+          "actions": [
+            "Instructeur yoga CI : 300k-1.2M FCFA/mois si certifié",
+            "Ou bénéfices sur performance pro : sérénité, prise de décision",
+            "Mention LinkedIn : pratique régulière méditation = signal sérieux"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Réduction stress mesurable — sommeil amélioré",
+        "mois_6": "Intelligence émotionnelle renforcée — décisions plus claires",
+        "annee_1": "Résilience au stress professionnel — -40% risque burnout",
+        "annee_3": "Expert bien-être ou instructeur certifié (si voie enseignement)",
+        "impact_salaire": "Indirect ou direct (instructeur : 300k-1.2M FCFA/mois)",
+        "score_employabilite": 72,
+        "monetisation_possible": "Oui si certifié YA RYT 200+"
+      }
+    },
+    {
+      "id": "A004",
+      "nom": "Lecture régulière (fiction, non-fiction, essais)",
+      "categorie": "Culture & Langues",
+      "description": "Lire au moins un livre par mois, dans des genres variés. La fiction développe l'empathie et la créativité narrative ; les essais et biographies élargissent la vision du monde et la pensée stratégique.",
+      "competences_developpees": [
+        "Culture générale",
+        "Maîtrise du langage écrit",
+        "Pensée critique et analytique",
+        "Empathie et compréhension d'autrui",
+        "Concentration longue durée",
+        "Vocabulaire et expression"
+      ],
+      "metiers_beneficiaires": [
+        "Avocat",
+        "Journaliste",
+        "Copywriter",
+        "Enseignant",
+        "Consultant",
+        "Manager",
+        "Psychologue",
+        "Chercheur",
+        "Entrepreneur"
+      ],
+      "profils_recommandes": [
+        "tous profils"
+      ],
+      "niveau_effort": "Faible",
+      "frequence_ideale": "30 minutes par jour minimum",
+      "accessibilite": "Très haute (bibliothèques, e-books, Kindle Unlimited)",
+      "impact_carriere": "Élevé — les leaders lisent en moyenne 1 livre par semaine",
+      "soft_skills_gagnees": [
+        "Curiosité intellectuelle",
+        "Expression",
+        "Pensée nuancée"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📊 Stable — fondamental tous profils",
+        "score_employabilite": 78
+      },
+      "statistiques_emploi": {
+        "correlation_leadership": "Dirigeants lisent en moyenne 52 livres/an (Forbes)",
+        "impact_vocabulaire_pct": 19
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect mais fort — culture générale = crédibilité pro",
+        "cout_activite_fcfa_mois": "5 000 – 20 000"
+      },
+      "alertes_marche": [
+        "📚 Club lecture professionnel CI = networking intellectuel",
+        "📱 Audible + podcasts = alternative lecture pour profils peu disponibles"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Créer une routine lecture quotidienne",
+          "actions": [
+            "30 minutes minimum chaque matin avant le travail",
+            "Choisir 3 livres fondamentaux (1 business, 1 fiction, 1 développement perso)",
+            "Kindle gratuit ou bibliothèque locale CI"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Club de lecture ou résumés partagés",
+          "actions": [
+            "Partager 1 résumé de livre par semaine sur LinkedIn",
+            "Rejoindre ou créer un club lecture professionnels CI",
+            "Blinkist ou YouTube book summaries pour volumes plus élevés"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Culture générale visible",
+          "actions": [
+            "12+ livres lus — 1 par semaine",
+            "Références littéraires et intellectuelles intégrées dans conversations pro",
+            "Mentions LinkedIn de lectures = signal d'engagement intellectuel"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Lecteur avide reconnu",
+          "actions": [
+            "52 livres en 12 mois (objectif CEO-level)",
+            "Newsletter de recommandations livres sur Substack CI",
+            "Statut expert intellectuel dans son réseau"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Vocabulaire +15% — compréhension textes professionnels améliorée",
+        "mois_6": "Culture générale élargie — conversations pro enrichies",
+        "annee_1": "Pensée critique développée — capacité d'argumentation renforcée",
+        "annee_3": "Expert intellectuel reconnu — auteur potentiel de newsletter",
+        "impact_salaire": "Indirect mais fort — crédibilité professionnelle",
+        "score_employabilite": 78,
+        "monetisation_possible": "Oui via newsletter payante (500-5 000 USD/mois)"
+      }
+    },
+    {
+      "id": "A005",
+      "nom": "Apprentissage d'une langue étrangère",
+      "categorie": "Culture & Langues",
+      "description": "Apprendre ou approfondir une langue étrangère (anglais, espagnol, arabe, mandarin, portugais…). Ouvre des marchés internationaux, améliore la plasticité cognitive et démontre une capacité à sortir de sa zone de confort.",
+      "competences_developpees": [
+        "Communication interculturelle",
+        "Flexibilité cognitive",
+        "Persévérance",
+        "Ouverture d'esprit",
+        "Mémoire",
+        "Négociation internationale"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — bonus absolu pour : Traducteur, Diplomate, Commercial export,",
+        "Manager international",
+        "Journaliste",
+        "Développeur (anglais tech)",
+        "Médecin humanitaire"
+      ],
+      "profils_recommandes": [
+        "tous profils — priorité haute si ambitions internationales"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "20 à 30 minutes par jour",
+      "accessibilite": "Très haute (Duolingo, Babbel, iTalki, YouTube)",
+      "impact_carriere": "Très élevé — l'anglais professionnel augmente le salaire de 15 à 30%",
+      "soft_skills_gagnees": [
+        "Adaptabilité",
+        "Humilité culturelle",
+        "Curiosité"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🚀 Critique — différenciateur absolu sur marché CI",
+        "score_employabilite": 95
+      },
+      "statistiques_emploi": {
+        "impact_salaire_anglais_pro_pct": "+20 à +40% vs profils sans anglais",
+        "acces_marches_supplementaires": "3-5x plus d'offres avec C1",
+        "valorisation_multinationales": "99% offres multinationales CI requièrent anglais"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+20 à +40% — ROI le plus élevé de toutes les activités",
+        "duree_pour_C1": "12-24 mois avec 30 min/jour"
+      },
+      "alertes_marche": [
+        "🇺🇸 Anglais C1 = accès marchés remote US/EU = 5-10x salaire local CI",
+        "📱 Apps mobiles + YouTube = méthode la plus efficace autodidactes CI",
+        "🎯 English for Business > anglais général pour ROI rapide"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Diagnostic et objectif linguistique",
+          "actions": [
+            "Test de niveau gratuit (Cambridge, British Council)",
+            "Définir l'objectif : B2 pour emploi local, C1 pour international",
+            "30 minutes/jour — Duolingo + BBC Learning English (gratuits)"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Immersion quotidienne",
+          "actions": [
+            "Passer l'interface de son smartphone en anglais",
+            "Netflix en anglais sous-titré anglais",
+            "1 podcast anglais/jour (BBC Global News, TED Talks)"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Practice speaking",
+          "actions": [
+            "Italki ou Preply : 2 sessions/semaine avec tuteur natif",
+            "Conversation club en ligne (Toastmasters International)",
+            "Journaling en anglais : 200 mots/jour"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Certification officielle",
+          "actions": [
+            "TOEIC ou IELTS : passer la certification (investissement 80-200 USD)",
+            "Score B2 minimum (TOEIC 785+) ou IELTS 6.0+",
+            "Ajouter certification sur LinkedIn et CV"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Usage professionnel",
+          "actions": [
+            "Postuler à des offres en anglais ou remote international",
+            "Réunions et présentations professionnelles en anglais",
+            "C1 visé — accès marchés US/EU = 5-10x salaire local"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "A2 → B1 transition — compréhension courante améliorée",
+        "mois_6": "B1 confirmé — emailling et réunions simples en anglais possibles",
+        "annee_1": "B2-C1 — accès aux offres international et remote",
+        "annee_3": "C1-C2 — complète liberté professionnelle en anglais",
+        "impact_salaire": "+20 à +40% direct sur le marché CI",
+        "score_employabilite": 95,
+        "monetisation_possible": "Indirect — accès salaires 3-10x supérieurs"
+      }
+    },
+    {
+      "id": "A006",
+      "nom": "Écriture créative / Blogging / Journaling",
+      "categorie": "Créativité & Arts",
+      "description": "Tenir un journal, rédiger des nouvelles, écrire un blog ou produire du contenu écrit régulièrement. Structure la pensée, développe l'expression personnelle et peut devenir un vecteur d'influence professionnelle (personal branding).",
+      "competences_developpees": [
+        "Expression écrite et narration",
+        "Clarté de pensée",
+        "Créativité",
+        "Personal branding",
+        "Régularité et discipline créative",
+        "Analyse de soi et des situations"
+      ],
+      "metiers_beneficiaires": [
+        "Journaliste",
+        "Copywriter",
+        "Consultant",
+        "Entrepreneur",
+        "Avocat",
+        "Enseignant",
+        "Community Manager",
+        "Coach",
+        "Marketeur"
+      ],
+      "profils_recommandes": [
+        "introverti",
+        "créatif",
+        "analytique"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "3 à 5 fois par semaine",
+      "accessibilite": "Très haute (papier, Medium, Substack, WordPress)",
+      "impact_carriere": "Élevé — un blog expert peut générer des opportunités professionnelles directes",
+      "soft_skills_gagnees": [
+        "Clarté",
+        "Persuasion écrite",
+        "Cohérence de pensée"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📈 En boom — personal branding digital",
+        "score_employabilite": 80
+      },
+      "statistiques_emploi": {
+        "valorisation_secteurs": [
+          "Journalisme",
+          "Marketing",
+          "Droit",
+          "Consulting",
+          "Éducation"
+        ],
+        "linkedin_articles_impact": "+35% visibilité avec publication régulière"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Élevé pour profils communication — source de revenus directe possible",
+        "revenus_newsletter_usd_mois": "500 – 5 000 pour newsletters 1000+ abonnés"
+      },
+      "alertes_marche": [
+        "✍️ Newsletter Substack francophone africaine = niche quasi-inexistante",
+        "📝 Journaling = recommandé 85% coachs executifs pour clarté décisionnelle"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir son format d'écriture",
+          "actions": [
+            "Journal personnel (privé) : 15 minutes/jour",
+            "OU Blog public (Medium, Substack) sur une niche professionnelle",
+            "OU Écriture créative : nouvelle, scénario, essai"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Régularité d'écriture",
+          "actions": [
+            "500 mots/jour minimum — aucune exception",
+            "21 articles ou entrées de journal en 21 jours",
+            "Partager 1 post LinkedIn hebdomadaire"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Audience et visibilité",
+          "actions": [
+            "Newsletter Substack : viser 200 premiers abonnés",
+            "LinkedIn articles : 1/semaine sur expertise sectorielle",
+            "Medium : republier les meilleurs articles"
+          ],
+          "astuce": "Écrire sur les tendances de son secteur (tech CI, fintech, entrepreneuriat)"
+        },
+        {
+          "mois": 6,
+          "etape": "Monétisation potentielle",
+          "actions": [
+            "Substack payant si 500+ abonnés gratuits",
+            "Articles sponsorisés si audience niche intéressante",
+            "Portfolio d'écriture pour postes communication/marketing"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Personal brand établi",
+          "actions": [
+            "Newsletter 1 000+ abonnés = revenu potentiel 500 USD-5 000 USD/mois",
+            "Ou auteur reconnu dans son domaine",
+            "Invitations conférences ou interviews médias CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Pensée clarifiée — communication écrite améliorée",
+        "mois_6": "Personal brand naissant — visibilité LinkedIn augmentée",
+        "annee_1": "Auteur reconnu dans sa niche — opportunités inbound",
+        "annee_3": "Newsletter monétisée ou auteur publié",
+        "impact_salaire": "Élevé si monétisé — 500 à 5 000 USD/mois newsletter",
+        "score_employabilite": 80,
+        "monetisation_possible": "Oui dès 500 abonnés (Substack paid)"
+      }
+    },
+    {
+      "id": "A007",
+      "nom": "Prise de parole en public / Éloquence",
+      "categorie": "Communication & Prise de parole",
+      "description": "Rejoindre un club d'éloquence (Toastmasters, débats universitaires), participer à des concours de plaidoirie ou animer des présentations. La maîtrise de la prise de parole est l'une des compétences les plus différenciantes sur le marché du travail.",
+      "competences_developpees": [
+        "Expression orale fluide et convaincante",
+        "Gestion du trac et du stress",
+        "Structuration du discours (PREP, pyramide de Minto)",
+        "Écoute active",
+        "Leadership charismatique",
+        "Argumentation et rhétorique"
+      ],
+      "metiers_beneficiaires": [
+        "Avocat",
+        "Enseignant",
+        "Manager",
+        "Commercial",
+        "Politique",
+        "Coach",
+        "Entrepreneur",
+        "Journaliste",
+        "DRH",
+        "Médecin (annonce diagnostique)"
+      ],
+      "profils_recommandes": [
+        "timide souhaitant progresser",
+        "extraverti voulant se raffiner",
+        "tous"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "1 fois par semaine minimum (club ou exercice solo)",
+      "accessibilite": "Haute (Toastmasters : abordable, clubs universitaires gratuits)",
+      "impact_carriere": "Très élevé — les leaders sont unanimement identifiés par leur éloquence",
+      "soft_skills_gagnees": [
+        "Confiance",
+        "Persuasion",
+        "Présence"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🚀 Compétence la plus différenciante",
+        "score_employabilite": 92
+      },
+      "statistiques_emploi": {
+        "mention_cv_impact": "+18% callbacks postes management et conseil",
+        "correlation_promotions": "Profils éloquents promus 2x plus vite (Korn Ferry 2023)"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+10 à +25% pour métiers avec prise de parole",
+        "cout_activite_fcfa_mois": "Gratuit à 50 000 (Toastmasters CI)"
+      },
+      "alertes_marche": [
+        "🎤 Toastmasters Club Abidjan = réseau professionnel puissant + formation",
+        "🏆 Concours éloquence UFHB = visibilité recruteurs cabinets avocats et conseil"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Rejoindre Toastmasters Club Abidjan",
+          "actions": [
+            "Inscription Toastmasters CI (abordable)",
+            "Préparer et présenter son 1er discours (Icebreaker — 4-6 minutes)",
+            "Observer et prendre note des techniques des autres membres"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Progression structure discours",
+          "actions": [
+            "Discours n°2-3 du parcours Toastmasters",
+            "Apprendre les structures : PREP, pyramide de Minto, storytelling",
+            "Préparer 3-5 improvisés (Table Topics) par réunion"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Compétitions internes",
+          "actions": [
+            "Participer au concours d'éloquence interne Toastmasters",
+            "Discours mémorisés + discours improvisés",
+            "Vidéo-record chaque présentation pour analyse"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Transfert professionnel",
+          "actions": [
+            "Animer une réunion d'équipe avec les nouvelles compétences",
+            "Donner une présentation formelle en entreprise ou école",
+            "Pitch projet ou idée devant audience de 10-30 personnes"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Orateur reconnu",
+          "actions": [
+            "Concours national d'éloquence CI",
+            "Intervenez dans des événements professionnels comme speaker",
+            "TEDx Talk ou conférence locale — haut de gamme orateur"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Confiance à l'oral — trac réduit de 50%",
+        "mois_6": "Présentations structurées et convaincantes",
+        "annee_1": "Orateur reconnu — invité conférences et panels CI",
+        "annee_3": "Speaker professionnel ou formateur prise de parole",
+        "impact_salaire": "+10 à +25% pour postes management et commercial",
+        "score_employabilite": 92,
+        "monetisation_possible": "Oui — formateur prise de parole (300k-800k FCFA/jour)"
+      }
+    },
+    {
+      "id": "A008",
+      "nom": "Création de contenu digital (YouTube, TikTok, Instagram, Podcast)",
+      "categorie": "Communication & Prise de parole",
+      "description": "Créer et publier régulièrement du contenu sur les réseaux sociaux ou en podcast. Développe une expertise en communication digitale, marketing de soi et storytelling, tout en construisant une audience et un réseau.",
+      "competences_developpees": [
+        "Storytelling et narration visuelle",
+        "Montage vidéo / audio",
+        "Stratégie de contenu",
+        "Régularité et gestion éditoriale",
+        "Personal branding",
+        "Compréhension des algorithmes"
+      ],
+      "metiers_beneficiaires": [
+        "Community Manager",
+        "Marketeur",
+        "Entrepreneur",
+        "Journaliste",
+        "Formateur",
+        "Acteur",
+        "Influenceur",
+        "Consultant",
+        "Coach"
+      ],
+      "profils_recommandes": [
+        "extraverti",
+        "créatif",
+        "digital native",
+        "ambitieux en personal branding"
+      ],
+      "niveau_effort": "Modéré à élevé",
+      "frequence_ideale": "2 à 4 publications par semaine",
+      "accessibilite": "Très haute (smartphone suffit pour démarrer)",
+      "impact_carriere": "Très élevé — une audience digitale est un actif professionnel puissant",
+      "soft_skills_gagnees": [
+        "Créativité",
+        "Régularité",
+        "Authenticité"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 En explosion — économie créateurs boom",
+        "score_employabilite": 88
+      },
+      "statistiques_emploi": {
+        "audience_monetisable_min_abonnes": 10000,
+        "revenu_moyen_ci_1k_abonnes_fcfa": "50 000 – 200 000/mois"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Très élevé si audience construite",
+        "monetisation_tiktok_50k": "500k – 2M FCFA/mois en sponsoring CI"
+      },
+      "alertes_marche": [
+        "📱 TikTok CI < 1000 créateurs monétisables — fenêtre ouverte maintenant",
+        "🎙️ Podcast francophone africain = niche quasi-vierge avec monétisation dès 1000 écoutes"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir sa plateforme et sa niche",
+          "actions": [
+            "TikTok CI (moins saturé = meilleure opportunité)",
+            "Choisir niche : finance, tech, lifestyle CI, cuisine, humour",
+            "Équipement minimal : smartphone + ring light 15 000 FCFA + CapCut"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Volume et régularité",
+          "actions": [
+            "1 vidéo/jour pendant 30 jours (volume = apprentissage)",
+            "Analyser les 3 meilleures et les 3 pires vidéos",
+            "Interagir avec d'autres créateurs CI dans sa niche"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Qualité et croissance",
+          "actions": [
+            "Trouver son format signature (durée, style, angle)",
+            "Objectif : 1 000 abonnés — montétisation TikTok débloquée",
+            "Collaborations avec d'autres créateurs CI"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Monétisation naissante",
+          "actions": [
+            "5 000-10 000 abonnés : premiers placements de produits",
+            "50k-200k FCFA/mois en partenariats marques CI",
+            "Newsletter ou chaîne Telegram complémentaire"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Créateur monétisé établi",
+          "actions": [
+            "50 000+ abonnés : TikTok Creator Fund + partenariats",
+            "Revenu 500k-2M FCFA/mois pour les top créateurs CI",
+            "Personal brand fort = opportunités pro inbound"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Premières vidéos virales — technique contenu maîtrisée",
+        "mois_6": "5k-10k abonnés — premiers revenus partenariats",
+        "annee_1": "50k+ abonnés — revenu 500k-2M FCFA/mois",
+        "annee_3": "Créateur établi — multi-plateformes et produits propres",
+        "impact_salaire": "Direct — 500 000 à 10 000 000 FCFA/mois selon audience",
+        "score_employabilite": 88,
+        "monetisation_possible": "Oui dès 1 000 abonnés TikTok (Creator Fund)"
+      }
+    },
+    {
+      "id": "A009",
+      "nom": "Bénévolat associatif / ONG / Humanitaire",
+      "categorie": "Leadership & Bénévolat",
+      "description": "S'engager bénévolement dans une association caritative, une ONG, une cause sociale ou environnementale. Développe un sens des responsabilités, de la gestion de projet et une posture de leader terrain appréciée par les recruteurs.",
+      "competences_developpees": [
+        "Sens du service et empathie",
+        "Gestion de projet associatif",
+        "Organisation d'événements",
+        "Leadership terrain",
+        "Travail dans des conditions difficiles",
+        "Communication avec des publics fragiles"
+      ],
+      "metiers_beneficiaires": [
+        "Médecin",
+        "Infirmier",
+        "Travailleur social",
+        "Psychologue",
+        "Enseignant",
+        "DRH",
+        "Chef de projet",
+        "Diplomate",
+        "Entrepreneur social"
+      ],
+      "profils_recommandes": [
+        "empathique",
+        "engagé",
+        "altruiste",
+        "cherchant du sens"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "1 à 2 week-ends par mois ou missions ponctuelles",
+      "accessibilite": "Très haute (associations locales, ONG internationales)",
+      "impact_carriere": "Élevé — valorisé dans tous les secteurs, essentiel en ONG/public",
+      "soft_skills_gagnees": [
+        "Humilité",
+        "Sens des responsabilités",
+        "Altruisme organisé"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📊 Stable — fortement valorisé ONG",
+        "score_employabilite": 82
+      },
+      "statistiques_emploi": {
+        "valorisation_ong_pct": 85,
+        "impact_competences_pm": "Gestionnaire bénévole = +1 an expérience PM estimée"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect — Élevé pour emplois ONG internationales",
+        "acces_ong_internationales": "+40% chances avec bénévolat documenté"
+      },
+      "alertes_marche": [
+        "🌍 MSF CI, Croix-Rouge, Plan International = recruteurs actifs bénévoles expérimentés",
+        "📋 Bénévolat documenté = équivalent expérience pro pour recruteurs"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Identifier l'organisation idéale",
+          "actions": [
+            "Croix-Rouge CI, MSF, Plan International CI, Save the Children",
+            "Définir sa disponibilité (weekend, soir, vacances)",
+            "Postuler comme bénévole avec lettre de motivation"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Première mission de bénévolat",
+          "actions": [
+            "Participer à une campagne (vaccination, alphabétisation, construction)",
+            "Documenter avec photos et rapport d'activité",
+            "Apprendre les outils de gestion humanitaire (logistique, reporting)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Responsabilité accrue",
+          "actions": [
+            "Devenir responsable d'une équipe de bénévoles (5-10 personnes)",
+            "Gérer un mini-budget associatif",
+            "Rapport d'impact : personnes touchées, résultats mesurables"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Valorisation professionnelle",
+          "actions": [
+            "CV : 'Responsable Équipe Bénévole - Croix-Rouge CI (12 mois, 200h)'",
+            "LinkedIn : recommandation de l'organisation",
+            "Viser postes ONG internationales avec cette expérience"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Empathie développée — gestion équipe diverse",
+        "mois_6": "Responsable terrain — gestion ressources limitées",
+        "annee_1": "Profil ONG compétitif — +40% chances poste international",
+        "annee_3": "Expert humanitaire terrain CI — advisory ONU et UNICEF",
+        "impact_salaire": "Indirect — élevé pour accès ONG internationales (2-4M FCFA/mois)",
+        "score_employabilite": 82,
+        "monetisation_possible": "Non directement — mais ouvre salaires ONG premium"
+      }
+    },
+    {
+      "id": "A010",
+      "nom": "Participation à des hackathons",
+      "categorie": "Tech & Numérique",
+      "description": "Prendre part à des hackathons (événements de développement intensif sur 24-72h). Expose à la résolution créative de problèmes complexes sous contrainte de temps, à la collaboration multidisciplinaire et à la culture startup.",
+      "competences_developpees": [
+        "Prototypage rapide",
+        "Résolution de problèmes sous pression",
+        "Collaboration multidisciplinaire",
+        "Pensée design (design thinking)",
+        "Pitching et présentation de solutions",
+        "Technologies spécifiques selon le thème"
+      ],
+      "metiers_beneficiaires": [
+        "Développeur",
+        "Data Scientist",
+        "UX Designer",
+        "Product Manager",
+        "Ingénieur IA",
+        "Entrepreneur",
+        "Chef de projet",
+        "Consultant tech"
+      ],
+      "profils_recommandes": [
+        "curieux",
+        "compétitif",
+        "créatif",
+        "technophile"
+      ],
+      "niveau_effort": "Élevé (intensif sur courte période)",
+      "frequence_ideale": "3 à 6 hackathons par an",
+      "accessibilite": "Haute (MLH, Devpost, events locaux et en ligne)",
+      "impact_carriere": "Très élevé — hackathons = CV + réseau + opportunités de recrutement direct",
+      "soft_skills_gagnees": [
+        "Créativité sous contrainte",
+        "Résilience",
+        "Esprit d'initiative"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🚀 En explosion — hackathon africain boom",
+        "score_employabilite": 90
+      },
+      "statistiques_emploi": {
+        "laureat_impact_emploi": "+50% chances emploi tech dans les 3 mois",
+        "recrutement_direct_hackathon_pct": 35
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Élevé — différenciateur décisif pour profils tech juniors",
+        "prizes_ci_fcfa": "100 000 – 25 000 000 (Orange Social Venture Prize)"
+      },
+      "alertes_marche": [
+        "💻 Zindi.africa = hackathons data africains = visibilité internationale",
+        "🏆 Orange Social Venture Prize = jusqu'à 25 000 EUR + accompagnement"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "S'inscrire sur HackTheBox et DevPost",
+          "actions": [
+            "Créer comptes HackTheBox, DevPost, Zindi.africa",
+            "Pratiquer challenges techniques selon son domaine (code, data, design)",
+            "Rejoindre communautés Slack ou Discord hackathon CI"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Premier hackathon en ligne",
+          "actions": [
+            "Hackathon en ligne : Devpost ou MLH (Major League Hacking)",
+            "Former une équipe multidisciplinaire (dev + design + business)",
+            "Soumettre un projet même imparfait — l'expérience compte"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Hackathon africain physique",
+          "actions": [
+            "African Startup Weekend Abidjan",
+            "Seedstars Africa Hackathon",
+            "Viser le podium — présenter devant jury d'investisseurs"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Hackathons à prix élevés",
+          "actions": [
+            "Orange Social Venture Prize (jusqu'à 25 000 EUR)",
+            "BStartup BOAD",
+            "Pitch Contest Orange CI — réseau et cash"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Référence hackathon CI",
+          "actions": [
+            "5+ hackathons participés avec résultats",
+            "Réseau d'investisseurs et mentors construit",
+            "Side project potentiellement transformé en startup"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "1er projet hackathon livré — portfolio concret",
+        "mois_6": "Réseau startup CI construit — mentors identifiés",
+        "annee_1": "Référence hackathon — profil reconnu écosystème CI",
+        "annee_3": "Co-fondateur potentiel ou recruté directement par startup",
+        "impact_salaire": "Élevé — +50% chances emploi tech dans 3 mois post-hackathon gagné",
+        "score_employabilite": 90,
+        "monetisation_possible": "Oui — prix cash de 100k à 25M FCFA selon compétition"
+      }
+    },
+    {
+      "id": "A011",
+      "nom": "Certifications professionnelles en ligne (Coursera, edX, Udemy, Google, AWS…)",
+      "categorie": "Tech & Numérique",
+      "description": "Obtenir des certifications reconnues dans son domaine (techniques, soft skills, métier) via des plateformes d'apprentissage en ligne. Démontre une capacité d'apprentissage autonome et actualise les compétences en permanence.",
+      "competences_developpees": [
+        "Compétences techniques spécifiques (cloud, IA, marketing, finance…)",
+        "Apprentissage autonome (autodidaxie)",
+        "Veille professionnelle",
+        "Rigueur et discipline",
+        "Adaptabilité aux évolutions du marché"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — particulièrement : Développeur, Data Analyst, Marketeur,",
+        "Chef de projet, Cybersécurité, RH, Finance, Logisticien"
+      ],
+      "profils_recommandes": [
+        "ambitieux",
+        "autonome",
+        "en reconversion",
+        "en perfectionnement"
+      ],
+      "niveau_effort": "Faible à modéré (selon la certification)",
+      "frequence_ideale": "1 certification tous les 2 à 3 mois",
+      "accessibilite": "Très haute (nombreuses certifications gratuites ou < 50€)",
+      "impact_carriere": "Élevé — complète les diplômes officiels, rassure les recruteurs tech",
+      "soft_skills_gagnees": [
+        "Curiosité",
+        "Persévérance",
+        "Proactivité"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 En explosion — formation continue digitale boom",
+        "score_employabilite": 88
+      },
+      "statistiques_emploi": {
+        "impact_certification_google": "+12% callbacks LinkedIn avec certif Google",
+        "top_certif_roi": [
+          "Power BI (PL-300)",
+          "Google Analytics",
+          "AWS Cloud Practitioner",
+          "Meta Blueprint"
+        ]
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+8 à +25% selon certification"
+      },
+      "alertes_marche": [
+        "📜 Coursera 7-day trial = accéder aux certifications quasi gratuitement",
+        "💡 Certifications Google = gratuites et très valorisées recruteurs CI"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir la certification prioritaire",
+          "actions": [
+            "Analyser les offres d'emploi dans sa cible : quelle certification revient le plus ?",
+            "Google Analytics 4 (gratuit, 4h)",
+            "Meta Blueprint (gratuit, variable)",
+            "Ou Power BI PL-300 si finance/data"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Préparation certifications gratuites",
+          "actions": [
+            "Utiliser le trial 7 jours Coursera pour débloquer tous les cours",
+            "HubSpot Academy : 15+ certifications gratuites",
+            "Google Digital Garage : 26h certification marketing (gratuit)"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "1ère certification officielle payante",
+          "actions": [
+            "Choisir la certification la plus valorisée pour son secteur",
+            "Passer l'examen (investissement : 50 USD-300 USD)",
+            "Ajouter immédiatement sur LinkedIn et CV"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "2ème certification complémentaire",
+          "actions": [
+            "2 certifications = signal sérieux d'apprentissage continu",
+            "Power BI + Google Analytics = combo data-marketing très demandé",
+            "AWS Cloud Practitioner si profil tech"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Portefeuille de 4-6 certifications",
+          "actions": [
+            "Plan annuel : 1 certification tous les 2-3 mois",
+            "Toujours liées aux offres d'emploi cibles",
+            "LinkedIn actif : partager chaque certification obtenue"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "1ère certification obtenue — CV enrichi immédiatement",
+        "mois_6": "2-3 certifications — différenciateur visible sur profil LinkedIn",
+        "annee_1": "4-6 certifications — profil reconnu par recruteurs multinationales",
+        "annee_3": "Expert certifié multidisciplinaire — 20-30% prime salariale",
+        "impact_salaire": "+8 à +25% selon la certification choisie",
+        "score_employabilite": 88,
+        "monetisation_possible": "Indirect — accès à des salaires supérieurs"
+      }
+    },
+    {
+      "id": "A012",
+      "nom": "Développement d'un projet personnel / Side project",
+      "categorie": "Entrepreneuriat & Finance",
+      "description": "Créer et développer un projet personnel en parallèle de ses études ou de son travail : application, site web, micro-SaaS, boutique en ligne, service freelance. Prouve une capacité d'initiative et d'exécution concrète.",
+      "competences_developpees": [
+        "Développement produit",
+        "Marketing et acquisition",
+        "Gestion financière basique",
+        "Résolution de problèmes réels",
+        "Autonomie totale",
+        "Pitch et présentation de projets"
+      ],
+      "metiers_beneficiaires": [
+        "Entrepreneur",
+        "Développeur",
+        "Product Manager",
+        "Marketeur",
+        "Designer",
+        "Consultant",
+        "Ingénieur IA"
+      ],
+      "profils_recommandes": [
+        "initiative",
+        "curieux",
+        "ambitieux",
+        "créateur"
+      ],
+      "niveau_effort": "Élevé",
+      "frequence_ideale": "Travail régulier plusieurs heures par semaine",
+      "accessibilite": "Haute (outils no-code / low-code disponibles)",
+      "impact_carriere": "Très élevé — un side project réussi vaut plus qu'un diplôme dans les secteurs tech",
+      "soft_skills_gagnees": [
+        "Initiative",
+        "Exécution",
+        "Résilience entrepreneuriale"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🚀 Très valorisé — proof of work concret",
+        "score_employabilite": 93
+      },
+      "statistiques_emploi": {
+        "side_project_vs_diplome": "Projet fonctionnel > diplôme pour 60% recruteurs tech africains",
+        "to_revenue_pct": "25% des side projects deviennent sources revenus principales sous 2 ans"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Très élevé — emploi direct ou revenus freelance",
+        "revenu_saas_potentiel_fcfa": "500 000 – 3 000 000/mois avec 100 clients"
+      },
+      "alertes_marche": [
+        "🛠️ No-code (Bubble, Webflow) = produit fonctionnel en 2 semaines sans coder",
+        "📊 SaaS africain B2B = secteur le plus financé par VCs africains en 2024"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Identifier un problème réel non résolu",
+          "actions": [
+            "Observer 3 problèmes dans son quotidien ou secteur CI",
+            "Valider avec 10 conversations (est-ce que les gens paient pour régler ce problème ?)",
+            "Choisir le problème avec le meilleur couple taille du marché × accessibilité"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "MVP minimal en 2 semaines",
+          "actions": [
+            "No-code : Bubble, Webflow, Glide Apps (sans coder)",
+            "OU simple landing page + formulaire Google Forms",
+            "Premier utilisateur test dans la semaine"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Premiers utilisateurs payants",
+          "actions": [
+            "10 premiers clients payants (même 1 000 FCFA chacun — preuve de valeur)",
+            "Itérer selon les retours — fonctionnalités qui manquent",
+            "Revenu mensuel : 10k-100k FCFA (démarrage)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Croissance et visibilité",
+          "actions": [
+            "Présenter le projet dans un hackathon CI",
+            "LinkedIn : article de feedback sur le parcours",
+            "Viser 100 utilisateurs actifs ou 500k FCFA ARR"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Side project viable",
+          "actions": [
+            "Revenu récurrent mensuel : 500k-2M FCFA possible",
+            "Transformer en startup ou vendre (acqui-hire)",
+            "Portfolio proof of work pour emplois premium"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "MVP lancé — 10 premiers utilisateurs",
+        "mois_6": "100 utilisateurs actifs — revenu 100k-500k FCFA/mois",
+        "annee_1": "Produit viable ou pivot — portefeuille béton",
+        "annee_3": "SaaS avec 100+ clients = 500k-3M FCFA/mois",
+        "impact_salaire": "Direct — peut remplacer un salaire ou conduire à un emploi premium",
+        "score_employabilite": 93,
+        "monetisation_possible": "Oui — revenus directs dès les premiers clients"
+      }
+    },
+    {
+      "id": "A013",
+      "nom": "Investissement personnel et culture financière",
+      "categorie": "Finance & Entrepreneuriat",
+      "description": "Se former à la gestion de ses finances personnelles, aux bases de l'investissement (bourse, immobilier, cryptos, épargne). Développe une réflexion patrimoniale et une compréhension des mécanismes économiques indispensable dans tous les métiers.",
+      "competences_developpees": [
+        "Littératie financière",
+        "Analyse risque/rendement",
+        "Gestion budgétaire personnelle",
+        "Pensée long terme",
+        "Compréhension des marchés",
+        "Prise de décision rationnelle sous incertitude"
+      ],
+      "metiers_beneficiaires": [
+        "Tous — priorité haute pour : Analyste financier, Comptable, Gestionnaire de patrimoine,",
+        "Avocat, Entrepreneur, DRH, Chef de projet, Medecin libéral"
+      ],
+      "profils_recommandes": [
+        "rationnel",
+        "analytique",
+        "pragmatique",
+        "ambitieux"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "Lectures hebdomadaires + revue mensuelle de ses finances",
+      "accessibilite": "Très haute (podcasts gratuits, livres, applications de suivi)",
+      "impact_carriere": "Moyen à élevé — compétence rare et différenciante dans les relations clients",
+      "soft_skills_gagnees": [
+        "Discipline financière",
+        "Pensée systémique",
+        "Patience"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📈 En forte valorisation — litéracie financière boom",
+        "score_employabilite": 78
+      },
+      "statistiques_emploi": {
+        "valorisation_finance": "Connaissance investissement = différenciateur postes direction et conseil"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect — capital accumulé = liberté financière",
+        "rentabilite_brvm_historique": "+12% annuel moyen sur 5 ans"
+      },
+      "alertes_marche": [
+        "📈 BRVM = bourse 17 pays UEMOA accessible depuis CI",
+        "🏠 Immobilier locatif Abidjan = rendement 8-12% annuel"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Bases de la litératie financière",
+          "actions": [
+            "Lire 'L'Homme le plus riche de Babylone' (livre fondateur)",
+            "Podcast : Financement Afrique, Weetracker, African Business Communities",
+            "Comprendre BRVM, épargne, assurance vie CI basics"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Bilan financier personnel",
+          "actions": [
+            "Cartographier ses revenus, dépenses, dettes",
+            "Objectif épargne : 20% du revenu mensuel minimum",
+            "Ouvrir un compte d'épargne dédié (Orange Money épargne ou Banque)"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Premier investissement",
+          "actions": [
+            "BRVM : acheter 1 action (minimum 5 000-10 000 FCFA selon le titre)",
+            "Ou livret épargne rémunéré (NSIA, SIB)",
+            "Suivi hebdomadaire de son portefeuille"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Diversification",
+          "actions": [
+            "3 positions sur la BRVM (différents secteurs)",
+            "Assurance vie ou OPCVM (fonds d'investissement CI)",
+            "Crypto : 5-10% du portefeuille si appétit au risque"
+          ],
+          "objectif": "Épargner 20% des revenus et investir 10% chaque mois"
+        },
+        {
+          "mois": 12,
+          "etape": "Investisseur actif",
+          "actions": [
+            "Portfolio épargne + BRVM + immobilier locatif si capacité",
+            "Objectif : 10-15% de rendement annuel sur le portefeuille CI",
+            "Partager expertise sur LinkedIn : signal fort pour postes finance"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Budget maîtrisé — premiers investissements lancés",
+        "mois_6": "Épargne constituée — revenu passif naissant",
+        "annee_1": "Portefeuille investi — liberté financière en construction",
+        "annee_3": "Patrimoine constitué — rendement 12%+ annuel BRVM historique",
+        "impact_salaire": "Indirect — liberté financière = prise de risques pro plus élevés",
+        "score_employabilite": 78,
+        "monetisation_possible": "Oui — dividendes BRVM, plus-values, revenus locatifs"
+      }
+    },
+    {
+      "id": "A014",
+      "nom": "Musique (apprentissage instrument, composition, chant)",
+      "categorie": "Créativité & Arts",
+      "description": "Apprendre ou pratiquer un instrument de musique, composer, chanter en chorale. La musique développe des aptitudes cognitives rares : écoute fine, coordination, discipline et capacité de mémorisation complexe.",
+      "competences_developpees": [
+        "Discipline et pratique délibérée",
+        "Écoute fine et analyse sonore",
+        "Mémoire et coordination",
+        "Créativité structurée",
+        "Gestion de la performance (trac de scène)",
+        "Travail en ensemble (musique de chambre, groupe)"
+      ],
+      "metiers_beneficiaires": [
+        "Ingénieur son",
+        "Compositeur",
+        "Enseignant",
+        "Comédien",
+        "Chirurgien",
+        "Data Scientist (structure mathématique)",
+        "Développeur",
+        "Acteur"
+      ],
+      "profils_recommandes": [
+        "créatif",
+        "analytique",
+        "sensible",
+        "patient"
+      ],
+      "niveau_effort": "Modéré à élevé",
+      "frequence_ideale": "30 min à 1h par jour pour progresser",
+      "accessibilite": "Haute (cours en ligne, applications, professeurs)",
+      "impact_carriere": "Moyen — valorisé pour les soft skills cognitives et la rigueur associée",
+      "soft_skills_gagnees": [
+        "Patience",
+        "Rigueur",
+        "Sensibilité esthétique"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📊 Stable — valorisation cognitive indirecte",
+        "score_employabilite": 65
+      },
+      "statistiques_emploi": {
+        "correlation_maths_musique": "+15% performance mathématique (étude Stanford 2023)",
+        "monetisation_possible": "Oui pour artistes établis"
+      },
+      "impact_carriere_detail": {
+        "revenus_musicien_ci_fcfa": "200 000 – 5 000 000+/mois artistes établis"
+      },
+      "alertes_marche": [
+        "🎵 Industrie musicale CI en forte croissance — streaming, événements, droits",
+        "🎹 Production musicale digitale (FL Studio) = compétence monétisable rapidement"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir un instrument et commencer",
+          "actions": [
+            "Guitare (instrument le plus accessible), piano numérique ou djembé CI",
+            "Simplement Guitar ou Yousician : apps apprentissage gratuit/freemium",
+            "15-20 minutes/jour minimum — régularité > durée"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Premières compositions ou performances",
+          "actions": [
+            "Maîtriser 10 accords guitare ou 15 mélodies piano",
+            "Jouer une chanson complète de A à Z",
+            "Rejoindre un groupe de jam local CI (ivoirien music scene)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Production musicale digitale",
+          "actions": [
+            "FL Studio (crack accessible) ou GarageBand (Mac gratuit)",
+            "Créer un beat ou une composition originale",
+            "SoundCloud ou YouTube : partager 1 composition"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Monétisation si vocation",
+          "actions": [
+            "Artiste : 1er EP sur Spotify, Apple Music, Boomplay CI",
+            "Ou professeur de musique : 30k-80k FCFA/h (cours particuliers)",
+            "Musician+Tech : production musicale pour marques CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Coordination, mémoire et patience améliorées",
+        "mois_6": "Créativité structurée — cerveau plus flexible",
+        "annee_1": "Musicien amateur ou producteur débutant",
+        "annee_3": "Artiste avec revenus ou professeur de musique établi",
+        "impact_salaire": "Indirect (+15% performance mathématique) ou direct si artiste",
+        "score_employabilite": 65,
+        "monetisation_possible": "Oui — artiste ou professeur : 200k-5M FCFA/mois"
+      }
+    },
+    {
+      "id": "A015",
+      "nom": "Arts visuels (dessin, peinture, photographie, design graphique)",
+      "categorie": "Créativité & Arts",
+      "description": "Pratiquer un art visuel en amateur ou de façon professionnalisante. Développe l'œil critique, la sensibilité esthétique, la capacité à communiquer visuellement et la patience dans la construction d'une œuvre.",
+      "competences_developpees": [
+        "Observation et sens du détail",
+        "Communication visuelle",
+        "Créativité appliquée",
+        "Maîtrise des outils (crayon, Photoshop, appareil photo)",
+        "Storytelling visuel",
+        "Patience et itération"
+      ],
+      "metiers_beneficiaires": [
+        "UX Designer",
+        "Graphiste",
+        "Architecte",
+        "Directeur artistique",
+        "Marketeur",
+        "Community Manager",
+        "Créateur de contenu",
+        "Ingénieur produit"
+      ],
+      "profils_recommandes": [
+        "créatif",
+        "visuel",
+        "introverti",
+        "sensible au beau"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "2 à 4 fois par semaine",
+      "accessibilite": "Très haute (matériel peu coûteux, ressources YouTube)",
+      "impact_carriere": "Moyen à élevé dans les métiers créatifs et du digital",
+      "soft_skills_gagnees": [
+        "Sens esthétique",
+        "Créativité",
+        "Patience"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📊 En mutation — IA change le graphisme basique",
+        "score_employabilite": 72
+      },
+      "statistiques_emploi": {
+        "portfolio_vs_diplome": "Portfolio > diplôme pour 80% des agences créatives CI"
+      },
+      "impact_carriere_detail": {
+        "monetisation_photography": "Photographe événementiel CI = 150 000 – 800 000 FCFA/événement"
+      },
+      "alertes_marche": [
+        "📸 Photographie corporate Abidjan = marché premium sous-exploité",
+        "🎨 Arts visuels + IA (Midjourney) = artiste augmenté différenciateur 2024"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir sa discipline visuelle",
+          "actions": [
+            "Dessin : Procreate (iPad) ou Clip Studio Paint",
+            "Photographie : smartphone suffisant pour débuter",
+            "Design graphique : Canva gratuit puis Adobe Express"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Pratique quotidienne",
+          "actions": [
+            "30 minutes de pratique minimum chaque jour",
+            "Copier des œuvres existantes pour apprendre les techniques",
+            "Rejoindre groupe dessin/photo Abidjan sur Facebook ou WhatsApp"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Portfolio en ligne",
+          "actions": [
+            "Créer compte Behance ou Instagram artistique",
+            "Publier 1 œuvre par semaine minimum",
+            "20 pièces réalisées pour un portfolio de base"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Monétisation initiale",
+          "actions": [
+            "Photos stock : Getty Images, Shutterstock, Adobe Stock",
+            "Commandes portrait/mariage : 50k-300k FCFA/séance",
+            "Illustration pour marques CI ou agences com"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Artiste visuel reconnu",
+          "actions": [
+            "Portfolio de 50+ œuvres publiées",
+            "3-5 clients réguliers pour commandes",
+            "Instagram 5k+ abonnés = partenariats marques FMCG CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Compétences visuelles développées — premier portfolio",
+        "mois_6": "Artiste amateur reconnu localement — 1ères commandes",
+        "annee_1": "Artiste semi-professionnel — revenus complémentaires",
+        "annee_3": "Artiste professionnel ou photographe événementiel CI",
+        "impact_salaire": "Direct si monétisé : 150k-800k FCFA/événement photo",
+        "score_employabilite": 72,
+        "monetisation_possible": "Oui — photographie, illustrations, design"
+      }
+    },
+    {
+      "id": "A016",
+      "nom": "Théâtre / Improvisation",
+      "categorie": "Créativité & Arts",
+      "description": "Participer à un atelier ou cours de théâtre / d'improvisation. Libère les inhibitions sociales, renforce la présence à l'autre, la gestion du corps et de la voix et la capacité à s'adapter instantanément à une situation imprévue.",
+      "competences_developpees": [
+        "Présence et charisme",
+        "Écoute active et réactivité",
+        "Gestion du corps et de la voix",
+        "Confiance en soi",
+        "Adaptabilité à l'imprévu",
+        "Créativité situationnelle"
+      ],
+      "metiers_beneficiaires": [
+        "Manager",
+        "Commercial",
+        "Avocat",
+        "Enseignant",
+        "Formateur",
+        "Coach",
+        "Politicien",
+        "Médecin",
+        "Négociateur",
+        "Journaliste"
+      ],
+      "profils_recommandes": [
+        "timide souhaitant se libérer",
+        "extraverti voulant se raffiner",
+        "tous"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "1 cours par semaine",
+      "accessibilite": "Haute (cours du soir, associations, conservatoires municipaux)",
+      "impact_carriere": "Élevé — technique secrète des meilleurs communicants",
+      "soft_skills_gagnees": [
+        "Charisme",
+        "Réactivité",
+        "Confiance scénique"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📈 Fortement valorisé — communication non verbale",
+        "score_employabilite": 82
+      },
+      "statistiques_emploi": {
+        "confiance_formation_theatre": "+30% confiance en entretien pour personnes formées théâtre (LinkedIn data)"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+8 à +15% postes relationnels",
+        "theatre_entreprise_fcfa": "300 000 – 1 500 000/jour pour comédiens corporate CI"
+      },
+      "alertes_marche": [
+        "🎭 Théâtre d'entreprise (team building) = activité très rentable CI",
+        "🎬 Improvisation = secret des meilleurs managers et commerciaux"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Rejoindre un cours de théâtre ou groupe d'impro",
+          "actions": [
+            "Cours de théâtre CI (Abidjan — Espace Culturel Doyna ou équivalent)",
+            "Groupe d'improvisation : 1 session hebdomadaire",
+            "YouTube : cours Practical Comedy de Keith Johnstone"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Exercices quotidiens d'improvisation",
+          "actions": [
+            "Miroir : 10 minutes/jour — expressions, diction, présence",
+            "Enregistrer ses impros vidéo pour s'améliorer",
+            "Participer à 5+ sessions de jeu avec d'autres comédiens"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Spectacle ou représentation",
+          "actions": [
+            "Préparer et jouer dans une représentation publique (même courte)",
+            "Sketch comique ou monologue devant 20-50 personnes",
+            "Recueillir les retours et itérer"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Transfert professionnel",
+          "actions": [
+            "Animer une réunion d'équipe avec plus d'aisance",
+            "Ateliers d'impro pour entreprises CI : 300k-800k FCFA/jour",
+            "MC événements corporate avec background théâtre"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Formateur théâtre-entreprise",
+          "actions": [
+            "Programme team building via théâtre pour PME CI",
+            "Tarif formateur : 300k-1M FCFA/journée",
+            "Marché méconnu et très lucratif en CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Confiance scénique — trac réduit de 60%",
+        "mois_6": "Aisance relationnelle — présence magnétique en réunion",
+        "annee_1": "Comédien amateur ou animateur confiant — MC events",
+        "annee_3": "Formateur théâtre-entreprise ou comédien professionnel",
+        "impact_salaire": "+8 à +15% indirect + direct si MC ou formateur",
+        "score_employabilite": 82,
+        "monetisation_possible": "Oui — théâtre d'entreprise 300k-1M FCFA/jour"
+      }
+    },
+    {
+      "id": "A017",
+      "nom": "Participation à un club ou cercle de débat / philosophie",
+      "categorie": "Communication & Prise de parole",
+      "description": "Rejoindre ou créer un cercle de débat, un club de lecture philosophique ou un groupe de réflexion sur des sujets d'actualité. Affûte la pensée critique, la capacité à défendre une position sous pression argumentative et l'ouverture intellectuelle.",
+      "competences_developpees": [
+        "Argumentation et contre-argumentation",
+        "Pensée critique et logique",
+        "Écoute active des arguments adverses",
+        "Construction d'un raisonnement structuré",
+        "Ouverture d'esprit",
+        "Gestion de désaccords constructifs"
+      ],
+      "metiers_beneficiaires": [
+        "Avocat",
+        "Journaliste",
+        "Consultant",
+        "Manager",
+        "Politicien",
+        "Enseignant",
+        "Chercheur",
+        "Diplomate"
+      ],
+      "profils_recommandes": [
+        "curieux",
+        "analytique",
+        "combatif intellectuellement"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "1 à 2 fois par semaine",
+      "accessibilite": "Haute (clubs universitaires, groupes en ligne, Reddit, Discord)",
+      "impact_carriere": "Élevé pour les métiers de l'argumentation, du conseil et de la décision",
+      "soft_skills_gagnees": [
+        "Rigueur intellectuelle",
+        "Ouverture",
+        "Assertivité"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📊 Stable — pensée critique valorisée management",
+        "score_employabilite": 78
+      },
+      "statistiques_emploi": {
+        "valorisation_droit_conseil": "Club débat = signal fort recruteurs cabinets avocats et consulting"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+5 à +15% postes argumentation (conseil, droit, politique)"
+      },
+      "alertes_marche": [
+        "🏛️ Club débat UFHB = réseau alumni très actif professions libérales CI",
+        "🌍 Model UN = visibilité internationale et compétences diplomatiques valorisées OI"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Rejoindre un club de débat ou philosophie",
+          "actions": [
+            "Club débat UFHB ou lycées scientifiques CI",
+            "Intelligence Squared Africa (débats en ligne francophones)",
+            "Toastmasters Table Topics : improvisation argumentée"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Techniques d'argumentation",
+          "actions": [
+            "Apprendre les structures de débat : Oxford, Moot Court",
+            "Lire 'L'Art de la Rhétorique' d'Aristote (résumé YouTube)",
+            "Débattre sur 1 sujet controverse par semaine en écrit puis oral"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Compétition interne",
+          "actions": [
+            "Concours éloquence interne du club",
+            "Préparer un discours de 5 minutes sur un sujet complexe",
+            "Participer au Concours National d'Éloquence CI si disponible"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Transfert business",
+          "actions": [
+            "Présenter en réunion avec structure argumentaire solide",
+            "Négociations commerciales avec techniques de débat",
+            "Rédiger des memos et arguments écrits percutants"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Orateur et penseur reconnu",
+          "actions": [
+            "Modérer un panel ou table ronde professionnelle CI",
+            "Écrire des tribunes dans un média CI (FratMat, L'Intelligent)",
+            "Réseau de 200+ intellectuels et leaders CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Argumentation structurée — persuasion améliorée",
+        "mois_6": "Débatteur confirmé — crédibilité intellectuelle établie",
+        "annee_1": "Leader d'opinion dans son domaine CI",
+        "annee_3": "Consultant, avocat ou dirigeant très persuasif",
+        "impact_salaire": "+5 à +15% pour postes droit, conseil, management",
+        "score_employabilite": 78,
+        "monetisation_possible": "Oui — animateur débats, formateur argumentation"
+      }
+    },
+    {
+      "id": "A018",
+      "nom": "Mentorat (être mentoré ou devenir mentor)",
+      "categorie": "Enseignement & Transmission",
+      "description": "Bénéficier de l'accompagnement d'un professionnel expérimenté (mentoré) ou accompagner un profil junior (mentor). Des deux côtés, cette activité accélère le développement professionnel et renforce la compréhension de son secteur.",
+      "competences_developpees": [
+        "Pédagogie et transmission (mentor)",
+        "Capacité à poser les bonnes questions (mentoré)",
+        "Vision stratégique de carrière",
+        "Construction de réseau professionnel",
+        "Leadership bienveillant",
+        "Recul et introspection professionnelle"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — essentiel en début et en milieu de carrière"
+      ],
+      "profils_recommandes": [
+        "tous profils — crucial pour les profils 18-30 ans"
+      ],
+      "niveau_effort": "Faible",
+      "frequence_ideale": "1 séance par mois minimum",
+      "accessibilite": "Haute (MentorCity, LinkedIn, associations professionnelles)",
+      "impact_carriere": "Très élevé — les professionnels mentorés progressent 2x plus vite",
+      "soft_skills_gagnees": [
+        "Humilité",
+        "Écoute",
+        "Vision"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 En explosion — mentorat facteur de succès #1",
+        "score_employabilite": 90
+      },
+      "statistiques_emploi": {
+        "progression_mentores": "Mentorés progressent 2x plus vite (étude Sun Microsystems)",
+        "opportunites_cachees": "70% emplois pourvus par réseau — mentor = accès réseau immédiat"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+20 à +35% indirectement via opportunités premium"
+      },
+      "alertes_marche": [
+        "🌍 YALI (Obama Foundation) = programme mentorat leaders africains hautement sélectif",
+        "💼 Devenir mentor = renforce expertise et crédibilité personnelle"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Identifier un mentor dans son domaine",
+          "actions": [
+            "LinkedIn : connecter avec 5 leaders de son secteur CI",
+            "Message d'approche clair : '15 minutes pour 1 question précise'",
+            "Programmes structurés : YALI, Endeavor Africa, AfriLabs"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Relation de mentorat établie",
+          "actions": [
+            "1 session de mentorat/mois minimum avec 1 mentor",
+            "Préparer chaque session : questions précises, contexte donné",
+            "Appliquer 1 conseil du mentor et faire un retour sur les résultats"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Devenir soi-même mentor (parallèlement)",
+          "actions": [
+            "Identifier 1-2 personnes 2-3 ans derrière soi à accompagner",
+            "Partager son expertise et son réseau avec eux",
+            "Mentorat = apprentissage accéléré pour le mentor aussi"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Réseau de mentors diversifié",
+          "actions": [
+            "3 mentors : 1 technique, 1 business, 1 personnel",
+            "Groupe de pairs (mastermind) : 5-8 professionnels CI ambitions similaires",
+            "Sessions mensuelles mastermind = accountability collectif"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Écosystème de mentorat actif",
+          "actions": [
+            "5+ mentors et 5+ mentorés dans son réseau",
+            "Référence du mentorat dans son secteur CI",
+            "YALI Mandela Washington Fellowship candidature si éligible"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "1 mentor actif — accès à son réseau et expériences",
+        "mois_6": "Progression 2x plus rapide — erreurs évitées",
+        "annee_1": "Réseau de qualité établi — opportunités inbound",
+        "annee_3": "Leader reconnu — mentor de référence dans son secteur",
+        "impact_salaire": "+20 à +35% indirectement via accès aux meilleures opportunités",
+        "score_employabilite": 90,
+        "monetisation_possible": "Indirect — meilleures opportunités via réseau mentor"
+      }
+    },
+    {
+      "id": "A019",
+      "nom": "Cours du soir / Formation continue diplômante",
+      "categorie": "Enseignement & Transmission",
+      "description": "Suivre une formation qualifiante ou diplômante en cours du soir, en alternance ou à distance. Permet d'approfondir une spécialité, de se reconvertir ou d'acquérir un avantage compétitif sur le marché du travail.",
+      "competences_developpees": [
+        "Compétences spécifiques selon la formation",
+        "Gestion du temps (double activité)",
+        "Discipline et organisation",
+        "Motivation intrinsèque",
+        "Adaptabilité et apprentissage continu"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — priorité en reconversion ou montée en compétences"
+      ],
+      "profils_recommandes": [
+        "ambitieux",
+        "en reconversion",
+        "en poste souhaitant progresser"
+      ],
+      "niveau_effort": "Élevé (gestion temps travail + formation)",
+      "frequence_ideale": "2 à 3 soirs par semaine",
+      "accessibilite": "Haute (CPF, OPCO, formations subventionnées)",
+      "impact_carriere": "Très élevé — ouvre de nouvelles opportunités salariales et fonctionnelles",
+      "soft_skills_gagnees": [
+        "Persévérance",
+        "Organisation",
+        "Ambition"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🚀 ROI le plus élevé des activités de développement",
+        "score_employabilite": 90
+      },
+      "statistiques_emploi": {
+        "impact_emploi_direct": "Diplôme/certification = accès postes fermés sans",
+        "certif_internationale_valorisation": "Certifications Coursera/edX valorisées comme diplômes par 55% recruteurs multinationales CI"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+15 à +50% selon la formation choisie",
+        "formations_roi_maximal_ci": [
+          "ACCA +35%",
+          "PMP +30%",
+          "AWS/Google certifications +25%",
+          "Meta Blueprint +20%"
+        ]
+      },
+      "alertes_marche": [
+        "💰 ACCA = ROI le plus élevé Afrique francophone pour la finance",
+        "🎯 Certification internationale = 6 mois préparation = +25% salaire minimum"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir la formation ou certification prioritaire",
+          "actions": [
+            "Analyser les offres d'emploi cibles : quelle qualification manque ?",
+            "Choisir entre diplôme (long) ou certification (court)",
+            "Calculer le ROI : coût formation vs augmentation salariale attendue"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "S'inscrire et démarrer",
+          "actions": [
+            "INTEC Paris à distance (diplômes nationaux français reconnus)",
+            "OU certification ACCA / PMP / AWS selon secteur",
+            "Planifier 2-3 heures de travail par jour en dehors du travail"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Mi-parcours — rester motivé",
+          "actions": [
+            "Groupe d'étude avec 3-5 personnes en même formation",
+            "Avancement visible : 50% du programme terminé",
+            "Partager ses progrès sur LinkedIn (signal fort pour recruteurs)"
+          ]
+        },
+        {
+          "mois": 9,
+          "etape": "Examen ou validation",
+          "actions": [
+            "Passer l'examen de certification ou diplôme intermédiaire",
+            "Ajouter immédiatement sur LinkedIn et CV",
+            "Recherche de mobilité ou augmentation salariale post-certif"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Certification obtenue + emploi valorisé",
+          "actions": [
+            "Négocier une augmentation de salaire (+15-50% selon la formation)",
+            "Postuler aux offres qui requéraient cette qualification",
+            "Commencer la formation suivante dans le plan de 3 ans"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "30% du programme terminé — connaissances nouvelles appliquées",
+        "mois_6": "Mi-parcours — profil renforcé sur LinkedIn",
+        "annee_1": "Certification obtenue — +15 à +50% salaire selon formation",
+        "annee_3": "Expert doublement certifié — postes senior accessibles",
+        "impact_salaire": "+15 à +50% selon la certification choisie",
+        "score_employabilite": 90,
+        "monetisation_possible": "Indirect — accès à des salaires nettement supérieurs"
+      }
+    },
+    {
+      "id": "A020",
+      "nom": "Jeux de stratégie (échecs, go, jeux de cartes stratégiques)",
+      "categorie": "Culture & Langues",
+      "description": "Pratiquer les échecs, le Go, le bridge ou d'autres jeux de stratégie en club ou en ligne. Développe la pensée anticipatoire, la gestion du risque, la concentration et la capacité à analyser des situations complexes à plusieurs niveaux.",
+      "competences_developpees": [
+        "Pensée stratégique multi-niveaux",
+        "Anticipation et planification",
+        "Gestion du risque et des ressources",
+        "Concentration prolongée",
+        "Analyse post-action (debriefing)",
+        "Résilience face à l'erreur"
+      ],
+      "metiers_beneficiaires": [
+        "Trader",
+        "Consultant stratégique",
+        "Manager",
+        "Chef de projet",
+        "Ingénieur IA",
+        "Avocat (stratégie procédurale)",
+        "Militaire",
+        "Entrepreneur"
+      ],
+      "profils_recommandes": [
+        "analytique",
+        "stratège",
+        "compétitif intellectuellement"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "2 à 3 parties par semaine",
+      "accessibilite": "Très haute (Chess.com, Lichess gratuit, clubs locaux)",
+      "impact_carriere": "Moyen à élevé — fortement corrélé aux profils analytiques et managers",
+      "soft_skills_gagnees": [
+        "Anticipation",
+        "Patience",
+        "Esprit tactique"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📊 Stable — signal fort pensée stratégique",
+        "score_employabilite": 72
+      },
+      "statistiques_emploi": {
+        "correlation_analytique": "+20% performance résolution problèmes (études académiques)",
+        "valorisation_finance": "Joueurs échecs souvent préférés en finance quantitative et stratégie"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect — signal pensée stratégique pour recruteurs finance, conseil, tech"
+      },
+      "alertes_marche": [
+        "♟️ Tournoi échecs d'entreprise CI = réseau business + réputation stratège"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Apprendre les échecs (si débutant)",
+          "actions": [
+            "Lichess.org : cours gratuits débutant à intermédiaire",
+            "Chess.com : 15 parties rapides par jour (5 minutes chacune)",
+            "Apprendre les ouvertures de base : e4, d4, sicilienne"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Progression technique",
+          "actions": [
+            "Résoudre 10 puzzles tactiques par jour (Lichess puzzles — gratuit)",
+            "Analyser ses parties perdues : pourquoi ? que faire à la place ?",
+            "Atteindre niveau 1200 Elo (débutant confirmé)"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Compétitions et clubs",
+          "actions": [
+            "Rejoindre le club d'échecs de son université ou entreprise CI",
+            "Tournoi interne mensuel",
+            "Lichess tournois en ligne pour se mesurer à des joueurs du monde"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Transfert professionnel",
+          "actions": [
+            "Documenter la progression (de débutant à 1400 Elo en 6 mois)",
+            "Mettre sur LinkedIn : 'passionné d'échecs' — signal analytique fort",
+            "Animer un atelier échecs dans son équipe ou école"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Joueur confirmé et référence",
+          "actions": [
+            "1600 Elo+ — niveau intermédiaire solide",
+            "Tournoi d'échecs d'entreprise CI organisé",
+            "Réseau d'échecs professionnel = financiers, stratèges CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Pensée stratégique développée — lecture de situations complexes",
+        "mois_6": "Patience et calcul améliorés — erreurs professionnelles réduites",
+        "annee_1": "Joueur 1500 Elo — reconnaissance dans son réseau",
+        "annee_3": "Expert analytique reconnu — 1800+ Elo possible",
+        "impact_salaire": "Indirect — signal fort pensée stratégique pour finance et conseil",
+        "score_employabilite": 72,
+        "monetisation_possible": "Oui si professeur d'échecs : 20k-50k FCFA/heure"
+      }
+    },
+    {
+      "id": "A021",
+      "nom": "Programmation / Coding en dehors du travail (projets open source, LeetCode…)",
+      "categorie": "Tech & Numérique",
+      "description": "Coder des projets personnels, contribuer à des projets open source (GitHub), pratiquer des exercices algorithmiques (LeetCode, HackerRank). Renforce les compétences techniques, améliore le profil GitHub et signale une passion authentique aux recruteurs tech.",
+      "competences_developpees": [
+        "Maîtrise des langages de programmation",
+        "Algorithmique et structures de données",
+        "Collaboration open source (Git, PR, issues)",
+        "Documentation et code lisible",
+        "Résolution de problèmes complexes",
+        "Culture engineering"
+      ],
+      "metiers_beneficiaires": [
+        "Développeur",
+        "Ingénieur IA",
+        "Data Scientist",
+        "DevOps",
+        "Product Manager (notions techniques)",
+        "Cybersécurité"
+      ],
+      "profils_recommandes": [
+        "technophile",
+        "analytique",
+        "perfectionniste"
+      ],
+      "niveau_effort": "Modéré à élevé",
+      "frequence_ideale": "30 min à 1h par jour (LeetCode) ou sessions projets hebdo",
+      "accessibilite": "Très haute (tout est gratuit en ligne)",
+      "impact_carriere": "Très élevé dans les métiers tech — GitHub actif = meilleur CV tech",
+      "soft_skills_gagnees": [
+        "Rigueur",
+        "Créativité technique",
+        "Persévérance"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 Critique pour profils tech — GitHub actif = CV réel",
+        "score_employabilite": 94
+      },
+      "statistiques_emploi": {
+        "github_actif_impact": "+25% callbacks offres développement avec 20+ contributions/mois",
+        "offres_mentionnant_github_pct": 68
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+8 à +15% vs dev sans portfolio GitHub",
+        "revenu_freelance_github_fort": "Accès Upwork Top Rated Plus plus facilement"
+      },
+      "alertes_marche": [
+        "⭐ GitHub 100 stars = signal visible recruteurs GAFAM même sans diplôme",
+        "🤖 Contribution LLM open-source (LangChain, AutoGen) = niche explosive 2024"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "GitHub actif chaque jour",
+          "actions": [
+            "Commit quelque chose chaque jour (même 1 ligne)",
+            "Résoudre 1 problème LeetCode Easy par jour",
+            "Contribution à un projet open source : corriger un bug ou améliorer la doc"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Projet open source personnel",
+          "actions": [
+            "Créer un outil CLI utile pour d'autres développeurs",
+            "README professionnel — screenshots et démo GIF",
+            "Publier sur Twitter/X et LinkedIn pour visibilité"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Contribution à projets populaires",
+          "actions": [
+            "Fork un projet Python ou JavaScript populaire",
+            "Ouvrir une Pull Request (correction bug ou feature)",
+            "1ère PR mergée = signal fort pour recruteurs GAFAM"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Portfolio Kaggle et data (si profil data)",
+          "actions": [
+            "Zindi.africa : compétitions spécifiques Afrique",
+            "Notebook Kaggle publié avec données africaines",
+            "Top 20% d'une compétition = signal fort"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "GitHub reconnu",
+          "actions": [
+            "100+ stars sur au moins 1 projet",
+            "Profil GitHub avec activité quotidienne depuis 12 mois",
+            "Invitation à contribuer à des projets majeurs"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Compétences techniques renforcées — portfolio concret",
+        "mois_6": "Profil GitHub actif — +25% callbacks offres développement",
+        "annee_1": "Contributeur reconnu open source — profil GAFAM-ready",
+        "annee_3": "Expert technique reconnu — revenus freelance ou emploi premium",
+        "impact_salaire": "+8 à +15% vs dev sans portfolio GitHub actif",
+        "score_employabilite": 94,
+        "monetisation_possible": "Oui — freelance direct ou emploi premium"
+      }
+    },
+    {
+      "id": "A022",
+      "nom": "Jardinage / Agriculture urbaine / Permaculture",
+      "categorie": "Bien-être & Développement personnel",
+      "description": "Cultiver un jardin, un potager ou s'initier à la permaculture. Développe la patience, l'observation systémique, la planification à long terme et reconnecte à des cycles naturels qui structurent la pensée écologique.",
+      "competences_developpees": [
+        "Planification long terme",
+        "Observation et analyse des systèmes vivants",
+        "Patience et acceptation de l'incertitude",
+        "Gestion des ressources (eau, sol, lumière)",
+        "Connaissance botanique de base",
+        "Bien-être par la nature (effet thérapeutique prouvé)"
+      ],
+      "metiers_beneficiaires": [
+        "Ingénieur agronome",
+        "Architecte paysagiste",
+        "Ingénieur environnement",
+        "Biologiste",
+        "Médecin (équilibre)",
+        "Enseignant",
+        "Chercheur"
+      ],
+      "profils_recommandes": [
+        "écologique",
+        "patient",
+        "observateur",
+        "cherchant l'équilibre"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "Régulier selon les saisons",
+      "accessibilite": "Haute (jardins partagés, balcons, pots en appartement)",
+      "impact_carriere": "Faible directement, élevé pour les métiers environnementaux et le bien-être",
+      "soft_skills_gagnees": [
+        "Patience",
+        "Vision systémique",
+        "Ancrage"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📊 Stable — valorisation écologique croissante",
+        "score_employabilite": 58
+      },
+      "statistiques_emploi": {
+        "valorisation_agri_ecologie": "Signal fort pour secteurs agricoles, environnement, durabilité"
+      },
+      "impact_carriere_detail": {
+        "agritech_opportunites": "Plateformes AgriTech africaines cherchent profils agri + tech"
+      },
+      "alertes_marche": [
+        "🌱 AgriTech africaine = secteur très financé après Fintech",
+        "🏙️ Jardins rooftop Abidjan = business model profitable émergent"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Démarrer un jardin urbain minimal",
+          "actions": [
+            "Bac balcon ou pot recyclé pour débuter (coût : 5 000-20 000 FCFA)",
+            "Légumes faciles CI : tomates cerises, persil, basilic, piment",
+            "Watering schedule : matin et soir"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Apprentissage des cycles",
+          "actions": [
+            "Comprendre sol, compost, drainage, lumière pour le contexte CI",
+            "Plantation en pleine terre si espace disponible (banlieue Abidjan)",
+            "Facebook group jardinage CI ou WhatsApp permaculture Afrique"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Expansion et partage",
+          "actions": [
+            "5-10 espèces cultivées en simultané",
+            "Partager les récoltes avec le voisinage (social bonding)",
+            "Instagram ou TikTok : vidéos jardinage CI — contenu populaire"
+          ],
+          "objectif": "Couverture 20-30% des légumes frais du ménage"
+        },
+        {
+          "mois": 6,
+          "etape": "Permaculture ou AgriTech",
+          "actions": [
+            "Formation permaculture en ligne (gratuit YouTube)",
+            "Lien avec startups AgriTech CI (Oshun Technologies, AgroSmart)",
+            "Potager communautaire ou espace partagé"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Jardinier urbain expert CI",
+          "actions": [
+            "Autonomie légumes : 50%+ du ménage produit localement",
+            "Partage de graines et de savoir-faire réseau local",
+            "Lancement micro-entreprise maraîchage urbain si vocation"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Premiers légumes récoltés — satisfaction et économies 15-20%",
+        "mois_6": "Système établi — économies alimentaires 30-40%",
+        "annee_1": "Expert jardinage urbain CI — réseau AgriTech",
+        "annee_3": "Potentiel AgriTech ou maraîcher urbain professionnel",
+        "impact_salaire": "Indirect — économies + potentiel AgriTech africaine",
+        "score_employabilite": 58,
+        "monetisation_possible": "Oui — maraîchage urbain CI = marché émergent"
+      }
+    },
+    {
+      "id": "A023",
+      "nom": "Cuisine / Pâtisserie créative",
+      "categorie": "Artisanat & Fabrication",
+      "description": "Apprendre et explorer la cuisine créative, les techniques culinaires avancées ou la pâtisserie de précision. Au-delà du plaisir, développe la rigueur dans l'exécution, la créativité dans les associations et la gestion des ressources.",
+      "competences_developpees": [
+        "Précision et rigueur d'exécution",
+        "Créativité sensorielle",
+        "Gestion du temps (simultanéité des cuissons)",
+        "Économie des ressources (food cost)",
+        "Planification et organisation",
+        "Sens esthétique (dressage)"
+      ],
+      "metiers_beneficiaires": [
+        "Cuisinier",
+        "Pâtissier",
+        "Diététicien",
+        "Manager (rigueur)",
+        "Entrepreneur",
+        "Chimiste (liens avec la chimie alimentaire)",
+        "Événementiel"
+      ],
+      "profils_recommandes": [
+        "créatif",
+        "sensoriel",
+        "manuel",
+        "perfectionniste"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "2 à 3 fois par semaine",
+      "accessibilite": "Très haute (ingrédients accessibles, YouTube, MasterClass)",
+      "impact_carriere": "Moyen — direct pour les métiers de l'alimentaire",
+      "soft_skills_gagnees": [
+        "Précision",
+        "Créativité",
+        "Organisation"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📈 Monétisable directement — marché food boom CI",
+        "score_employabilite": 72
+      },
+      "statistiques_emploi": {
+        "monetisation_directe": "Oui via traiteur, cours cuisine, contenu food",
+        "traiteur_corporate_ci": "Traiteurs events Abidjan = 500 000 – 5 000 000/événement"
+      },
+      "impact_carriere_detail": {
+        "chefs_youtube_ci": "YouTubeurs cuisine CI 50k+ abonnés = 500k – 2M FCFA/mois sponsoring"
+      },
+      "alertes_marche": [
+        "🍽️ Cloud kitchen (Glovo, Jumia Food) = restaurant sans local = capex minimal",
+        "📱 Instagram food CI = 10k abonnés en 3 mois si contenu qualitatif"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Maîtriser 20 recettes de base africaines",
+          "actions": [
+            "Attiéké + poisson braisé, alloco, kedjenou, foutou/sauce — classiques CI",
+            "YouTube : chaînes cuisine ivoirienne (Tatie Dine, Attiéké Academy)",
+            "Journaling culinaire : photos, notes, variations"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Techniques avancées et fusion",
+          "actions": [
+            "Techniques françaises : brunoise, julienne, liaison, réduction",
+            "Fusion afro-européenne : marier les saveurs CI avec techniques occidentales",
+            "Pâtisserie africaine : gâteau manioc, beignets sucrés d'Abidjan"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Contenu digital cuisine",
+          "actions": [
+            "TikTok recette CI : 1 vidéo/jour pendant 30 jours",
+            "Instagram cuisine : photographie plats (lumière naturelle + fond blanc)",
+            "Objectif : 5k-10k abonnés en 3 mois (niche moins saturée)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Monétisation",
+          "actions": [
+            "Cours de cuisine particuliers : 30k-80k FCFA/h",
+            "Traiteur événementiel petits événements : 200k-500k FCFA",
+            "Partenariats marques alimentaires CI (Maggi, Jumbo, Nestlé)"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Chef ou créateur culinaire",
+          "actions": [
+            "Cloud kitchen Glovo CI : lancer avec 3 plats signature",
+            "Chaîne YouTube cuisine africaine : monétisation AdSense",
+            "Pop-up restaurant mensuel dans quartier branché Abidjan"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "20+ recettes maîtrisées — créativité culinaire développée",
+        "mois_6": "Créateur contenu food CI — 5k-10k abonnés",
+        "annee_1": "Traiteur ou chef contenu reconnu CI",
+        "annee_3": "Business culinaire : cloud kitchen + contenu + cours",
+        "impact_salaire": "Direct — 500k-5M FCFA/mois selon modèle choisi",
+        "score_employabilite": 72,
+        "monetisation_possible": "Oui — cours, traiteur, cloud kitchen, contenu digital"
+      }
+    },
+    {
+      "id": "A024",
+      "nom": "Voyage / Immersion culturelle",
+      "categorie": "Culture & Langues",
+      "description": "Voyager de façon consciente et immersive : séjours linguistiques, découverte d'autres cultures, volontariat à l'étranger. Ouvre la vision du monde, développe l'adaptabilité, l'intelligence interculturelle et la débrouillardise.",
+      "competences_developpees": [
+        "Intelligence interculturelle",
+        "Adaptabilité à des environnements nouveaux",
+        "Débrouillardise et autonomie",
+        "Langue étrangère en situation réelle",
+        "Gestion de l'inconfort et de l'imprévu",
+        "Ouverture d'esprit"
+      ],
+      "metiers_beneficiaires": [
+        "Diplomate",
+        "Consultant international",
+        "Manager expat",
+        "Journaliste",
+        "Ingénieur en mission internationale",
+        "Entrepreneur global",
+        "Traducteur"
+      ],
+      "profils_recommandes": [
+        "curieux",
+        "aventurier",
+        "ambitieux sur la scène internationale"
+      ],
+      "niveau_effort": "Variable",
+      "frequence_ideale": "Au moins 1 voyage significatif par an",
+      "accessibilite": "Modérée (coût financier variable — voyages budget possibles)",
+      "impact_carriere": "Élevé pour les profils à ambitions internationales",
+      "soft_skills_gagnees": [
+        "Adaptabilité",
+        "Ouverture",
+        "Résilience"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📈 Valorisé internationalement — ouverture d'esprit",
+        "score_employabilite": 75
+      },
+      "statistiques_emploi": {
+        "valorisation_multinationales": "Expérience internationale = critère sélection 80% multinationales CI postes seniors",
+        "prime_salaire_international": "+20% salaire dans organisations internationales pour profils multiculturels"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+15 à +30% pour postes à dimension internationale"
+      },
+      "alertes_marche": [
+        "🌍 Programme ERASMUS+ Afrique = bourses voyages étudiants africains",
+        "✈️ Bourse AFD, Banque Mondiale = formations/stages internationaux financés"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Planifier son premier voyage formatif",
+          "actions": [
+            "Objectif : destination avec différence culturelle forte et coût abordable",
+            "Dakar (CEDEAO) : découverte Afrique de l'Ouest francophone",
+            "Maroc : pont Afrique-Europe + formation (CESAG, ISCAE)",
+            "Bourse AFD, ERASMUS+, Banque Mondiale : candidater si étudiant"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Immersion locale",
+          "actions": [
+            "Loger chez l'habitant ou AirBnB (pas hôtel) pour vraie immersion",
+            "Parler la langue locale autant que possible",
+            "Carnet de voyage : observer les différences et similarités culturelles"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Stage ou formation à l'étranger",
+          "actions": [
+            "Stage de 3-6 mois dans un pays CEDEAO ou Maghreb",
+            "OU formation certifiante à l'étranger (MBA, certification)",
+            "Construire réseau international : 50+ contacts de qualité"
+          ],
+          "destinations_recommandees": [
+            "Dakar (CTIC, CESAG)",
+            "Casablanca (ISCAE, HEM)",
+            "Paris (grande école partenaire)",
+            "Montréal (programme PVT)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Valorisation de l'expérience",
+          "actions": [
+            "Article LinkedIn sur les insights interculturels",
+            "CV enrichi : 'expérience internationale X pays'",
+            "Réseau de 50+ professionnels d'autres pays actifs"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Profil international reconnu",
+          "actions": [
+            "2-3 pays vécus ou visités de façon significative",
+            "Bilingue ou trilingue (français-anglais + langue locale)",
+            "Objectif emploi international ou multinationale CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Ouverture d'esprit — réseau international initial",
+        "mois_6": "Intelligence interculturelle — avantage dans les multinationales",
+        "annee_1": "Profil international reconnu — candidat premium",
+        "annee_3": "Carrière internationale ou multinationale CI",
+        "impact_salaire": "+15 à +30% pour postes internationaux CI",
+        "score_employabilite": 75,
+        "monetisation_possible": "Indirect — accès aux postes les mieux rémunérés"
+      }
+    },
+    {
+      "id": "A025",
+      "nom": "Réseau professionnel (LinkedIn, événements, conférences, meetups)",
+      "categorie": "Réseau & Communauté",
+      "description": "Construire et entretenir activement un réseau professionnel : optimiser son profil LinkedIn, participer à des conférences métier, rejoindre des associations professionnelles et des communautés sectorielles.",
+      "competences_developpees": [
+        "Networking et construction de relations",
+        "Personal branding professionnel",
+        "Veille sectorielle",
+        "Communication interpersonnelle",
+        "Détection d'opportunités",
+        "Présentation claire de son profil et de ses objectifs"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — indispensable pour : Commercial, Entrepreneur, Consultant,",
+        "Avocat, Manager, Recruteur, Chef de projet, Marketeur, Développeur freelance"
+      ],
+      "profils_recommandes": [
+        "tous profils — critique pour les ambitions d'évolution"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "Interactions LinkedIn quotidiennes + 1 événement par mois",
+      "accessibilite": "Très haute (LinkedIn gratuit, meetups souvent gratuits ou peu chers)",
+      "impact_carriere": "Très élevé — 70% des emplois sont pourvus par le réseau",
+      "soft_skills_gagnees": [
+        "Communication",
+        "Curiosité pour les autres",
+        "Générosité relationnelle"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 Critique — 70% emplois pourvus par le réseau",
+        "score_employabilite": 92
+      },
+      "statistiques_emploi": {
+        "marche_cache_emploi": "70% offres emploi jamais publiées — pourvues par réseau",
+        "linkedin_actif_impact": "+40% visibilité recruteurs avec profil complet + publications régulières"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+20 à +40% indirectement — meilleures opportunités via réseau"
+      },
+      "alertes_marche": [
+        "💼 CGECI Business meetings Abidjan = réseau affaires les plus actifs CI",
+        "🌍 Africa Business Communities LinkedIn = réseau panafricain accessible en 1 clic"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Optimiser son profil LinkedIn",
+          "actions": [
+            "Photo pro, titre accrocheur, résumé puissant (500 mots)",
+            "Compétences vérifiées, recommandations demandées à 3 collègues",
+            "URL personnalisée linkedin.com/in/prenom-nom"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Publier du contenu régulièrement",
+          "actions": [
+            "1 post LinkedIn par semaine sur son secteur (insights, veille, tips)",
+            "Commenter les posts de 5 influenceurs CI par jour",
+            "Connecter 5 nouvelles personnes pertinentes par semaine"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Événements et networking physique",
+          "actions": [
+            "CGECI meetings Abidjan (réseau affaires CI)",
+            "1 événement professionnel/mois (tech, finance, entrepreneuriat CI)",
+            "Échanges des cartes de visite numériques (QR code)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Réseau de 500+ connections de qualité",
+          "actions": [
+            "500+ connexions LinkedIn dans son secteur",
+            "3 mentors identifiés et contactés",
+            "Faire partie de 2-3 groupes WhatsApp sectoriels actifs CI"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Personal brand et marché caché",
+          "actions": [
+            "Articles LinkedIn avec 1 000+ vues régulièrement",
+            "5-10 opportunités pro générées par le réseau (pas la candidature)",
+            "Top 10% influenceurs LinkedIn de son secteur CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "500 connexions qualité — premier emploi ou mission via réseau",
+        "mois_6": "Référence LinkedIn dans son secteur CI",
+        "annee_1": "70% des opportunités viennent du réseau — plus de candidatures à l'aveugle",
+        "annee_3": "Thought leader — invité conférences et panels CI",
+        "impact_salaire": "+20 à +40% indirectement via accès aux meilleures opportunités",
+        "score_employabilite": 92,
+        "monetisation_possible": "Indirect — meilleures opportunités salariales via réseau"
+      }
+    },
+    {
+      "id": "A026",
+      "nom": "DIY / Électronique amateur (Arduino, Raspberry Pi, impression 3D)",
+      "categorie": "Artisanat & Fabrication",
+      "description": "S'initier à l'électronique amateur, la robotique DIY, l'impression 3D ou le making. Développe une compréhension concrète des systèmes physiques et numériques et une culture du prototypage applicable dans tous les métiers d'ingénierie.",
+      "competences_developpees": [
+        "Électronique et programmation embarquée",
+        "Résolution de problèmes physiques",
+        "Prototypage et fabrication",
+        "Lecture de schémas et documentation technique",
+        "Pensée système",
+        "Patience et debugging matériel"
+      ],
+      "metiers_beneficiaires": [
+        "Ingénieur électronique",
+        "Développeur IoT",
+        "Ingénieur mécanique",
+        "Roboticien",
+        "Enseignant en technologie",
+        "Maker professionnel",
+        "Entrepreneur tech"
+      ],
+      "profils_recommandes": [
+        "curieux technique",
+        "manuel",
+        "analytique",
+        "maker"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "Projets ponctuels réguliers (1 projet / mois)",
+      "accessibilite": "Haute (kits Arduino < 20€, communautés maker mondiales)",
+      "impact_carriere": "Moyen à élevé dans les métiers tech hardware et IoT",
+      "soft_skills_gagnees": [
+        "Curiosité technique",
+        "Débrouillardise",
+        "Créativité appliquée"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📈 En valorisation — maker culture en boom",
+        "score_employabilite": 78
+      },
+      "statistiques_emploi": {
+        "valorisation_iot": "Arduino/Raspberry = signal fort aptitudes IoT — très recherché"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+10 à +20% pour postes IoT, embedded systems, robotique",
+        "revenu_freelance_3d_usd": "500 – 3 000/mois débutant, 3 000 – 8 000 senior"
+      },
+      "alertes_marche": [
+        "🤖 IoT agriculture africaine = marché milliards USD — makers en forte demande",
+        "💡 Impression 3D pièces mécaniques = substitut imports = forte valeur ajoutée CI"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Premier kit électronique",
+          "actions": [
+            "Arduino Uno Starter Kit : 25 000-40 000 FCFA CI (Jumia ou importé)",
+            "Tutoriels Arduino officiels (gratuits en ligne)",
+            "Premier projet : LED clignotante — comprendre les bases électronique"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Projets progressifs",
+          "actions": [
+            "Capteur de température avec affichage LCD",
+            "Système d'arrosage automatique avec capteur humidité",
+            "Raspberry Pi : mini-ordinateur pour projets plus complexes"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Modélisation 3D et fabrication",
+          "actions": [
+            "Fusion 360 gratuit (étudiant) ou Tinkercad (totalement gratuit)",
+            "Concevoir une pièce simple et la faire imprimer (FabLab CI)",
+            "Rejoindre FabLab Abidjan ou MakerSpace CI"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Projets africains pertinents",
+          "actions": [
+            "Capteur qualité eau potable (problème réel CI)",
+            "Système d'éclairage solaire pour zones rurales",
+            "Publie le code et schémas sur GitHub — visibilité internationale"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Maker reconnu et entrepreneuriat IoT",
+          "actions": [
+            "Portfolio GitHub de 5+ projets IoT africains",
+            "Présentation dans un MakerFaire ou hackathon CI",
+            "Potentiel startup IoT agriculture ou eau CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Compétences électronique et prototypage — maker débutant",
+        "mois_6": "Projets IoT fonctionnels — profil rare et visible",
+        "annee_1": "Maker confirmé — recrutement direct IoT ou startup",
+        "annee_3": "Ingénieur IoT ou fondateur startup hardware CI",
+        "impact_salaire": "+10 à +20% pour postes IoT, embedded, robotique",
+        "score_employabilite": 78,
+        "monetisation_possible": "Oui — startup IoT ou freelance embedded systems"
+      }
+    },
+    {
+      "id": "A027",
+      "nom": "Responsabilité associative ou syndicale",
+      "categorie": "Leadership & Bénévolat",
+      "description": "Prendre des responsabilités dans une association étudiante, un syndicat, un conseil de classe ou d'administration, un bureau d'une fédération. Forme au leadership institutionnel, à la gestion collective et à la représentation.",
+      "competences_developpees": [
+        "Leadership institutionnel",
+        "Gestion d'assemblées et de réunions",
+        "Rédaction de procès-verbaux et rapports",
+        "Représentation et défense d'intérêts collectifs",
+        "Négociation avec les parties prenantes",
+        "Gestion budgétaire associative"
+      ],
+      "metiers_beneficiaires": [
+        "DRH",
+        "Directeur général",
+        "Manager",
+        "Avocat",
+        "Politicien",
+        "Consultant",
+        "Responsable d'ONG",
+        "Chef de projet"
+      ],
+      "profils_recommandes": [
+        "leader",
+        "engagé",
+        "organisé",
+        "diplomate"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "Réunions régulières + missions ponctuelles",
+      "accessibilite": "Très haute (associations locales, BDE, BDS universitaires)",
+      "impact_carriere": "Élevé — valorisé en entretien comme preuve de leadership réel",
+      "soft_skills_gagnees": [
+        "Leadership",
+        "Diplomatie",
+        "Sens des responsabilités"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📊 Stable — leadership institutionnel valorisé",
+        "score_employabilite": 80
+      },
+      "statistiques_emploi": {
+        "valorisation_rh_management": "Responsabilité asso = équivalence leadership expérimenté pour jeunes profils",
+        "bde_valorisation_pct": 85
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+5 à +15% indirectement via positions et réseaux"
+      },
+      "alertes_marche": [
+        "🎓 Président asso étudiante UFHB = accès réseau alumni professionnel",
+        "🤝 CGPME CI, Chambre Commerce CI = à rejoindre dès entrée vie active"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Identifier son engagement associatif ou syndical",
+          "actions": [
+            "BDE/BDS université CI : responsabilité culturelle ou communication",
+            "Association professionnelle sectorielle (AIIC CI, ANIF, FIPME CI)",
+            "Club service : Rotaract, Lions Club Juniors Abidjan"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Prendre une responsabilité formelle",
+          "actions": [
+            "Viser un poste élu : secrétaire général, trésorier, responsable communication",
+            "Organiser 1 événement majeur dans l'année",
+            "Gérer un budget et une équipe de bénévoles"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Impact mesurable",
+          "actions": [
+            "Rapport d'activité semestriel avec chiffres (membres recrutés, budget géré, événements organisés)",
+            "Réseau association : 200+ contacts professionnels nouveaux",
+            "Prise de position publique sur un sujet sectoriel"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Leader associatif reconnu",
+          "actions": [
+            "Présidence ou vice-présidence de l'association",
+            "Publication dans un média CI comme expert du secteur",
+            "Réseau 500+ professionnels CI actifs"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Responsabilité formelle — apprentissage gestion équipe",
+        "mois_6": "Leader associatif — réseau institutionnel CI actif",
+        "annee_1": "Référence dans son secteur ou domaine",
+        "annee_3": "Leader reconnu — opportunités via réseau institutionnel",
+        "impact_salaire": "+5 à +15% indirectement via réseau et positions",
+        "score_employabilite": 80,
+        "monetisation_possible": "Indirect — réseau menant aux meilleures opportunités"
+      }
+    },
+    {
+      "id": "A028",
+      "nom": "Coaching mental / Développement personnel intensif",
+      "categorie": "Bien-être & Développement personnel",
+      "description": "Suivre un programme de coaching individuel ou de groupe, de développement de la confiance, de la motivation ou de la gestion des blocages. Permet de lever les freins personnels qui empêchent d'atteindre son potentiel.",
+      "competences_developpees": [
+        "Connaissance approfondie de soi",
+        "Gestion des croyances limitantes",
+        "Fixation et poursuite d'objectifs SMART",
+        "Résilience psychologique",
+        "Intelligence émotionnelle",
+        "Communication assertive"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — particulièrement pour les leaders, entrepreneurs et profils en reconversion"
+      ],
+      "profils_recommandes": [
+        "en transition",
+        "bloqué",
+        "ambitieux cherchant à se débloquer"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "1 séance bi-hebdomadaire pendant 3 à 6 mois",
+      "accessibilite": "Modérée (coût variable : 50 à 200€/séance ou groupes moins coûteux)",
+      "impact_carriere": "Très élevé pour les profils qui ont des freins identifiés",
+      "soft_skills_gagnees": [
+        "Confiance en soi",
+        "Clarté d'objectifs",
+        "Assertivité"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📈 En boom — santé mentale professionnelle priorité",
+        "score_employabilite": 75
+      },
+      "statistiques_emploi": {
+        "impact_performance": "+30% atteinte objectifs après coaching intensif (ICF 2023)",
+        "roi_coaching": "1 EUR investi coaching = 8 EUR ROI (ICF 2021)"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect mais fort — confiance = meilleure négociation salariale",
+        "executive_coaching_ci": "Coachs executifs CI = 150 000 – 500 000 FCFA/séance pour coachs reconnus"
+      },
+      "alertes_marche": [
+        "🎯 ICF certifié = condition pour devenir coach profitable",
+        "💰 Executive coaching CI = marché 100M FCFA/an en croissance"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir son approche de développement personnel",
+          "actions": [
+            "Coaching individuel ICF certifié (15k-50k FCFA/séance)",
+            "Programme structuré : 'The Artist's Way' de Julia Cameron",
+            "Journaling intensif quotidien : 3 pages le matin (Morning Pages)"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Travail sur les croyances limitantes",
+          "actions": [
+            "Identifier ses 3 principales croyances limitantes professionnelles",
+            "Techniques TCC (Thérapie Cognitivo-Comportementale) en autocoaching",
+            "Lire 'Mindset' de Carol Dweck — fondamental"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Programme de coaching structuré",
+          "actions": [
+            "10 sessions de coaching avec un professionnel ICF CI",
+            "Objectifs SMART définis et suivis",
+            "Accountability partner : se check in toutes les semaines avec quelqu'un"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Transformation visible",
+          "actions": [
+            "3 nouveaux comportements positifs installés durablement",
+            "Confiance en soi mesurable dans les présentations et négociations",
+            "Réseaux plus faciles — moins de procrastination"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Leader développé",
+          "actions": [
+            "Vision personnelle et professionnelle clairement définie à 10 ans",
+            "Habitudes de haute performance ancrées (sport, lecture, méditation, réseau)",
+            "Mentor actif pour d'autres dans son réseau"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Clarté mentale — 3 comportements limitants identifiés",
+        "mois_6": "Confiance renforcée — prise de décision plus rapide",
+        "annee_1": "Leader développé — performance pro nettement supérieure",
+        "annee_3": "Potentiel dirigeant — coach pour d'autres",
+        "impact_salaire": "Indirect mais fort — confiance = meilleure négociation salariale",
+        "score_employabilite": 75,
+        "monetisation_possible": "Oui si certifié coach ICF : 100k-500k FCFA/séance"
+      }
+    },
+    {
+      "id": "A029",
+      "nom": "Veille technologique et sectorielle (newsletters, podcasts, Twitter/X, Substack)",
+      "categorie": "Tech & Numérique",
+      "description": "Mettre en place un système de veille active sur son secteur : newsletters spécialisées, podcasts experts, fils Twitter/X, Substack, rapports annuels. Être informé en premier confère un avantage compétitif et nourrit les conversations professionnelles.",
+      "competences_developpees": [
+        "Gestion de l'information et tri de sources",
+        "Pensée prospective",
+        "Culture sectorielle à jour",
+        "Détection de tendances émergentes",
+        "Capacité à synthétiser et partager l'information",
+        "Crédibilité et autorité dans les conversations"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — critique pour : Consultant, Marketeur, Journaliste,",
+        "Ingénieur, Analyste financier, Product Manager, DRH"
+      ],
+      "profils_recommandes": [
+        "curieux",
+        "stratège",
+        "analytique"
+      ],
+      "niveau_effort": "Faible",
+      "frequence_ideale": "30 minutes par jour",
+      "accessibilite": "Très haute (tout est gratuit ou quasi-gratuit)",
+      "impact_carriere": "Élevé — être à jour = être pertinent dans son secteur",
+      "soft_skills_gagnees": [
+        "Curiosité",
+        "Pensée critique",
+        "Synthèse"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 Critique — connaissance = avantage compétitif",
+        "score_employabilite": 85
+      },
+      "statistiques_emploi": {
+        "veille_active_impact": "+40% pertinence en entretien avec veille sectorielle active (LinkedIn)",
+        "thought_leadership": "+60% visibilité recruteurs avec articles de veille publiés"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+5 à +15% pour postes conseil et strategy"
+      },
+      "alertes_marche": [
+        "📰 Newsletter sectorielle hebdomadaire = preuve expertise — à citer en entretien",
+        "🎙️ Podcast africain sur son secteur = différenciateur exceptionnel encore rare"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Construire son système de veille",
+          "actions": [
+            "S'abonner à 5 newsletters clés de son secteur (Morning Brew Africa, Tech Cabal)",
+            "Créer des listes Twitter/X avec les 20 experts de son domaine",
+            "Google Alerts sur 5 mots-clés de son secteur"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Consommation quotidienne",
+          "actions": [
+            "30 minutes/matin de lecture sectorielle",
+            "1 podcast sectoriel par jour (pendant les transports ou sport)",
+            "Résumé hebdomadaire des 3 informations les plus importantes"
+          ],
+          "outil": "Notion pour organiser les informations importantes"
+        },
+        {
+          "mois": 3,
+          "etape": "Partage et thought leadership",
+          "actions": [
+            "1 post LinkedIn/semaine basé sur la veille",
+            "Partager les insights avec son équipe ou réseau WhatsApp CI",
+            "Newsletter mensuelle à ses connexions LinkedIn"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Expert reconnu sur son secteur",
+          "actions": [
+            "Être contacté pour des avis d'experts",
+            "Invité à commenter une actualité sectorielle CI",
+            "Newsletter sectorielle avec 200+ abonnés"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Référence sectorielle",
+          "actions": [
+            "500+ abonnés newsletter sectorielle",
+            "Invité speaker ou panéliste événement CI",
+            "Opportunités professionnelles inbound via réputation"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Culture sectorielle à jour — entretiens nettement plus percutants",
+        "mois_6": "Thought leader naissant — réseau engagé sur LinkedIn",
+        "annee_1": "Expert sectoriel reconnu — opportunités inbound",
+        "annee_3": "Conférencier ou conseiller sectoriel rémunéré",
+        "impact_salaire": "+5 à +15% pour postes conseil et stratégie",
+        "score_employabilite": 85,
+        "monetisation_possible": "Oui — newsletter payante ou consulting sectoriel"
+      }
+    },
+    {
+      "id": "A030",
+      "nom": "Danse (classique, contemporaine, urbaine, africaine, salsa…)",
+      "categorie": "Créativité & Arts",
+      "description": "Apprendre et pratiquer une danse régulièrement. La danse combine coordination physique, expression corporelle, musicalité et interaction sociale. Développe la conscience du corps, la confiance en soi et une forme d'intelligence kinesthésique.",
+      "competences_developpees": [
+        "Conscience et maîtrise du corps",
+        "Expression non verbale",
+        "Mémorisation de séquences complexes",
+        "Confiance en sa présence physique",
+        "Synchronisation et écoute du partenaire",
+        "Créativité expressive"
+      ],
+      "metiers_beneficiaires": [
+        "Acteur",
+        "Enseignant de danse",
+        "Comédien",
+        "Coach sportif",
+        "Thérapeute corporel",
+        "Manager (présence physique)",
+        "Formateur (dynamisme)",
+        "Commercial"
+      ],
+      "profils_recommandes": [
+        "expressif",
+        "artistique",
+        "social",
+        "cherchant la confiance corporelle"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "1 à 2 cours par semaine",
+      "accessibilite": "Haute (cours collectifs accessibles, YouTube pour autodidactes)",
+      "impact_carriere": "Moyen — direct pour les métiers artistiques, indirect pour tous via la confiance",
+      "soft_skills_gagnees": [
+        "Confiance",
+        "Présence",
+        "Coordination"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📊 Stable — valorisation expression corporelle",
+        "score_employabilite": 62
+      },
+      "statistiques_emploi": {
+        "monetisation_possible": "Oui pour professeurs et créateurs contenus"
+      },
+      "impact_carriere_detail": {
+        "professeur_danse_ci": "200 000 – 800 000 FCFA/mois",
+        "danse_tiktok_viral": "Format viral TikTok CI le plus performant"
+      },
+      "alertes_marche": [
+        "🕺 Afrobeats international = marché en explosion — danseur CI demandé Europe/USA",
+        "🎥 Danse + création contenu TikTok = synergie parfaite pour monétisation"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Commencer des cours de danse",
+          "actions": [
+            "Afrobeats/Coupé-décalé : danse ivoirienne = avantage CI",
+            "Cours studio hebdomadaire Abidjan ou tutoriels YouTube (gratuits)",
+            "Danser 15 minutes/jour avec tutoriels en ligne"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Maîtrise d'un style",
+          "actions": [
+            "Maîtriser 20 mouvements de base de l'afrobeats",
+            "Première chorégraphie complète apprise",
+            "Se filmer et analyser pour progresser plus vite"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "TikTok danse CI (viral potential)",
+          "actions": [
+            "Compte TikTok danse afrobeats : 3 vidéos/semaine",
+            "Reproduire les tendances virales en ajoutant sa touche CI",
+            "Collaborations avec d'autres danseurs CI"
+          ],
+          "objectif": "10k abonnés TikTok en 3 mois avec contenu danse CI"
+        },
+        {
+          "mois": 6,
+          "etape": "Professeur ou créateur",
+          "actions": [
+            "Cours de danse particuliers : 15k-50k FCFA/heure",
+            "Cours en groupe : 5k FCFA × 20 élèves = 100k FCFA/cours",
+            "Events corporate : danseuse ou danseur animateur"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Artiste danse reconnu CI",
+          "actions": [
+            "Studio danse ou académie en ligne",
+            "Spectacles et events international si afrobeats global",
+            "TikTok 50k+ : partenariats marques mode et lifestyle CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Confiance physique — expression corporelle libérée",
+        "mois_6": "Danseur amateur avec présence magnétique",
+        "annee_1": "Professeur de danse ou créateur TikTok danse CI",
+        "annee_3": "Artiste danse reconnu CI ou international",
+        "impact_salaire": "Direct — cours : 100k-500k FCFA/mois, TikTok : 500k-2M",
+        "score_employabilite": 62,
+        "monetisation_possible": "Oui — cours, events, contenu TikTok"
+      }
+    },
+    {
+      "id": "A031",
+      "nom": "Gestion d'un club ou d'une équipe jeunesse (entraîneur, animateur, moniteur)",
+      "categorie": "Leadership & Bénévolat",
+      "description": "Coacher, entraîner ou animer un groupe de jeunes (équipe sportive, groupe scolaire, atelier). C'est l'un des contextes les plus formateurs pour développer des qualités de leader pédagogue et de gestion d'équipe diverse.",
+      "competences_developpees": [
+        "Pédagogie et transmission",
+        "Gestion de groupes hétérogènes",
+        "Autorité bienveillante",
+        "Gestion des conflits entre membres",
+        "Patience et adaptabilité",
+        "Communication avec les parents / tuteurs"
+      ],
+      "metiers_beneficiaires": [
+        "Enseignant",
+        "Formateur",
+        "DRH",
+        "Manager",
+        "Coach",
+        "Travailleur social",
+        "Médecin (pédiatrie)",
+        "Animateur socio-culturel"
+      ],
+      "profils_recommandes": [
+        "pédagogue naturel",
+        "patient",
+        "aimant la transmission"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "1 à 2 entraînements ou séances par semaine",
+      "accessibilite": "Très haute (clubs locaux cherchent toujours des bénévoles)",
+      "impact_carriere": "Élevé — preuve concrète de leadership et de responsabilité",
+      "soft_skills_gagnees": [
+        "Pédagogie",
+        "Patience",
+        "Leadership bienveillant"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📊 Stable — leadership pédagogique valorisé",
+        "score_employabilite": 78
+      },
+      "statistiques_emploi": {
+        "valorisation_education_rh": "Expérience entraîneur = preuve pédagogie concrète"
+      },
+      "impact_carriere_detail": {
+        "coaching_sportif_ci_fcfa": "100 000 – 500 000 FCFA/mois clubs formels"
+      },
+      "alertes_marche": [
+        "⚽ Entraîneur jeunes football CI = réseau parents aisés = networking premium",
+        "🎓 Formateur jeunes = expérience citée par 85% recruteurs éducation"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Rejoindre un club ou une équipe jeunesse",
+          "actions": [
+            "Football : coach équipe U15 dans son quartier CI",
+            "Scouting ou association jeunesse (JA Abidjan, Rotaract Youth)",
+            "Bénévolat dans un programme d'encadrement scolaire CI"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Développer son style de leadership",
+          "actions": [
+            "Apprendre les bases de la pédagogie jeunesse (YouTube ou YMCA formation)",
+            "Gérer les conflits dans son équipe de jeunes",
+            "Organiser 1 sortie ou compétition pour l'équipe"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Entraîneur reconnu",
+          "actions": [
+            "Équipe avec des résultats mesurables (tournois, progression)",
+            "Parents satisfaits et fidèles (réseau parents classe aisée Abidjan)",
+            "LinkedIn : 'Entraîneur équipe jeunes football CI — 2 ans, 20 joueurs'"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Leader jeunesse influent",
+          "actions": [
+            "Réseau de 50+ parents professionnels — networking de qualité",
+            "Certification entraîneur sportif CAF ou équivalent",
+            "Modèle de leadership pédagogique pour recruteurs enseignement et RH"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Patience et pédagogie développées — gestion d'équipes",
+        "mois_6": "Leader pédagogique reconnu — réseau parents professionnels",
+        "annee_1": "Entraîneur certifié — revenus complémentaires",
+        "annee_3": "Leader éducatif ou directeur programme jeunesse",
+        "impact_salaire": "Direct (coaching sportif 100k-500k FCFA/mois) + indirect réseau",
+        "score_employabilite": 78,
+        "monetisation_possible": "Oui — coaching jeunes, formation, académie sportive"
+      }
+    },
+    {
+      "id": "A032",
+      "nom": "Simulation d'entreprise / Mini-entreprise (JA, Enactus…)",
+      "categorie": "Finance & Entrepreneuriat",
+      "description": "Créer une mini-entreprise dans le cadre scolaire ou universitaire (Junior Entreprise, Enactus, concours entrepreneuriaux). Simuler la création et la gestion d'une entreprise réelle : business plan, vente, comptabilité, marketing.",
+      "competences_developpees": [
+        "Business model canvas",
+        "Gestion financière opérationnelle",
+        "Marketing et vente directe",
+        "Management d'une équipe projet",
+        "Présentation investisseur (pitching)",
+        "Résilience entrepreneuriale en conditions réelles"
+      ],
+      "metiers_beneficiaires": [
+        "Entrepreneur",
+        "Consultant",
+        "Chef de projet",
+        "Commercial",
+        "Marketeur",
+        "Analyste financier",
+        "Product Manager"
+      ],
+      "profils_recommandes": [
+        "ambitieux",
+        "créatif",
+        "compétitif",
+        "entreprenant"
+      ],
+      "niveau_effort": "Élevé",
+      "frequence_ideale": "Programme sur une année scolaire/universitaire",
+      "accessibilite": "Haute (programmes scolaires, universités, concours nationaux)",
+      "impact_carriere": "Très élevé — fortement valorisé en entretien pour les profils business et tech",
+      "soft_skills_gagnees": [
+        "Esprit entrepreneurial",
+        "Exécution",
+        "Gestion de l'incertitude"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "🚀 Fortement valorisé — mindset entrepreneurial",
+        "score_employabilite": 88
+      },
+      "statistiques_emploi": {
+        "impact_recruteurs_startup": "JA/Enactus = signal fort recruteurs startups et corporate",
+        "enactus_ci_reseau": "500+ professionnels actifs multinationales dans le réseau alumni CI"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+10 à +20% postes business development"
+      },
+      "alertes_marche": [
+        "🏆 JA Worldwide CI = compétition nationale avec récompenses et stages internationaux",
+        "💼 Mini-entreprise = seule activité scolaire simulant réalité business complète"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "S'inscrire dans un programme JA ou Enactus",
+          "actions": [
+            "Junior Achievement Côte d'Ivoire : programme mini-entreprise",
+            "Enactus UFHB CI : projets entrepreneuriaux universitaires",
+            "Créer ou rejoindre une mini-entreprise de 5-10 étudiants"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Lancer la mini-entreprise",
+          "actions": [
+            "Choisir un produit ou service à vendre à l'école (bouffe, service, artisanat)",
+            "Constituer le capital de départ (50k-100k FCFA collectifs)",
+            "Définir les rôles : CEO, CFO, CMO, COO"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Commercialisation et ventes",
+          "actions": [
+            "Vendre dans l'école et autour (stands, réseaux sociaux)",
+            "Tenir une comptabilité simple : recettes, dépenses, marge",
+            "Rapport hebdomadaire : résultats vs objectifs"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Compétition nationale JA",
+          "actions": [
+            "Préparer la présentation pour la compétition nationale JA CI",
+            "Business plan, pitch deck, démonstration produit",
+            "Prix cash + accès au réseau JA international"
+          ],
+          "gain_potentiel": "Prix JA CI : jusqu'à 5M FCFA + stage international"
+        },
+        {
+          "mois": 12,
+          "etape": "Expérience entrepreneuriale validée",
+          "actions": [
+            "Expérience complète de création, gestion et développement d'entreprise",
+            "Réseau alumni JA CI (500+ entrepreneurs)",
+            "Transition vers startup réelle ou emploi pro avec mindset entrepreneur"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Premières ventes — expérience commerciale concrète",
+        "mois_6": "Mini-entreprise opérationnelle — compétences business complètes",
+        "annee_1": "Entrepreneur junior diplômé JA — réseau solide",
+        "annee_3": "Fondateur startup ou manager business development",
+        "impact_salaire": "+10 à +20% postes business development + mindset entrepreneur",
+        "score_employabilite": 88,
+        "monetisation_possible": "Oui — profits de la mini-entreprise + prix compétitions"
+      }
+    },
+    {
+      "id": "A033",
+      "nom": "Bénévolat en alphabétisation / soutien scolaire",
+      "categorie": "Enseignement & Transmission",
+      "description": "Donner des cours particuliers ou du soutien scolaire à des enfants ou adultes défavorisés. Renforce les propres connaissances du bénévole tout en développant des compétences de pédagogie différenciée et de patience exceptionnelle.",
+      "competences_developpees": [
+        "Pédagogie adaptée",
+        "Patience et écoute",
+        "Maîtrise approfondie de sa matière",
+        "Sens du service",
+        "Créativité dans les méthodes d'explication",
+        "Gestion de la progression d'un apprenant"
+      ],
+      "metiers_beneficiaires": [
+        "Enseignant",
+        "Formateur",
+        "Travailleur social",
+        "Psychologue scolaire",
+        "DRH (formation)",
+        "Médecin (éducation thérapeutique)"
+      ],
+      "profils_recommandes": [
+        "pédagogue",
+        "empathique",
+        "engagé socialement"
+      ],
+      "niveau_effort": "Faible à modéré",
+      "frequence_ideale": "1 à 2 sessions par semaine",
+      "accessibilite": "Très haute (associations, quartiers, écoles)",
+      "impact_carriere": "Moyen à élevé pour les métiers de l'éducation et du social",
+      "soft_skills_gagnees": [
+        "Pédagogie",
+        "Empathie",
+        "Engagement"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📊 Valorisé ONG éducation — signal altruisme",
+        "score_employabilite": 72
+      },
+      "statistiques_emploi": {
+        "valorisation_ong_education": "Critère fort sélection ONG éducatives (UNICEF, Save the Children)"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "Indirect — élevé pour accès ONG internationales"
+      },
+      "alertes_marche": [
+        "🌍 Plan International CI recrute bénévoles alphabétisation — salaires ONG",
+        "📚 Alphabétisation numérique = spécialisation très demandée ONG tech CI"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Rejoindre une association d'alphabétisation CI",
+          "actions": [
+            "Plan International CI, Sos Talibés CI, UNICEF CI, Tostan CI",
+            "Session de sensibilisation et formation des bénévoles (1-2 jours)",
+            "Prendre en charge un groupe de 5-10 apprenants"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Enseigner les bases lecture/écriture",
+          "actions": [
+            "Programme REFLECT ou équivalent CI adapté adultes",
+            "Créer des supports pédagogiques adaptés au contexte africain",
+            "Mesurer les progrès hebdomadaires de chaque apprenant"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Alphabétisation numérique (différenciateur)",
+          "actions": [
+            "Enseigner smartphone, messagerie WhatsApp, recherche internet",
+            "Mobile money : Wave, Orange Money — indispensable en CI",
+            "Tablet ou smartphone recycled = outil pédagogique puissant"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Rapport d'impact",
+          "actions": [
+            "X apprenants passés de 0 à A1 en lecture (mesurable)",
+            "Témoignages vidéos ou écrits pour rapport association",
+            "LinkedIn : 'Formateur bénévole alphabétisation — impact 30 adultes'"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Formateur reconnu et candidat ONG",
+          "actions": [
+            "200h+ de bénévolat alphabétisation documentées",
+            "Réseau Plan International, UNICEF CI actif",
+            "Candidat privilégié pour postes éducation ONG internationales"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Compétences pédagogie adultes — empathie développée",
+        "mois_6": "30+ personnes alphabétisées — impact social mesurable",
+        "annee_1": "Formateur bénévole reconnu — réseau ONG éducatives CI",
+        "annee_3": "Chargé de programme éducation ONG (salaire ONG 1-3M FCFA/mois)",
+        "impact_salaire": "Indirect — accès emplois ONG bien rémunérés",
+        "score_employabilite": 72,
+        "monetisation_possible": "Indirect — salaires ONG éducation 1-3M FCFA/mois"
+      }
+    },
+    {
+      "id": "A034",
+      "nom": "Dessin technique / Modélisation 3D (Blender, Fusion 360, SketchUp)",
+      "categorie": "Tech & Numérique",
+      "description": "Apprendre la modélisation 3D avec des logiciels professionnels ou grand public. Développe la visualisation spatiale, la précision technique et une compétence transversale utile dans l'architecture, l'ingénierie, le design de produit et l'animation.",
+      "competences_developpees": [
+        "Visualisation spatiale et en 3 dimensions",
+        "Maîtrise des logiciels de modélisation",
+        "Précision technique et rigueur",
+        "Créativité formelle",
+        "Workflow de conception produit",
+        "Animation et rendu (bonus)"
+      ],
+      "metiers_beneficiaires": [
+        "Architecte",
+        "Ingénieur mécanique",
+        "Designer produit",
+        "Game designer",
+        "UX Designer (3D UI)",
+        "Animateur 3D",
+        "Ingénieur BIM"
+      ],
+      "profils_recommandes": [
+        "visuel",
+        "technique",
+        "créatif",
+        "spatial"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "2 à 3 heures par semaine",
+      "accessibilite": "Haute (Blender gratuit, nombreux tutoriels YouTube)",
+      "impact_carriere": "Élevé dans les métiers de l'ingénierie, du design et du jeu vidéo",
+      "soft_skills_gagnees": [
+        "Précision",
+        "Visualisation",
+        "Créativité technique"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📈 En forte croissance — 3D et gaming en expansion",
+        "score_employabilite": 82
+      },
+      "statistiques_emploi": {
+        "valorisation_archi_ingenierie": "Blender/Revit maîtrisés = +25% salaire vs CAD uniquement",
+        "gaming_africain_croissance": "+40%/an — modéleurs 3D très recherchés"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+15 à +30% pour postes architecture, game dev, animation",
+        "revenu_freelance_3d_usd_mois": "500 – 3 000 débutant, 3 000 – 8 000 senior"
+      },
+      "alertes_marche": [
+        "🎮 Game dev africaine en explosion — Unity + Blender = combo demandé",
+        "🏗️ Modélisation 3D BIM = compétence obligatoire grands projets CI depuis 2023"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Choisir le logiciel 3D selon son objectif",
+          "actions": [
+            "Blender (100% gratuit) : animation, modélisation, rendu cinématique",
+            "Autodesk Revit (gratuit étudiant) : architecture BIM",
+            "Fusion 360 (gratuit étudiant) : conception industrielle et impression 3D"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Tutoriels fondamentaux Blender/Revit",
+          "actions": [
+            "Blender Guru 'Beginner Tutorial Series' (YouTube, 100% gratuit)",
+            "Modéliser un objet simple en 3D (chaise, bâtiment, personnage)",
+            "Rendre (render) son premier visuel 3D réaliste"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Premier projet concret",
+          "actions": [
+            "Architecture CI : modéliser un logement local en 3D",
+            "Game dev : personnage 3D pour un jeu Unity",
+            "Animation : court-métrage 3D de 30 secondes"
+          ]
+        },
+        {
+          "mois": 5,
+          "etape": "Portfolio ArtStation",
+          "actions": [
+            "ArtStation : profil professionnel avec 5 œuvres 3D",
+            "Turbosquid ou CGTrader : vendre des assets 3D (revenus passifs)",
+            "Rejoindre communauté Blender Artists CI ou Africa"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Expert 3D reconnu",
+          "actions": [
+            "Portfolio 20+ œuvres — contrats freelance CI et internationaux",
+            "Upwork : modéliste 3D freelance 1 000-5 000 USD/projet",
+            "Game dev CI : Unity + Blender = startup jeu vidéo africaine"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Modéliste 3D débutant — 1er portfolio créé",
+        "mois_6": "Modéliste confirmé — revenus passifs (vente assets 3D)",
+        "annee_1": "Expert 3D reconnu — freelance CI et international",
+        "annee_3": "Studio 3D ou game developer CI",
+        "impact_salaire": "+15 à +30% pour postes architecture, game dev, animation",
+        "score_employabilite": 82,
+        "monetisation_possible": "Oui — freelance 3D : 500-5 000 USD/projet"
+      }
+    },
+    {
+      "id": "A035",
+      "nom": "Écriture de code / Automatisation (macros, scripts, no-code)",
+      "categorie": "Tech & Numérique",
+      "description": "Automatiser des tâches répétitives avec des scripts Python, des macros Excel/Google Sheets, ou des outils no-code (Zapier, Make/Integromat). Même sans être développeur, cette compétence est un multiplicateur d'efficacité professionnelle.",
+      "competences_developpees": [
+        "Logique de programmation et algorithmique de base",
+        "Automatisation de processus (RPA)",
+        "Gestion et transformation de données",
+        "Gain de productivité personnelle",
+        "Compréhension des systèmes numériques",
+        "Python / VBA / Zapier selon le niveau"
+      ],
+      "metiers_beneficiaires": [
+        "Comptable",
+        "Data Analyst",
+        "Chef de projet",
+        "DRH",
+        "Consultant",
+        "Marketeur",
+        "Logisticien",
+        "Office manager",
+        "Directeur financier"
+      ],
+      "profils_recommandes": [
+        "méthodique",
+        "efficace",
+        "cherchant à s'améliorer",
+        "non-développeur souhaitant acquérir des bases tech"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "2 à 3 heures par semaine",
+      "accessibilite": "Très haute (Python gratuit, Automate the Boring Stuff — gratuit en ligne)",
+      "impact_carriere": "Très élevé — dans tous les secteurs, l'automatisation est une compétence rare et valorisée",
+      "soft_skills_gagnees": [
+        "Rigueur",
+        "Efficacité",
+        "Curiosité technique"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 ROI exceptionnel — productivité x5",
+        "score_employabilite": 90
+      },
+      "statistiques_emploi": {
+        "valorisation_tous_secteurs": "Automatisation = compétence rare dans 90% des entreprises CI",
+        "gain_temps_pct": "60-80% sur tâches répétitives"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+15 à +30% immédiat pour profils non-tech qui maîtrisent automatisation"
+      },
+      "alertes_marche": [
+        "⚡ Python pour Excel = peut doubler salaire d'un comptable ou logisticien CI",
+        "🤖 Make (ex-Integromat) + ChatGPT = automatisation no-code accessible à tous"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Identifier les tâches répétitives à automatiser",
+          "actions": [
+            "Lister 5 tâches manuelles dans son travail actuel (Excel, emails, reporting)",
+            "'Automate the Boring Stuff with Python' (gratuit en ligne)",
+            "Python basique : variables, boucles, fonctions — 2h/jour"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Premier script d'automatisation",
+          "actions": [
+            "Script Python qui automatise un rapport Excel récurrent",
+            "OU Zapier pour connecter 2 outils sans coder (plan gratuit)",
+            "Économiser 1-2 heures par semaine avec le premier script"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Excel VBA ou Power Automate",
+          "actions": [
+            "Macro Excel VBA pour les non-développeurs",
+            "Microsoft Power Automate (Microsoft 365) pour flux de travail",
+            "Automatiser le reporting mensuel entier"
+          ],
+          "objectif": "Économiser 4-8 heures par mois grâce à l'automatisation"
+        },
+        {
+          "mois": 6,
+          "etape": "Portfolio d'automatisations",
+          "actions": [
+            "3-5 automatisations documentées et partagées sur LinkedIn",
+            "Proposer à son employeur d'automatiser d'autres processus CI",
+            "Former 2-3 collègues aux bases de l'automatisation"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Expert automation reconnu",
+          "actions": [
+            "Automatisation complète du département ou des processus clés",
+            "Consultance automation pour PME CI (300k-700k FCFA/mission)",
+            "Profil rare et très valorisé dans toutes les industries CI"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "10-20 heures économisées/mois — valeur ajoutée immédiate mesurable",
+        "mois_6": "Automatisation dept. complète — productivité x2-x3",
+        "annee_1": "Expert automation reconnu — propositions de promotion",
+        "annee_3": "Consultant automation ou Python Developer partiel",
+        "impact_salaire": "+15 à +30% immédiat pour profils non-tech CI",
+        "score_employabilite": 90,
+        "monetisation_possible": "Oui — consulting automation 300k-700k FCFA/mission"
+      }
+    },
+    {
+      "id": "A036",
+      "nom": "Photographie professionnelle / Retouche photo",
+      "categorie": "Créativité & Arts",
+      "description": "Apprendre la photographie au-delà du smartphone : maîtrise du reflex ou hybride, composition, lumière, post-traitement (Lightroom, Photoshop). Développe l'œil artistique, la précision technique et peut devenir un complément de revenus.",
+      "competences_developpees": [
+        "Composition et cadrage",
+        "Gestion de la lumière naturelle et artificielle",
+        "Post-traitement numérique",
+        "Attention au détail",
+        "Narration visuelle",
+        "Technique et créativité simultanées"
+      ],
+      "metiers_beneficiaires": [
+        "Community Manager",
+        "Graphiste",
+        "Journaliste",
+        "Architecte",
+        "Marketeur",
+        "UX Designer",
+        "Créateur de contenu"
+      ],
+      "profils_recommandes": [
+        "créatif",
+        "visuel",
+        "observateur",
+        "sensible au détail"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "1 à 2 sorties photo par semaine",
+      "accessibilite": "Modérée à haute (investissement matériel possible, smartphone accepté)",
+      "impact_carriere": "Moyen à élevé pour les métiers de la communication et du digital",
+      "soft_skills_gagnees": [
+        "Observation",
+        "Sens esthétique",
+        "Attention au détail"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "📊 Stable — marché événementiel en croissance CI",
+        "score_employabilite": 72
+      },
+      "statistiques_emploi": {
+        "monetisation_possible": "Oui via événements, portraits, e-commerce"
+      },
+      "impact_carriere_detail": {
+        "photographe_evenement_ci_fcfa": "150 000 – 800 000 FCFA/événement",
+        "revenu_instagram_partenariats": "50k – 300k FCFA/post pour comptes 10k+ abonnés"
+      },
+      "alertes_marche": [
+        "📸 Photographe mariage haut de gamme Abidjan = 500k – 2M FCFA/cérémonie",
+        "🌍 Getty Images/Reuters recrutent photographes africains locaux"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Équipement de base photography",
+          "actions": [
+            "Smartphone récent suffisant pour débuter (iPhone ou Samsung ≥ 12 Mpx)",
+            "Tripod 10 000-20 000 FCFA (Jumia CI)",
+            "Apprendre les règles de composition : règle des tiers, lumière naturelle"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Maîtrise des fondamentaux",
+          "actions": [
+            "Exposition, balance des blancs, profondeur de champ",
+            "Lightroom Mobile (gratuit) : retouche photo de base",
+            "Photographier 100 photos par jour — volume = apprentissage"
+          ],
+          "style_porteur": "Food photography, architecture CI, portraits lifestyle"
+        },
+        {
+          "mois": 3,
+          "etape": "Niche et portfolio",
+          "actions": [
+            "Choisir 1 niche : événementiel, food, architecture, portrait",
+            "20 photos de qualité publiées sur Instagram et Unsplash",
+            "500px ou Behance : portfolio photographe"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Clients et revenus",
+          "actions": [
+            "Photographe mariage ou événement CI : 150k-800k FCFA/event",
+            "Photos corporate (équipes, produits) : 100k-500k FCFA/session",
+            "Stock photos : Getty Images, Shutterstock (revenus passifs USD)"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Photographe professionnel CI reconnu",
+          "actions": [
+            "Portfolio 100+ photos professionnelles publiées",
+            "5-10 clients récurrents (agences, entreprises, particuliers aisés CI)",
+            "Revenu photographe : 500k-3M FCFA/mois selon clientèle"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Œil photographique développé — 1er portfolio en ligne",
+        "mois_6": "Photographe semi-pro — 1ers clients",
+        "annee_1": "Photographe professionnel CI reconnu",
+        "annee_3": "Studio photo ou agence visuelle CI",
+        "impact_salaire": "Direct — 500k-3M FCFA/mois selon spécialité",
+        "score_employabilite": 72,
+        "monetisation_possible": "Oui — événements, corporate, stock photos"
+      }
+    },
+    {
+      "id": "A037",
+      "nom": "Organisation d'événements (conférences, soirées, forums, concours)",
+      "categorie": "Leadership & Bénévolat",
+      "description": "Organiser et coordonner des événements de toute taille : conférence universitaire, forum emploi, soirée associative, concours. Développe des compétences de gestion de projet event, de logistique et de relation partenaires.",
+      "competences_developpees": [
+        "Gestion de projet event",
+        "Logistique et planification",
+        "Budget et sponsors",
+        "Communication et promotion",
+        "Gestion de prestataires",
+        "Leadership en conditions réelles de stress"
+      ],
+      "metiers_beneficiaires": [
+        "Chef de projet",
+        "Event manager",
+        "Marketeur",
+        "DRH",
+        "Manager",
+        "Entrepreneur",
+        "Commercial",
+        "Consultant"
+      ],
+      "profils_recommandes": [
+        "organisé",
+        "sociable",
+        "leader",
+        "dynamique"
+      ],
+      "niveau_effort": "Élevé (ponctuel et intense)",
+      "frequence_ideale": "1 à 3 événements par an",
+      "accessibilite": "Haute (associations, universités, clubs)",
+      "impact_carriere": "Élevé — expérience concrète et mesurable de gestion de projet",
+      "soft_skills_gagnees": [
+        "Organisation",
+        "Sang-froid",
+        "Leadership opérationnel"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": false,
+      "tendance_marche": {
+        "statut": "🚀 Fortement valorisé — PM event en forte demande",
+        "score_employabilite": 85
+      },
+      "statistiques_emploi": {
+        "impact_pm_experience": "Organisation événement réel = +1-2 ans expérience PM estimée par recruteurs",
+        "marche_eventiel_ci": "100 Mds FCFA/an marché corporate CI"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+10 à +20% postes PM, marketing, communication",
+        "event_manager_freelance_ci": "500 000 – 5 000 000 FCFA/événement corporate"
+      },
+      "alertes_marche": [
+        "🎪 Forum Emploi CI = partenariat organisateurs = accès recruteurs premium",
+        "🏢 Team building corporate = marché 500M FCFA/an CI — organisateurs très demandés"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Organiser un premier événement (petit)",
+          "actions": [
+            "Proposer d'organiser un afterwork ou meeting professionnel CI (20-50 personnes)",
+            "Définir le concept, les speakers, le lieu, le budget",
+            "Gérer la logistique : invitations, confirmer, coordonner le jour J"
+          ]
+        },
+        {
+          "mois": 3,
+          "etape": "Événement de taille moyenne",
+          "actions": [
+            "Forum étudiants, conférence sectorielle CI (100-200 personnes)",
+            "Démarcher 2-3 sponsors pour financement",
+            "Gérer 3-5 prestataires (traiteur, sécurité, sono)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Retour sur investissement",
+          "actions": [
+            "Rapport post-événement : budget, participants, impact",
+            "Témoignage sponsors et participants sur LinkedIn",
+            "Équipe de 3-5 bénévoles formés et gérés"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Event Manager freelance ou reconnu",
+          "actions": [
+            "3-5 événements organisés avec résultats documentés",
+            "Tarif event manager freelance : 500k-2M FCFA/événement corporate",
+            "Partenariats récurrents avec entreprises CI (programme annuel)"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "1er événement réussi — confiance et compétences PM",
+        "mois_6": "Gestionnaire d'événements confirmé — réseau élargi",
+        "annee_1": "Event Manager freelance reconnu — revenus directs",
+        "annee_3": "Agence événementielle ou directeur événements groupe",
+        "impact_salaire": "Direct — 500k-5M FCFA/événement corporate CI",
+        "score_employabilite": 85,
+        "monetisation_possible": "Oui — event manager freelance CI très demandé"
+      }
+    },
+    {
+      "id": "A038",
+      "nom": "Sommeil, nutrition et hygiène de vie optimisés",
+      "categorie": "Bien-être & Développement personnel",
+      "description": "Adopter une approche scientifique et intentionnelle de son hygiène de vie : cycles de sommeil optimisés, alimentation adaptée à ses objectifs, hydratation, gestion des écrans. Le cerveau et le corps sont les premiers outils professionnels.",
+      "competences_developpees": [
+        "Gestion de l'énergie et de la productivité",
+        "Connaissance de la biologie humaine appliquée",
+        "Discipline comportementale",
+        "Récupération cognitive",
+        "Prévention du burnout",
+        "Performance intellectuelle durable"
+      ],
+      "metiers_beneficiaires": [
+        "Tous les métiers — critical pour : Médecin, Pilote, Chirurgien, Manager,",
+        "Développeur, Trader, Athlète, Entrepreneur, Data Scientist"
+      ],
+      "profils_recommandes": [
+        "tous profils — souvent négligé par les profils très ambitieux"
+      ],
+      "niveau_effort": "Faible (habitudes à installer progressivement)",
+      "frequence_ideale": "Habitudes quotidiennes",
+      "accessibilite": "Très haute (connaissances disponibles gratuitement)",
+      "impact_carriere": "Très élevé — la santé est le fondement de toute performance durable",
+      "soft_skills_gagnees": [
+        "Discipline",
+        "Conscience de soi",
+        "Gestion de l'énergie"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📈 En boom — bien-être et performance valorisés",
+        "score_employabilite": 70
+      },
+      "statistiques_emploi": {
+        "impact_performance": "+20% productivité avec sommeil optimal (7-9h)",
+        "correlation_sante_leadership": "85% CEO Fortune 500 pratiquent sport + alimentation optimisée"
+      },
+      "impact_carriere_detail": {
+        "coach_bienetre_ci": "500 000 – 2 000 000 FCFA/mois en libéral"
+      },
+      "alertes_marche": [
+        "💪 Biohacking = pratique des top performers mondiaux",
+        "🌿 Nutrithérapeute + coaching bien-être = niche premium émergente Abidjan"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Audit de ses habitudes actuelles",
+          "actions": [
+            "Tracker sommeil : SleepCycle app (gratuit) pendant 2 semaines",
+            "Journal alimentaire : noter tout ce qu'on mange pendant 1 semaine",
+            "Niveau d'énergie : noter de 1 à 10 chaque matin et soir"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Optimisation du sommeil",
+          "actions": [
+            "Objectif : 7-8h de sommeil à heure fixe",
+            "Pas d'écran 1h avant dormir — lumière bleue bloquée",
+            "Température chambre : 18-20°C si possible, ventilateur CI"
+          ],
+          "impact_immediat": "+20% productivité mesurée dès la 2ème semaine"
+        },
+        {
+          "mois": 3,
+          "etape": "Nutrition optimisée",
+          "actions": [
+            "Réduire le sucre, augmenter les protéines et légumes verts",
+            "Hydratation : 2.5-3L eau/jour minimum (climat CI tropical)",
+            "1 repas par jour préparé maison — contrôle ingrédients"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Routine haute performance",
+          "actions": [
+            "Routine matinale : réveil 5h30, sport, méditation, lecture (1h total)",
+            "Revue hebdomadaire : objectifs atteints, ajustements",
+            "Tracker habitudes : Habitica ou simple tableur (gratuitement)"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Biohacker établi",
+          "actions": [
+            "Performance professionnelle mesurée +30-50% vs avant",
+            "Énergie constante toute la journée — plus de fatigue mid-afternoon",
+            "Coach bien-être possible si certifié"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Énergie +20% — productivité mesurée en hausse",
+        "mois_6": "Routine haute performance installée — stress réduit",
+        "annee_1": "Performance pro nettement supérieure — image de leader",
+        "annee_3": "Expert bien-être ou coach santé certifié",
+        "impact_salaire": "Indirect mais fort — performance = progression accélérée",
+        "score_employabilite": 70,
+        "monetisation_possible": "Oui si coach bien-être certifié : 500k-2M FCFA/mois"
+      }
+    },
+    {
+      "id": "A039",
+      "nom": "Participation à des compétitions académiques (olympiades, concours scientifiques)",
+      "categorie": "Sciences & Recherche",
+      "description": "Concourir dans des olympiades (mathématiques, physique, informatique, biologie) ou des concours scientifiques nationaux. Pousse à l'excellence académique, développe le goût du dépassement intellectuel et signale une rigueur rare.",
+      "competences_developpees": [
+        "Maîtrise avancée dans une discipline",
+        "Résolution de problèmes complexes et inédits",
+        "Travail intense et concentré",
+        "Gestion de la compétition intellectuelle",
+        "Rigueur et méthode scientifique",
+        "Confiance en ses capacités intellectuelles"
+      ],
+      "metiers_beneficiaires": [
+        "Mathématicien",
+        "Chercheur",
+        "Ingénieur IA",
+        "Data Scientist",
+        "Physicien",
+        "Informaticien",
+        "Ingénieur",
+        "Doctorant"
+      ],
+      "profils_recommandes": [
+        "excellence académique",
+        "analytique",
+        "compétitif intellectuellement"
+      ],
+      "niveau_effort": "Élevé",
+      "frequence_ideale": "Préparation intensive sur quelques mois par an",
+      "accessibilite": "Modérée (sélection scolaire, mais accessible à tous via l'entraînement)",
+      "impact_carriere": "Très élevé pour les profils scientifiques et ingénierie",
+      "soft_skills_gagnees": [
+        "Excellence",
+        "Rigueur",
+        "Mental de compétiteur"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "🔥 Exceptionnel — excellence académique = passeport international",
+        "score_employabilite": 95
+      },
+      "statistiques_emploi": {
+        "impact_laureat_olympiades": "Lauréat olympiades math/info = recrutement direct GAFAM sans entretien classique"
+      },
+      "impact_carriere_detail": {
+        "impact_salaire": "+30 à +50% pour lauréats compétitions internationales",
+        "competitions_ci": [
+          "Olympiades Mathématiques CI",
+          "Concours Kangourou",
+          "IOI via ANIF CI"
+        ]
+      },
+      "alertes_marche": [
+        "🏆 Médaille IMO = admission directe MIT, Cambridge, Polytechnique sans concours",
+        "💻 IOI = Google/DeepMind recrutent directement les finalistes"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Identifier la compétition cible",
+          "actions": [
+            "Olympiades Mathématiques CI (MENA CI)",
+            "Concours Kangourou — mathématiques",
+            "IOI (Informatique) via ANIF CI",
+            "Concours Orange Fondation Afrique (innovation)"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Préparation intensive",
+          "actions": [
+            "Annales des 5 dernières années de la compétition cible",
+            "Khan Academy + Art of Problem Solving (mathématiques)",
+            "LeetCode (informatique) : 2 problèmes/jour"
+          ]
+        },
+        {
+          "mois": 4,
+          "etape": "Compétitions de préparation",
+          "actions": [
+            "Concours locaux internes (lycée, université)",
+            "Olympiades régionales CEDEAO si accessibles",
+            "Trouver un mentor (professeur, ancien lauréat)"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Participation compétition nationale",
+          "actions": [
+            "Participer à l'olympiade nationale CI dans sa discipline",
+            "Médaille ou top 10% = signal exceptionnel pour tout recruteur",
+            "Publication de la participation et du résultat sur LinkedIn"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Compétitions internationales",
+          "actions": [
+            "IMO (International Mathematical Olympiad)",
+            "IOI (International Olympiad Informatics)",
+            "Lauréat IMO = admission directe MIT, Cambridge, Polytechnique"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "Niveau technique nettement supérieur à ses pairs",
+        "mois_6": "Lauréat national potentiel — profil d'exception",
+        "annee_1": "Médaillé olympiade — bourse internationale possible",
+        "annee_3": "Ingénieur IA / chercheur recruté directement par GAFAM",
+        "impact_salaire": "+30 à +50% vs profils académiques normaux",
+        "score_employabilite": 95,
+        "monetisation_possible": "Oui — prix cash, bourses, et emplois d'exception"
+      }
+    },
+    {
+      "id": "A040",
+      "nom": "Gestion de communauté en ligne (Discord, forum, groupe Facebook…)",
+      "categorie": "Réseau & Communauté",
+      "description": "Créer ou gérer une communauté en ligne sur un sujet de passion ou professionnel. Développe les compétences de modération, d'animation, de croissance organique et de gestion de personnes à distance — compétences clés dans l'économie digitale.",
+      "competences_developpees": [
+        "Animation et modération de communauté",
+        "Stratégie de croissance organique",
+        "Gestion de conflits à distance",
+        "Communication digitale",
+        "Empathie et intelligence collective",
+        "Data analysis de communauté (engagement metrics)"
+      ],
+      "metiers_beneficiaires": [
+        "Community Manager",
+        "Product Manager",
+        "DRH",
+        "Marketeur",
+        "Entrepreneur (para-social avec ses clients)",
+        "Formateur en ligne"
+      ],
+      "profils_recommandes": [
+        "sociable digital",
+        "empathique",
+        "organisé",
+        "créateur de lien"
+      ],
+      "niveau_effort": "Modéré",
+      "frequence_ideale": "Animation quotidienne légère + modération",
+      "accessibilite": "Très haute (outils gratuits : Discord, Facebook Groups, Reddit)",
+      "impact_carriere": "Élevé dans les métiers numériques et du marketing relationnel",
+      "soft_skills_gagnees": [
+        "Leadership communautaire",
+        "Empathie",
+        "Communication"
+      ],
+      "en_afrique_occidentale": true,
+      "en_ligne_possible": true,
+      "tendance_marche": {
+        "statut": "📈 En boom — communautés en ligne = actif économique",
+        "score_employabilite": 82
+      },
+      "statistiques_emploi": {
+        "monetisation_directe": "Oui via abonnements, coaching, sponsoring",
+        "revenus_discord_premium_fcfa": "200k – 2M FCFA/mois pour créateurs actifs CI"
+      },
+      "impact_carriere_detail": {
+        "cas_concrets_ci": [
+          "Groupe WhatsApp investisseurs CI 5000+ membres",
+          "Discord traders BRVM payant 5000 FCFA/mois/membre",
+          "Facebook Group Entrepreneurs CI — influence et partenariats"
+        ]
+      },
+      "alertes_marche": [
+        "📱 Telegram CI = réseau professionnel sous-exploité — groupes payants = nouveau modèle",
+        "💼 Gestionnaire communauté = compétence CM certifiable et facturable"
+      ],
+      "plan_action": [
+        {
+          "mois": 1,
+          "etape": "Créer une communauté autour d'une passion ou expertise",
+          "actions": [
+            "Sujet : investissement BRVM, tech CI, entrepreneuriat, cuisine africaine",
+            "Plateformes CI actives : Telegram (le plus actif), WhatsApp, Discord",
+            "Inviter les 50 premiers membres de son réseau proche"
+          ]
+        },
+        {
+          "mois": 2,
+          "etape": "Animer et modérer",
+          "actions": [
+            "1 contenu exclusif/jour (article, tip, opportunité, insight)",
+            "Inviter des experts en live audio ou question/réponse",
+            "Règles claires : anti-spam, respect, valeur obligatoire"
+          ],
+          "objectif": "200 membres actifs en 2 mois"
+        },
+        {
+          "mois": 4,
+          "etape": "Croissance organique",
+          "actions": [
+            "Programme d'ambassadeurs : membres actifs qui recrutent",
+            "Partenariats avec d'autres communautés CI",
+            "500+ membres — 5 000 FCFA/mois si payant = 2.5M FCFA/mois potentiel"
+          ]
+        },
+        {
+          "mois": 6,
+          "etape": "Monétisation",
+          "actions": [
+            "Tier payant : accès exclusifs, mentoring, networking premium",
+            "Sponsoring par des marques ou services CI",
+            "Événements payants : conférences, bootcamps"
+          ]
+        },
+        {
+          "mois": 12,
+          "etape": "Communauté leader CI",
+          "actions": [
+            "2 000+ membres actifs — communauté de référence dans sa niche",
+            "Revenu : 1M-5M FCFA/mois (abonnements + sponsoring + events)",
+            "Influence et opportunités professionnelles inbound"
+          ]
+        }
+      ],
+      "simulateur_impact": {
+        "mois_3": "200 membres — communauté active naissante",
+        "mois_6": "500+ membres — premiers revenus monétisation",
+        "annee_1": "2 000+ membres — communauté de référence CI",
+        "annee_3": "10 000+ membres — influence majeure et revenus solides",
+        "impact_salaire": "Direct — 500k à 5M FCFA/mois selon taille communauté",
+        "score_employabilite": 82,
+        "monetisation_possible": "Oui — abonnements, sponsoring, events"
+      }
+    }
+  ],
+  "matrices_recommandations": {
+    "description": "Matrice de recommandation croisée : pour chaque secteur métier, les activités les plus impactantes à prioriser.",
+    "par_secteur": {
+      "Technologie & Numérique": {
+        "activites_prioritaires": [
+          "A010",
+          "A011",
+          "A021",
+          "A012",
+          "A029",
+          "A034",
+          "A035"
+        ],
+        "activites_complementaires": [
+          "A020",
+          "A025",
+          "A001",
+          "A002",
+          "A038"
+        ],
+        "activites_differenciantes": [
+          "A007",
+          "A008",
+          "A017",
+          "A027"
+        ]
+      },
+      "Santé & Médecine": {
+        "activites_prioritaires": [
+          "A003",
+          "A009",
+          "A038",
+          "A004",
+          "A033"
+        ],
+        "activites_complementaires": [
+          "A018",
+          "A025",
+          "A001",
+          "A002"
+        ],
+        "activites_differenciantes": [
+          "A007",
+          "A028",
+          "A019"
+        ]
+      },
+      "Finance & Comptabilité": {
+        "activites_prioritaires": [
+          "A013",
+          "A020",
+          "A011",
+          "A004",
+          "A029"
+        ],
+        "activites_complementaires": [
+          "A025",
+          "A032",
+          "A007",
+          "A002"
+        ],
+        "activites_differenciantes": [
+          "A017",
+          "A035",
+          "A012"
+        ]
+      },
+      "Droit & Justice": {
+        "activites_prioritaires": [
+          "A007",
+          "A017",
+          "A004",
+          "A016",
+          "A039"
+        ],
+        "activites_complementaires": [
+          "A025",
+          "A009",
+          "A005",
+          "A027"
+        ],
+        "activites_differenciantes": [
+          "A028",
+          "A003",
+          "A001"
+        ]
+      },
+      "Marketing & Communication": {
+        "activites_prioritaires": [
+          "A008",
+          "A007",
+          "A015",
+          "A006",
+          "A025"
+        ],
+        "activites_complementaires": [
+          "A029",
+          "A011",
+          "A005",
+          "A003"
+        ],
+        "activites_differenciantes": [
+          "A040",
+          "A012",
+          "A024"
+        ]
+      },
+      "Éducation & Formation": {
+        "activites_prioritaires": [
+          "A033",
+          "A031",
+          "A007",
+          "A004",
+          "A016"
+        ],
+        "activites_complementaires": [
+          "A009",
+          "A018",
+          "A003",
+          "A014"
+        ],
+        "activites_differenciantes": [
+          "A019",
+          "A027",
+          "A017"
+        ]
+      },
+      "Construction & Architecture": {
+        "activites_prioritaires": [
+          "A034",
+          "A022",
+          "A026",
+          "A015",
+          "A001"
+        ],
+        "activites_complementaires": [
+          "A011",
+          "A025",
+          "A029",
+          "A038"
+        ],
+        "activites_differenciantes": [
+          "A007",
+          "A027",
+          "A023"
+        ]
+      },
+      "Entrepreneuriat": {
+        "activites_prioritaires": [
+          "A012",
+          "A032",
+          "A007",
+          "A025",
+          "A013"
+        ],
+        "activites_complementaires": [
+          "A008",
+          "A029",
+          "A010",
+          "A027"
+        ],
+        "activites_differenciantes": [
+          "A018",
+          "A011",
+          "A037",
+          "A024"
+        ]
+      }
+    },
+    "par_profil_personnalite": {
+      "Introverti analytique": [
+        "A004",
+        "A020",
+        "A021",
+        "A013",
+        "A011",
+        "A002",
+        "A003"
+      ],
+      "Extraverti communicant": [
+        "A007",
+        "A008",
+        "A025",
+        "A016",
+        "A037",
+        "A001",
+        "A031"
+      ],
+      "Créatif artistique": [
+        "A014",
+        "A015",
+        "A006",
+        "A030",
+        "A036",
+        "A023",
+        "A016"
+      ],
+      "Leader stratège": [
+        "A027",
+        "A017",
+        "A020",
+        "A037",
+        "A032",
+        "A007",
+        "A018"
+      ],
+      "Technicien passionné": [
+        "A021",
+        "A026",
+        "A034",
+        "A035",
+        "A010",
+        "A011",
+        "A029"
+      ],
+      "Humaniste engagé": [
+        "A009",
+        "A033",
+        "A031",
+        "A018",
+        "A003",
+        "A028",
+        "A005"
+      ],
+      "Entrepreneur ambitieux": [
+        "A012",
+        "A032",
+        "A013",
+        "A025",
+        "A008",
+        "A007",
+        "A011"
+      ]
+    }
+  }
+}
