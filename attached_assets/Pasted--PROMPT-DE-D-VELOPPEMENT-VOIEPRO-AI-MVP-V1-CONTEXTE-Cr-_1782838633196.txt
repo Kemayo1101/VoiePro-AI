@@ -1,0 +1,707 @@
+# PROMPT DE DÉVELOPPEMENT – VOIEPRO AI (MVP V1)
+
+# CONTEXTE
+
+Créer un SaaS moderne nommé **VoiePro AI**.
+
+VoiePro AI est une plateforme d'orientation professionnelle et de découverte de potentiel alimentée par l'intelligence artificielle.
+
+Son objectif est d'aider une personne à découvrir :
+
+* Les métiers qui lui correspondent réellement.
+* Les formations à suivre.
+* Les compétences à développer.
+* Les activités qui favoriseront son évolution personnelle et professionnelle.
+
+Contrairement aux tests d'orientation classiques, VoiePro AI utilise un questionnaire intelligent et une analyse approfondie afin de produire un rapport personnalisé.
+
+L'objectif principal de cette première version est de créer un **MVP commercialisable**, simple, rapide et évolutif.
+
+---
+
+# OBJECTIFS DU MVP
+
+Permettre à un utilisateur de :
+
+1. Créer un compte.
+2. Répondre à un questionnaire intelligent.
+3. Recevoir une analyse personnalisée.
+4. Voir un aperçu gratuit de ses résultats.
+5. Acheter un rapport complet.
+6. Télécharger son rapport PDF.
+7. Recevoir automatiquement son rapport par email.
+
+---
+
+# STACK TECHNIQUE
+
+## Frontend
+
+* Next.js 15 (App Router)
+* TypeScript
+* Tailwind CSS
+* Shadcn UI
+* Framer Motion
+
+---
+
+## Backend
+
+* Next.js API Routes
+* Prisma ORM
+
+---
+
+## Base de données
+
+PostgreSQL via Supabase.
+
+---
+
+## Hébergement
+
+* Vercel
+* Supabase
+
+---
+
+# APIs À UTILISER
+
+---
+
+## 1. Jeko Checkout
+
+Utiliser Jeko Checkout pour :
+
+* paiement par carte bancaire ;
+* paiement Mobile Money ;
+* déblocage automatique des rapports après paiement.
+
+Variables :
+
+```env
+JEKO_PUBLIC_KEY=
+JEKO_SECRET_KEY=
+JEKO_BUSINESS_ID=
+```
+
+---
+
+## 2. Resend
+
+Utiliser Resend pour :
+
+* email de bienvenue ;
+* confirmation de paiement ;
+* envoi automatique du rapport PDF.
+
+```env
+RESEND_API_KEY=
+```
+
+# 3. PDF
+
+Remplacer React PDF.
+
+Utiliser exclusivement :
+
+```
+```
+
+```
+npm install pdfkit
+```
+
+Le rapport doit être généré avec **PDFKit**.
+
+Le PDF doit contenir :
+
+*  couverture VoiePro ; 
+*  logo ; 
+*  nom de l'utilisateur ; 
+*  résumé du profil ; 
+*  scores ; 
+*  métiers recommandés ; 
+*  formations ; 
+*  activités ; 
+*  salaires (Premium) ; 
+*  tendances du marché (Premium+) ; 
+*  statistiques d'employabilité (Premium+) ; 
+*  simulation de carrière (Premium+) ; 
+*  plan d'action personnalisé (Premium+). 
+
+Le design doit être élégant et professionnel.
+
+---
+
+# AUTHENTIFICATION PAR FIREBASE
+
+Créer un système avec :
+
+* Nom
+* Email
+  Mot de passe
+  Confirmer le mot de passe
+  Ou avec Google
+
+  Puis : 
+
+- vérification de l'email (facultative pour le MVP).
+
+  const firebaseConfig = {
+
+    apiKey: "AIzaSyDKuviqcx2_8rnG7nLym53m-t08szp-4NQ",
+
+    authDomain: "careerdna-ai.firebaseapp.com",
+
+    projectId: "careerdna-ai",
+
+    storageBucket: "careerdna-ai.firebasestorage.app",
+
+    messagingSenderId: "596002687612",
+
+    appId: "1:596002687612:web:98d26f20ebb6e8978f17f9"
+
+  };
+
+---
+
+# BASE DE DONNÉES
+
+développer un **moteur de questionnaire intelligent basé sur une base de données relationnelle**.
+
+Créer une base de données contenant plusieurs centaines de questions classées par catégories.
+
+Chaque question possède :
+
+* un identifiant unique ;
+* une catégorie ;
+* un niveau de difficulté ;
+* un objectif psychométrique ;
+* les réponses possibles ;
+* les conséquences de chaque réponse ;
+* les prochaines questions à afficher selon les réponses.
+
+Le moteur doit fonctionner comme un arbre de décision.
+
+Exemple :
+
+Si l'utilisateur répond :
+
+> "J'aime travailler avec les chiffres"
+
+alors le système privilégie automatiquement les questions liées à :
+
+* finance ;
+* comptabilité ;
+* data ;
+* ingénierie.
+
+Si l'utilisateur répond :
+
+> "Je préfère travailler avec des personnes"
+
+alors le moteur privilégie :
+
+* communication ;
+* santé ;
+* enseignement ;
+* commerce.
+
+Le questionnaire devient donc **adaptatif sans utiliser l'intelligence artificielle**.
+
+TABLE USERS
+
+* id
+* name
+* email
+* country
+* created_at
+
+---
+
+# TABLE JOBS
+
+Créer une base contenant au minimum **300 métiers**.
+
+Chaque métier contient :
+
+* titre
+* catégorie
+* description
+* compétences recherchées
+* traits de personnalité
+* niveau d'étude
+* salaire débutant
+* salaire moyen
+* salaire expert
+
+Les métiers doivent couvrir :
+
+* Informatique
+* Santé
+* Commerce
+* Artisanat
+* Industrie
+* Communication
+* Marketing
+* Finance
+* Éducation
+* Agriculture
+* BTP
+* Sécurité
+* Administration
+* Hôtellerie
+* Restauration
+* Transport
+* Arts
+* Sciences
+* Entrepreneuriat
+
+---
+
+# TABLE COURSES
+
+Créer plus de 1**000 formations**.
+
+Chaque formation contient :
+
+* nom
+* description
+* durée
+* niveau
+* compétences développées
+* métiers concernés
+
+---
+
+# TABLE ACTIVITIES
+
+Créer plus de **300 activités**.
+
+Exemples :
+
+* lecture
+* prise de parole
+* théâtre
+* sport
+* coding challenge
+* bénévolat
+* photographie
+* création de contenu
+* débat
+* réseautage
+  Robotique
+
+Chaque activité possède :
+
+* description
+* bénéfices
+* compétences développées
+
+
+**Base Salaires**
+
+Créer une base contenant les salaires par pays.
+
+Pour chaque métier :
+
+* salaire débutant
+* salaire intermédiaire
+  salaire expert
+
+# 3. Nouvelle base Tendances du marché
+
+Créer une base contenant les tendances du marché.
+
+Pour chaque métier :
+
+* évolution sur les 5 prochaines années ;
+* demande actuelle ;
+* tension sur le marché ;
+* niveau de recrutement ;
+* risque d'automatisation ;
+* perspectives d'évolution ;
+* secteurs qui recrutent.
+
+Afficher ces informations sous forme :
+
+* graphiques ;
+* jauges ;
+* badges.
+
+---
+
+# 4. Statistiques d'employabilité
+
+Créer une base dédiée.
+
+Pour chaque métier :
+
+* taux d'employabilité ;
+* facilité d'embauche ;
+* stabilité de l'emploi ;
+* mobilité internationale ;
+* potentiel salarial.
+
+Afficher ces données sous forme de graphiques interactifs.
+
+---
+
+# 5. Simulateur de vie
+
+Créer une nouvelle fonctionnalité Premium.
+
+Après avoir découvert son métier idéal, l'utilisateur peut simuler son avenir.
+
+Exemples :
+
+> Si je deviens Développeur Web
+
+Afficher :
+
+* salaire estimé ;
+* évolution sur 10 ans ;
+* compétences à acquérir ;
+* temps de formation ;
+* revenus cumulés.
+
+Même principe pour :
+
+* infirmier ;
+* artisan ;
+* entrepreneur ;
+* enseignant ;
+* etc.
+
+Le simulateur doit être alimenté par les bases de données internes.
+
+---
+
+# 6. Générateur de plan d'action
+
+Créer automatiquement un plan d'action personnalisé.
+
+Exemple :
+
+Semaine 1
+
+* Lire tel livre.
+
+Semaine 2
+
+* Développer telle compétence.
+
+Semaine 3
+
+* Réaliser un mini-projet.
+
+Mois 2
+
+* Suivre telle formation.
+
+Mois 3
+
+* Participer à telle activité.
+
+Le plan est entièrement généré à partir des données internes.
+
+---
+
+# PARCOURS UTILISATEUR
+
+## Écran d'accueil
+
+Titre :
+
+> **Découvre la voie professionnelle qui te correspond grâce à l'intelligence artificielle.**
+
+Bouton :
+
+> Commencer mon analyse
+
+---
+
+## Inscription
+
+Demander :
+
+* Nom
+  Email
+
+# Crée **trois modes d'analyse** :
+
+1. **Questionnaire intelligent** (le plus précis)
+2. **Description libre** (le plus rapide)
+3. **Mode hybride** (description libre + quelques questions ciblées si des informations importantes manquent)
+
+Le **mode hybride** donnera généralement les meilleurs résultats : le moteur analyse d'abord le texte de l'utilisateur, puis ne pose que les questions réellement nécessaires pour compléter le profil.
+
+---
+
+# QUESTIONNAIRE
+
+Chaque réponse influence les questions suivantes.
+
+Le questionnaire analyse :
+
+### Personnalité
+
+* Introversion
+* Extraversion
+* Leadership
+* Créativité
+* Discipline
+* Empathie
+* Curiosité
+* Résilience
+
+---
+
+### Centres d'intérêt
+
+* Technologie
+* Santé
+* Finance
+* Commerce
+* Artisanat
+* Enseignement
+* Arts
+* Agriculture
+* Sport
+
+---
+
+### Compétences
+
+* Communication
+* Vente
+* Analyse
+* Créativité
+* Organisation
+* Gestion
+* Résolution de problèmes
+
+---
+
+### Préférences professionnelles
+
+* Travail seul
+* Travail en équipe
+* Bureau
+* Terrain
+* Télétravail
+* Entrepreneuriat
+
+---
+
+### Objectifs
+
+* Salaire
+* Évolution
+* Liberté
+* Stabilité
+* Impact social
+
+---
+
+# ANALYSE
+
+Production :
+
+## Résumé psychologique
+
+Une analyse claire du profil.
+
+---
+
+## Forces principales
+
+Les 5 principales qualités.
+
+---
+
+## Axes d'amélioration
+
+Les compétences à développer.
+
+---
+
+## Top 10 métiers
+
+Pour chaque métier :
+
+* Compatibilité (%)
+* Description
+* Pourquoi il correspond
+* Compétences exploitées
+
+---
+
+## Top 5 formations
+
+Pour chaque formation :
+
+* Description
+* Durée
+* Pourquoi elle est recommandée
+
+---
+
+## Top 5 activités
+
+Pour chaque activité :
+
+* Pourquoi elle est recommandée
+* Ce qu'elle développe
+
+---
+
+# PAYWALL
+
+Les résultats sont affichés partiellement.
+
+Le reste est verrouillé.
+
+---
+
+# OFFRE GRATUITE
+
+Afficher :
+
+* Résumé du profil
+* Top 3 métiers
+
+Le reste est totalement flouté.
+
+---
+
+# PACK MÉTIERS
+
+Prix :
+
+1 $
+
+Débloque :
+
+* Top 10 métiers
+* Compatibilités détaillées
+* Téléchargement rapport PDF Métiers
+
+---
+
+# PACK FORMATIONS
+
+Prix :
+
+2 $
+
+Débloque :
+
+* Toutes les formations
+* Toutes les activités
+* Téléchargement rapport PDF Formations & Activités
+
+---
+
+# PACK PREMIUM
+
+Prix :
+
+7,99 $
+
+Débloque :
+
+* Rapport complet
+* Tous les métiers
+* Toutes les formations
+* Toutes les activités
+* Salaires adaptés au pays
+* Téléchargement PDF Premium
+
+---
+
+# RAPPORT PDF
+
+Le PDF doit être professionnel et porter l'identité visuelle de VoiePro.
+
+Il doit contenir :
+
+* Couverture VoiePro
+* Nom de l'utilisateur
+* Date
+* Résumé du profil
+* Forces
+* Axes d'amélioration
+* Top 10 métiers
+* Top formations
+* Top activités
+* Salaires (Premium)
+* Conclusion personnalisée
+
+Le design doit être moderne, clair et premium.
+
+---
+
+# PAIEMENT
+
+Flux :
+
+1. Choix d'une offre.
+2. Redirection vers Jeko Checkout.
+3. Paiement.
+4. Notification via Webhook.
+5. Validation du paiement.
+6. Déblocage automatique.
+7. Génération du PDF.
+
+---
+
+# DESIGN
+
+L'interface doit être inspirée de la qualité visuelle de LinkedIn Premium, Notion et Stripe :
+
+* Design minimaliste
+* Couleurs principales : bleu (#2563EB), blanc et gris clair
+* Typographie moderne
+* Icônes élégantes
+* Animations fluides
+* Responsive (mobile, tablette, desktop)
+  Temps de chargement optimisés
+
+# Responsive Design
+
+L'application doit être entièrement responsive.
+
+Compatible avec :
+
+* smartphones Android ;
+* iPhone ;
+* tablettes Android ;
+* iPad ;
+* ordinateurs portables ;
+* écrans larges.
+
+Utiliser une approche **Mobile First**.
+
+Prévoir :
+
+* menus adaptés aux petits écrans ;
+* cartes redimensionnables ;
+* tableaux avec défilement horizontal si nécessaire ;
+* graphiques responsives ;
+* boutons facilement utilisables au tactile ;
+* formulaires optimisés pour mobile ;
+* typographie lisible sur tous les appareils ;
+* images et icônes adaptatives ;
+* excellente accessibilité (contrastes, navigation clavier, lecteurs d'écran).
+
+L'interface doit conserver une apparence premium et cohérente quelle que soit la taille de l'écran.
+
+---
+
+# OBJECTIF FINAL
+
+Construire un SaaS professionnel, rapide et évolutif qui donne à chaque utilisateur l'impression qu'un conseiller d'orientation, un psychologue du travail et un coach de carrière ont travaillé ensemble pour révéler son potentiel.
+
+Le code doit être propre, modulaire, documenté, sécurisé.

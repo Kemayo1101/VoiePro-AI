@@ -1,0 +1,3716 @@
+{
+  "metadata": {
+    "nom": "CareerDNA AI — Base de Données Marché : Métiers, Formations & Activités",
+    "version": "1.0.0",
+    "description": "Base complète des tendances de marché, statistiques d'employabilité et dynamiques sectorielles pour l'Afrique francophone et les marchés internationaux. Utilisée par le moteur CareerDNA pour contextualiser les recommandations avec des données réelles.",
+    "sources": [
+      "World Economic Forum — Future of Jobs Report 2023-2025",
+      "Bureau International du Travail (BIT) — Statistiques Afrique 2023",
+      "McKinsey Global Institute — Africa's Potential 2024",
+      "AfDB — African Economic Outlook 2024",
+      "LinkedIn Economic Graph — Emerging Jobs Africa 2024",
+      "Coursera Global Skills Report 2024",
+      "UNESCO — Education Statistics 2024",
+      "Données collectées via marchés d'emploi locaux (Jobberman, Emploi.ci, Rekrute, Jumia Jobs)"
+    ],
+    "zones_couvertes": [
+      "Afrique de l'Ouest francophone",
+      "Afrique anglophone",
+      "Maghreb",
+      "France/Europe",
+      "Marché mondial"
+    ],
+    "date_donnees": "2024-2025",
+    "prochaine_maj": "2026-Q1",
+    "total_metiers": 20,
+    "total_formations": 23,
+    "total_activites": 27
+  },
+  "metiers": [
+    {
+      "id": "MET001",
+      "nom": "Ingénieur en Intelligence Artificielle / Machine Learning",
+      "secteur": "Technologie & Numérique",
+      "sous_secteur": "IA & Data Science",
+      "code_riasec": "IAS",
+      "tendance_globale": {
+        "statut": "🚀 En explosion",
+        "croissance_emplois_mondiale_2023_2025": "+42%",
+        "rang_wef_jobs_of_the_future": 1,
+        "horizon_saturation": "2030+ (marché encore très loin de la saturation)",
+        "menace_automatisation": "Faible — ce sont les créateurs de l'automatisation",
+        "score_tendance": 97
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent et très demandé",
+        "croissance_locale_2023_2025": "+65%",
+        "nombre_postes_declares_ci_2024": "~800 postes actifs",
+        "gap_offre_demande": "Demande 8x supérieure à l'offre locale",
+        "principaux_recruteurs_locaux": [
+          "Telcos (Orange, MTN, Moov)",
+          "Banques digitales",
+          "Startups fintech",
+          "Agences gouvernementales (ANADER, BNI)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "600 000 – 900 000",
+          "confirme_3_5ans": "1 200 000 – 2 000 000",
+          "senior_5ans_plus": "2 500 000 – 5 000 000",
+          "freelance_international_usd_mois": "3 000 – 8 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "94%",
+        "delai_moyen_premier_emploi_mois": 1.5,
+        "taux_reconversion_reussie": "88%",
+        "pourcentage_travail_remote": "72%",
+        "pourcentage_freelance_viable": "65%",
+        "evolution_salaire_5ans": "+85%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Python (PyTorch / TensorFlow)",
+          "score_demande": 95
+        },
+        {
+          "competence": "Machine Learning classique (Scikit-learn)",
+          "score_demande": 92
+        },
+        {
+          "competence": "LLMs & Prompt Engineering",
+          "score_demande": 90
+        },
+        {
+          "competence": "MLOps & déploiement modèles",
+          "score_demande": 85
+        },
+        {
+          "competence": "SQL & Data Engineering",
+          "score_demande": 82
+        },
+        {
+          "competence": "Cloud (AWS/GCP/Azure)",
+          "score_demande": 80
+        }
+      ],
+      "formations_recommandees": [
+        "FOR001",
+        "FOR002",
+        "FOR003"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Google Professional ML Engineer",
+          "valeur_marche": "Très haute",
+          "duree_prep": "3-6 mois"
+        },
+        {
+          "nom": "AWS Certified Machine Learning Specialty",
+          "valeur_marche": "Très haute",
+          "duree_prep": "3-4 mois"
+        },
+        {
+          "nom": "DeepLearning.AI TensorFlow Developer",
+          "valeur_marche": "Haute",
+          "duree_prep": "2-3 mois"
+        },
+        {
+          "nom": "DataCamp Data Scientist Certification",
+          "valeur_marche": "Moyenne",
+          "duree_prep": "1-2 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT001",
+        "ACT002",
+        "ACT003"
+      ],
+      "alertes_marche": [
+        "⚡ Compétences LLM (ChatGPT, Claude, Llama) devenues incontournables en 2024",
+        "📈 Forte demande en MLOps — gap important non comblé",
+        "🌍 Possibilité de travailler pour des entreprises US/EU depuis l'Afrique (remote)"
+      ]
+    },
+    {
+      "id": "MET002",
+      "nom": "Développeur Full-Stack (Web & Mobile)",
+      "secteur": "Technologie & Numérique",
+      "sous_secteur": "Développement Logiciel",
+      "code_riasec": "IRS",
+      "tendance_globale": {
+        "statut": "📈 Forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+26%",
+        "rang_wef_jobs_of_the_future": 4,
+        "horizon_saturation": "2027-2028 (marché mature mais toujours en croissance)",
+        "menace_automatisation": "Modérée — le no-code monte mais ne remplace pas",
+        "score_tendance": 85
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Très demandé",
+        "croissance_locale_2023_2025": "+48%",
+        "nombre_postes_declares_ci_2024": "~2 500 postes actifs",
+        "gap_offre_demande": "Demande 4x supérieure à l'offre de qualité",
+        "principaux_recruteurs_locaux": [
+          "Startups",
+          "Banques et fintech",
+          "Agences web",
+          "Grandes entreprises (CI-Energies, SIB, NSIA)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "250 000 – 450 000",
+          "confirme_3_5ans": "500 000 – 900 000",
+          "senior_5ans_plus": "1 000 000 – 2 500 000",
+          "freelance_international_usd_mois": "2 000 – 6 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "89%",
+        "delai_moyen_premier_emploi_mois": 2.5,
+        "taux_reconversion_reussie": "85%",
+        "pourcentage_travail_remote": "68%",
+        "pourcentage_freelance_viable": "75%",
+        "evolution_salaire_5ans": "+65%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "React.js / Next.js",
+          "score_demande": 92
+        },
+        {
+          "competence": "Node.js / Express",
+          "score_demande": 88
+        },
+        {
+          "competence": "React Native / Flutter (mobile)",
+          "score_demande": 85
+        },
+        {
+          "competence": "PostgreSQL / MongoDB",
+          "score_demande": 82
+        },
+        {
+          "competence": "TypeScript",
+          "score_demande": 80
+        },
+        {
+          "competence": "Git / CI-CD",
+          "score_demande": 78
+        },
+        {
+          "competence": "Intégration paiement mobile money Africa",
+          "score_demande": 70
+        }
+      ],
+      "formations_recommandees": [
+        "FOR003",
+        "FOR004"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Meta Front-End Developer Certificate",
+          "valeur_marche": "Haute",
+          "duree_prep": "6 mois"
+        },
+        {
+          "nom": "Google UX Design Certificate",
+          "valeur_marche": "Haute",
+          "duree_prep": "6 mois"
+        },
+        {
+          "nom": "AWS Cloud Practitioner",
+          "valeur_marche": "Haute",
+          "duree_prep": "1-2 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT001",
+        "ACT004"
+      ],
+      "alertes_marche": [
+        "📱 Mobile money integration (Wave, MTN MoMo) = compétence rare très valorisée en CI",
+        "🤖 Connaissance des outils IA (Copilot, Cursor) devient différenciante",
+        "🌐 Marchés diaspora Europe très accessibles en remote pour les bons profils"
+      ]
+    },
+    {
+      "id": "MET003",
+      "nom": "Data Analyst / Business Intelligence Analyst",
+      "secteur": "Technologie & Numérique",
+      "sous_secteur": "Data & Analytics",
+      "code_riasec": "ICE",
+      "tendance_globale": {
+        "statut": "📈 Forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+31%",
+        "rang_wef_jobs_of_the_future": 3,
+        "horizon_saturation": "2028 (montée en puissance constante)",
+        "menace_automatisation": "Faible-Modérée — les outils automatisent les tâches bas niveau",
+        "score_tendance": 88
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent mais en forte accélération",
+        "croissance_locale_2023_2025": "+55%",
+        "nombre_postes_declares_ci_2024": "~600 postes actifs",
+        "gap_offre_demande": "Demande 6x supérieure à l'offre",
+        "principaux_recruteurs_locaux": [
+          "Banques (SGCI, BICICI, Ecobank)",
+          "Telcos",
+          "Grandes distributions",
+          "Cabinets conseil"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "300 000 – 500 000",
+          "confirme_3_5ans": "600 000 – 1 100 000",
+          "senior_5ans_plus": "1 200 000 – 2 800 000",
+          "freelance_international_usd_mois": "2 500 – 5 500"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "86%",
+        "delai_moyen_premier_emploi_mois": 3,
+        "taux_reconversion_reussie": "82%",
+        "pourcentage_travail_remote": "60%",
+        "pourcentage_freelance_viable": "55%",
+        "evolution_salaire_5ans": "+70%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Power BI / Tableau",
+          "score_demande": 90
+        },
+        {
+          "competence": "SQL avancé",
+          "score_demande": 92
+        },
+        {
+          "competence": "Python (Pandas / NumPy)",
+          "score_demande": 85
+        },
+        {
+          "competence": "Excel avancé & VBA",
+          "score_demande": 78
+        },
+        {
+          "competence": "Google Analytics / Looker Studio",
+          "score_demande": 75
+        },
+        {
+          "competence": "Storytelling de données",
+          "score_demande": 80
+        }
+      ],
+      "formations_recommandees": [
+        "FOR001",
+        "FOR005"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Microsoft Power BI Data Analyst",
+          "valeur_marche": "Très haute",
+          "duree_prep": "2-3 mois"
+        },
+        {
+          "nom": "Google Data Analytics Certificate",
+          "valeur_marche": "Haute",
+          "duree_prep": "6 mois"
+        },
+        {
+          "nom": "Tableau Desktop Specialist",
+          "valeur_marche": "Haute",
+          "duree_prep": "1-2 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT002",
+        "ACT005"
+      ],
+      "alertes_marche": [
+        "📊 Power BI maîtrisé = quasi-garantie d'emploi dans les grandes entreprises en CI",
+        "🔄 Transition vers Analytics Engineering (dbt, Snowflake) très recherchée",
+        "💰 Les profils BI dans la finance sont les mieux payés du secteur data"
+      ]
+    },
+    {
+      "id": "MET004",
+      "nom": "Médecin Généraliste",
+      "secteur": "Santé & Médecine",
+      "sous_secteur": "Médecine Clinique",
+      "code_riasec": "SIA",
+      "tendance_globale": {
+        "statut": "📊 Stable avec légère croissance",
+        "croissance_emplois_mondiale_2023_2025": "+7%",
+        "rang_wef_jobs_of_the_future": 22,
+        "horizon_saturation": "Non saturé — manque chronique mondial de médecins",
+        "menace_automatisation": "Faible — diagnostic IA = outil d'aide, pas de remplacement",
+        "score_tendance": 78
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Critique — manque massif",
+        "croissance_locale_2023_2025": "+15%",
+        "nombre_postes_declares_ci_2024": "~1 200 postes non pourvus (secteur public + privé)",
+        "gap_offre_demande": "1 médecin pour 10 000 habitants en CI (norme OMS : 1/1000)",
+        "principaux_recruteurs_locaux": [
+          "Ministère de la Santé CI",
+          "CHU Cocody, Treichville, Yopougon",
+          "Cliniques privées",
+          "Hôpitaux confessionnels",
+          "ONG santé"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "400 000 – 700 000",
+          "confirme_3_5ans": "800 000 – 1 500 000",
+          "senior_5ans_plus": "1 500 000 – 3 500 000",
+          "secteur_prive_liberal": "2 000 000 – 8 000 000 (selon cabinet)"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "99%",
+        "delai_moyen_premier_emploi_mois": 0.5,
+        "taux_reconversion_reussie": "N/A — très rare de se reconvertir hors médecine",
+        "pourcentage_travail_remote": "5%",
+        "pourcentage_liberal_possible": "85%",
+        "evolution_salaire_5ans": "+45%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Diagnostic différentiel et clinique",
+          "score_demande": 98
+        },
+        {
+          "competence": "Urgences médicales (ATLS, ACLS)",
+          "score_demande": 90
+        },
+        {
+          "competence": "Prescription raisonnée",
+          "score_demande": 95
+        },
+        {
+          "competence": "Communication patient",
+          "score_demande": 85
+        },
+        {
+          "competence": "Numérique médical / dossier patient",
+          "score_demande": 72
+        },
+        {
+          "competence": "Télémédecine",
+          "score_demande": 65
+        }
+      ],
+      "formations_recommandees": [
+        "FOR006"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "ACLS (Advanced Cardiac Life Support)",
+          "valeur_marche": "Haute",
+          "duree_prep": "2 jours"
+        },
+        {
+          "nom": "ATLS (Advanced Trauma Life Support)",
+          "valeur_marche": "Haute",
+          "duree_prep": "2 jours"
+        },
+        {
+          "nom": "DIU Médecine Tropicale",
+          "valeur_marche": "Haute en Afrique",
+          "duree_prep": "6-12 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT006",
+        "ACT007"
+      ],
+      "alertes_marche": [
+        "🌍 Explosion de la télémédecine en Afrique — opportunité pour les médecins digitaux",
+        "💰 Médecine libérale en forte croissance dans les villes secondaires",
+        "🤖 Outils IA diagnostique (radiology AI) = compétence différenciante future"
+      ]
+    },
+    {
+      "id": "MET005",
+      "nom": "Avocat / Juriste d'Affaires",
+      "secteur": "Droit & Justice",
+      "sous_secteur": "Droit des Affaires",
+      "code_riasec": "EAS",
+      "tendance_globale": {
+        "statut": "📊 Stable avec niches en forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 35,
+        "horizon_saturation": "Marché segmenté — très saturé en pénal général, très demandé en droit tech/IP",
+        "menace_automatisation": "Modérée — Legal AI automatise la recherche et rédaction de base",
+        "score_tendance": 72
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — boom économique crée demande",
+        "croissance_locale_2023_2025": "+22%",
+        "nombre_postes_declares_ci_2024": "~500 postes actifs (plus nombreux en advisory non formel)",
+        "gap_offre_demande": "Demande forte en droit des affaires OHADA, fiscalité, M&A",
+        "principaux_recruteurs_locaux": [
+          "Cabinets internationaux (KPMG Law, PwC Legal)",
+          "Cabinets CI (SCP GTA, Scpa Assi)",
+          "Direction juridique grandes entreprises",
+          "Banques",
+          "OHADA secretariat"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "350 000 – 600 000",
+          "confirme_3_5ans": "700 000 – 1 500 000",
+          "senior_5ans_plus": "1 500 000 – 4 000 000",
+          "associe_cabinet": "3 000 000 – 10 000 000+"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "72%",
+        "delai_moyen_premier_emploi_mois": 6,
+        "taux_reconversion_reussie": "65%",
+        "pourcentage_travail_remote": "25%",
+        "pourcentage_liberal_possible": "70%",
+        "evolution_salaire_5ans": "+55%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Droit OHADA (affaires, sociétés, recouvrement)",
+          "score_demande": 95
+        },
+        {
+          "competence": "Fiscalité des entreprises CI",
+          "score_demande": 88
+        },
+        {
+          "competence": "Contrats commerciaux internationaux",
+          "score_demande": 85
+        },
+        {
+          "competence": "Arbitrage commercial CCJA",
+          "score_demande": 80
+        },
+        {
+          "competence": "Droit du numérique / données personnelles (RGPD-like)",
+          "score_demande": 75
+        },
+        {
+          "competence": "Anglais juridique",
+          "score_demande": 82
+        },
+        {
+          "competence": "Legal Tech (LegalZoom, IA juridique)",
+          "score_demande": 65
+        }
+      ],
+      "formations_recommandees": [
+        "FOR007"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Barreau de l'Ordre des Avocats CI",
+          "valeur_marche": "Obligatoire pour plaider",
+          "duree_prep": "2 ans post-master"
+        },
+        {
+          "nom": "Certificat OHADA",
+          "valeur_marche": "Très haute en Afrique francophone",
+          "duree_prep": "6 mois"
+        },
+        {
+          "nom": "Certificate in International Commercial Arbitration (CEPANI)",
+          "valeur_marche": "Haute",
+          "duree_prep": "1 an"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT008",
+        "ACT009"
+      ],
+      "alertes_marche": [
+        "⚖️ Droit des données personnelles = niche explosive avec digitalisation croissante",
+        "🤖 Legal AI (Harvey, CaseText) à maîtriser — les avocats qui l'ignorent seront distancés",
+        "🌍 Zone OHADA = avantage compétitif majeur pour exercer dans 17 pays africains"
+      ]
+    },
+    {
+      "id": "MET006",
+      "nom": "Expert-Comptable / Auditeur",
+      "secteur": "Finance & Comptabilité",
+      "sous_secteur": "Audit & Expertise",
+      "code_riasec": "CEI",
+      "tendance_globale": {
+        "statut": "📊 Stable — profil résistant aux crises",
+        "croissance_emplois_mondiale_2023_2025": "+6%",
+        "rang_wef_jobs_of_the_future": 42,
+        "horizon_saturation": "Non saturé dans les économies émergentes",
+        "menace_automatisation": "Modérée — comptabilité de base automatisée, expertise reste humaine",
+        "score_tendance": 75
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Très demandé — pénurie chronique de bons profils",
+        "croissance_locale_2023_2025": "+28%",
+        "nombre_postes_declares_ci_2024": "~900 postes actifs",
+        "gap_offre_demande": "Déficit de 3 500 experts-comptables en CI (ONECCA estimate)",
+        "principaux_recruteurs_locaux": [
+          "Big Four (Deloitte, PwC, EY, KPMG)",
+          "Cabinets locaux",
+          "Directions financières",
+          "Port Autonome d'Abidjan",
+          "BCEAO et filiales"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "300 000 – 550 000",
+          "confirme_3_5ans": "700 000 – 1 300 000",
+          "senior_expert_comptable": "1 500 000 – 4 000 000",
+          "associe_cabinet": "3 000 000 – 12 000 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "91%",
+        "delai_moyen_premier_emploi_mois": 2,
+        "taux_reconversion_reussie": "78%",
+        "pourcentage_travail_remote": "30%",
+        "pourcentage_liberal_possible": "80%",
+        "evolution_salaire_5ans": "+60%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "SYSCOHADA révisé",
+          "score_demande": 98
+        },
+        {
+          "competence": "IFRS (normes comptables internationales)",
+          "score_demande": 88
+        },
+        {
+          "competence": "Audit légal et contractuel",
+          "score_demande": 90
+        },
+        {
+          "competence": "Fiscalité ivoirienne (CGI, CGD)",
+          "score_demande": 92
+        },
+        {
+          "competence": "Sage / SAP / Oracle Financials",
+          "score_demande": 80
+        },
+        {
+          "competence": "Analyse financière et Business Plan",
+          "score_demande": 85
+        },
+        {
+          "competence": "Excel avancé / Power BI finance",
+          "score_demande": 82
+        }
+      ],
+      "formations_recommandees": [
+        "FOR008"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "DSCG + Stage ONECCA (Diplôme Expert-Comptable CI)",
+          "valeur_marche": "Obligatoire",
+          "duree_prep": "5-7 ans"
+        },
+        {
+          "nom": "ACCA (Association of Chartered Certified Accountants)",
+          "valeur_marche": "Très haute internationalement",
+          "duree_prep": "3-5 ans"
+        },
+        {
+          "nom": "CPA (Certified Public Accountant)",
+          "valeur_marche": "Très haute USA/monde",
+          "duree_prep": "2-3 ans"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT010",
+        "ACT011"
+      ],
+      "alertes_marche": [
+        "🏆 ACCA = passeport professionnel pour travailler en Afrique anglophone et Europe",
+        "📊 Transition SYSCOHADA → IFRS crée une forte demande de requalification",
+        "🤖 Automatisation de la saisie comptable — focus sur l'analyse et le conseil"
+      ]
+    },
+    {
+      "id": "MET007",
+      "nom": "Responsable Marketing Digital / Growth Hacker",
+      "secteur": "Marketing & Communication",
+      "sous_secteur": "Digital Marketing",
+      "code_riasec": "EAS",
+      "tendance_globale": {
+        "statut": "🚀 En forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+38%",
+        "rang_wef_jobs_of_the_future": 6,
+        "horizon_saturation": "2028-2030 (marché en permanente évolution)",
+        "menace_automatisation": "Modérée — IA génère les contenus, l'humain pilote la stratégie",
+        "score_tendance": 88
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte croissance avec boom e-commerce",
+        "croissance_locale_2023_2025": "+52%",
+        "nombre_postes_declares_ci_2024": "~1 800 postes actifs (incluant freelances)",
+        "gap_offre_demande": "Forte demande en performance marketing (Meta Ads, Google Ads)",
+        "principaux_recruteurs_locaux": [
+          "E-commerce (Jumia, CDiscount Africa)",
+          "Startups fintech",
+          "Agences digitales",
+          "Grandes marques FMCG",
+          "Médias numériques"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "250 000 – 450 000",
+          "confirme_3_5ans": "500 000 – 1 000 000",
+          "senior_5ans_plus": "1 000 000 – 2 500 000",
+          "freelance_international_usd_mois": "1 500 – 5 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "82%",
+        "delai_moyen_premier_emploi_mois": 3,
+        "taux_reconversion_reussie": "88%",
+        "pourcentage_travail_remote": "75%",
+        "pourcentage_freelance_viable": "80%",
+        "evolution_salaire_5ans": "+75%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Meta Ads (Facebook/Instagram)",
+          "score_demande": 92
+        },
+        {
+          "competence": "Google Ads (Search, Display, YouTube)",
+          "score_demande": 90
+        },
+        {
+          "competence": "SEO / SEA Strategy",
+          "score_demande": 85
+        },
+        {
+          "competence": "Email Marketing (Mailchimp, Brevo)",
+          "score_demande": 75
+        },
+        {
+          "competence": "Analytics (GA4, Mixpanel)",
+          "score_demande": 80
+        },
+        {
+          "competence": "Copywriting & Content Strategy",
+          "score_demande": 85
+        },
+        {
+          "competence": "Marketing IA (ChatGPT pour contenu)",
+          "score_demande": 78
+        }
+      ],
+      "formations_recommandees": [
+        "FOR009"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Google Digital Marketing Certificate",
+          "valeur_marche": "Haute",
+          "duree_prep": "6 mois"
+        },
+        {
+          "nom": "Meta Blueprint Certified",
+          "valeur_marche": "Très haute",
+          "duree_prep": "1-3 mois"
+        },
+        {
+          "nom": "HubSpot Marketing Certification",
+          "valeur_marche": "Haute",
+          "duree_prep": "1-2 mois"
+        },
+        {
+          "nom": "Google Analytics 4 Certification",
+          "valeur_marche": "Haute",
+          "duree_prep": "2-4 semaines"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT012",
+        "ACT013"
+      ],
+      "alertes_marche": [
+        "📱 TikTok Ads en explosion en Afrique — compétence rare et très valorisée",
+        "🤖 Automatisation contenu IA (ChatGPT + Canva) = 10x la productivité",
+        "💳 Mobile money marketing (Wave, Orange Money) = niche spécifique Afrique Ouest"
+      ]
+    },
+    {
+      "id": "MET008",
+      "nom": "Entrepreneur / Fondateur de Startup",
+      "secteur": "Entrepreneuriat",
+      "sous_secteur": "Tech & Impact",
+      "code_riasec": "EIA",
+      "tendance_globale": {
+        "statut": "🚀 Boom mondial de l'entrepreneuriat",
+        "croissance_emplois_mondiale_2023_2025": "N/A (création d'emplois, pas emploi salarié)",
+        "rang_wef_jobs_of_the_future": 2,
+        "horizon_saturation": "Jamais — l'entrepreneuriat crée ses propres marchés",
+        "menace_automatisation": "Faible — les entrepreneurs utilisent l'automatisation",
+        "score_tendance": 92
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌍 Explosion — Afrique = continent startup le plus dynamique",
+        "croissance_locale_2023_2025": "+68% startups enregistrées en CI",
+        "nombre_postes_declares_ci_2024": "12 000 startups actives en CI (APBEF estimate)",
+        "gap_offre_demande": "N/A — créateurs d'opportunités",
+        "ecosysteme": {
+          "hubs": [
+            "Village by CA Abidjan",
+            "CTIC Dakar",
+            "iHub Nairobi",
+            "CcHub Lagos"
+          ],
+          "fonds": [
+            "Orange Ventures",
+            "Partech Africa",
+            "Seedstars Africa",
+            "AXA XL Africa"
+          ],
+          "programmes": [
+            "YCominator Africa",
+            "Techstars Africa",
+            "Google for Startups Africa"
+          ],
+          "financement_seed_moyen_usd": "150 000 – 500 000"
+        },
+        "salaire_moyen_abidjan_fcfa": {
+          "bootstrap_0_2ans": "0 – 300 000 (réinvestissement)",
+          "startup_funded_3_5ans": "800 000 – 2 000 000 (salaire fondateur)",
+          "scale_up_5ans_plus": "2 000 000 – 10 000 000+",
+          "exit_ou_dividendes": "Illimité"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_succes_startup_5ans": "22% (mondial) / 18% (Afrique)",
+        "taux_succes_fondateurs_avec_mentor": "42%",
+        "delai_moyen_premier_revenu": "8-18 mois",
+        "pourcentage_bootcamp_accelère_chances": "+35%",
+        "evolution_valorisation_5ans": "0 à +10 000% selon succès"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Product Market Fit (PMF)",
+          "score_demande": 95
+        },
+        {
+          "competence": "Fundraising & Pitch Investor",
+          "score_demande": 90
+        },
+        {
+          "competence": "Growth Marketing",
+          "score_demande": 85
+        },
+        {
+          "competence": "Financial Modeling & Unit Economics",
+          "score_demande": 88
+        },
+        {
+          "competence": "Leadership & Team Building",
+          "score_demande": 92
+        },
+        {
+          "competence": "Tech literacy (même non-tech founder)",
+          "score_demande": 80
+        }
+      ],
+      "formations_recommandees": [
+        "FOR010",
+        "FOR011"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "YCombinator Startup School (gratuit)",
+          "valeur_marche": "Haute",
+          "duree_prep": "10 semaines"
+        },
+        {
+          "nom": "Google for Startups",
+          "valeur_marche": "Haute",
+          "duree_prep": "Variable"
+        },
+        {
+          "nom": "Seedstars Africa Programme",
+          "valeur_marche": "Très haute en Afrique",
+          "duree_prep": "3-6 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT014",
+        "ACT015"
+      ],
+      "alertes_marche": [
+        "💰 Fintech, AgriTech et HealthTech = secteurs les plus financés en Afrique 2024",
+        "🤝 Co-fondateur technique = facteur #1 de succès pour les non-tech founders",
+        "📊 Financement africain en hausse : +35% en 2023 malgré contexte mondial difficile"
+      ]
+    },
+    {
+      "id": "MET009",
+      "nom": "Architecte",
+      "secteur": "Construction & Architecture",
+      "sous_secteur": "Architecture & Urbanisme",
+      "code_riasec": "AIR",
+      "tendance_globale": {
+        "statut": "📊 Stable avec niches en croissance (vert, BIM)",
+        "croissance_emplois_mondiale_2023_2025": "+5%",
+        "rang_wef_jobs_of_the_future": 48,
+        "horizon_saturation": "Stable — forte demande dans les économies émergentes",
+        "menace_automatisation": "Modérée — BIM et IA architecturale changent les outils mais pas le métier",
+        "score_tendance": 70
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte croissance — boom construction urbaine",
+        "croissance_locale_2023_2025": "+35%",
+        "nombre_postes_declares_ci_2024": "~400 postes formels + marché libéral actif",
+        "gap_offre_demande": "Demande forte — plan de construction de 50 000 logements CI/an",
+        "principaux_recruteurs_locaux": [
+          "Promoteurs immobiliers (Résidences Elysis, SICOGI)",
+          "Ministère de la Construction CI",
+          "Bureaux d'études internationaux",
+          "Cabinets architecture (archi+, MEB Architecture)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "300 000 – 500 000",
+          "confirme_3_5ans": "600 000 – 1 200 000",
+          "senior_liberal": "1 500 000 – 5 000 000",
+          "cabinet_propre": "Variable — 5M à 50M+/projet"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "78%",
+        "delai_moyen_premier_emploi_mois": 5,
+        "taux_reconversion_reussie": "55%",
+        "pourcentage_liberal_possible": "75%",
+        "evolution_salaire_5ans": "+50%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "AutoCAD + Revit (BIM)",
+          "score_demande": 95
+        },
+        {
+          "competence": "SketchUp + Lumion (rendu)",
+          "score_demande": 85
+        },
+        {
+          "competence": "Construction durable / HQE",
+          "score_demande": 78
+        },
+        {
+          "competence": "Gestion de chantier et maîtrise d'œuvre",
+          "score_demande": 82
+        },
+        {
+          "competence": "3D Rendering (V-Ray, Enscape)",
+          "score_demande": 80
+        },
+        {
+          "competence": "Réglementation urbanisme CI",
+          "score_demande": 90
+        }
+      ],
+      "formations_recommandees": [
+        "FOR012"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Inscription Ordre des Architectes CI",
+          "valeur_marche": "Obligatoire",
+          "duree_prep": "Après diplôme"
+        },
+        {
+          "nom": "Autodesk Revit Architecture Certification",
+          "valeur_marche": "Haute",
+          "duree_prep": "2-3 mois"
+        },
+        {
+          "nom": "LEED Green Associate (construction durable)",
+          "valeur_marche": "Haute internationalement",
+          "duree_prep": "2-3 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT016",
+        "ACT017"
+      ],
+      "alertes_marche": [
+        "🏗️ Boom immobilier CI : 300 000 logements en déficit — marché énorme",
+        "🌿 Architecture verte en forte demande chez les investisseurs internationaux",
+        "💻 BIM = compétence désormais obligatoire pour les grands projets (BNETD)"
+      ]
+    },
+    {
+      "id": "MET010",
+      "nom": "Ingénieur Génie Civil / BTP",
+      "secteur": "Construction & Architecture",
+      "sous_secteur": "Travaux Publics & Infrastructures",
+      "code_riasec": "RIC",
+      "tendance_globale": {
+        "statut": "📈 Forte croissance dans les économies émergentes",
+        "croissance_emplois_mondiale_2023_2025": "+9%",
+        "rang_wef_jobs_of_the_future": 30,
+        "horizon_saturation": "Jamais en Afrique — infrastructures à construire pour 50 ans",
+        "menace_automatisation": "Faible — construction physique non automatisable à court terme",
+        "score_tendance": 80
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Critique — déficit massif d'ingénieurs",
+        "croissance_locale_2023_2025": "+40%",
+        "nombre_postes_declares_ci_2024": "~1 500 postes actifs (public + privé + BTP)",
+        "gap_offre_demande": "1 ingénieur civil pour 50 000 habitants (10x sous ONU standard)",
+        "principaux_recruteurs_locaux": [
+          "BNETD",
+          "Ageroute CI",
+          "Entreprises BTP (Bouygues, Eiffage, Soroubat)",
+          "Sotra",
+          "CI-Energies"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "400 000 – 700 000",
+          "confirme_3_5ans": "800 000 – 1 600 000",
+          "senior_5ans_plus": "1 800 000 – 4 500 000",
+          "directeur_travaux": "3 000 000 – 8 000 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "95%",
+        "delai_moyen_premier_emploi_mois": 1,
+        "taux_reconversion_reussie": "60%",
+        "pourcentage_travail_remote": "10%",
+        "evolution_salaire_5ans": "+55%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "AutoCAD civil / Infraworks",
+          "score_demande": 92
+        },
+        {
+          "competence": "Béton armé et calcul de structures",
+          "score_demande": 95
+        },
+        {
+          "competence": "Gestion de chantier (MS Project, Primavera)",
+          "score_demande": 85
+        },
+        {
+          "competence": "Routes et VRD (voirie et réseaux divers)",
+          "score_demande": 88
+        },
+        {
+          "competence": "Environnement et EIE",
+          "score_demande": 75
+        },
+        {
+          "competence": "Hydraulique et assainissement",
+          "score_demande": 80
+        }
+      ],
+      "formations_recommandees": [
+        "FOR013"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "PMP (Project Management Professional)",
+          "valeur_marche": "Très haute",
+          "duree_prep": "3-6 mois"
+        },
+        {
+          "nom": "Autodesk Civil 3D Professional",
+          "valeur_marche": "Haute",
+          "duree_prep": "2-3 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT016"
+      ],
+      "alertes_marche": [
+        "🛣️ Plan National de Développement CI (PND 2021-2025) : 10 000 Mds FCFA d'investissements infrastructures",
+        "🌍 Marché régional CEDEAO en forte demande d'ingénieurs CI/Sénégal/Mali/Guinée",
+        "♻️ Ingénierie verte et énergies renouvelables : niche en explosion"
+      ]
+    },
+    {
+      "id": "MET011",
+      "nom": "Enseignant / Formateur",
+      "secteur": "Éducation & Formation",
+      "sous_secteur": "Enseignement & Pédagogie",
+      "code_riasec": "SAI",
+      "tendance_globale": {
+        "statut": "📊 Stable — forte demande en e-learning",
+        "croissance_emplois_mondiale_2023_2025": "+10%",
+        "rang_wef_jobs_of_the_future": 25,
+        "horizon_saturation": "Non saturé — révolution EdTech crée de nouvelles niches",
+        "menace_automatisation": "Faible pour le présentiel — Modérée pour l'e-learning basique",
+        "score_tendance": 72
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Critique — déficit massif d'enseignants qualifiés",
+        "croissance_locale_2023_2025": "+18%",
+        "nombre_postes_declares_ci_2024": "~8 000 postes non pourvus dans le public",
+        "gap_offre_demande": "CI manque 40 000 enseignants qualifiés (MENA estimate)",
+        "principaux_recruteurs_locaux": [
+          "Ministère Éducation Nationale CI",
+          "Universités publiques (UFHB, INP-HB)",
+          "Écoles privées (groupe PIGIER, ESUP)",
+          "ONG éducatives (Plan International, Save the Children)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_primaire_secondaire": "150 000 – 280 000",
+          "enseignant_superieur": "400 000 – 800 000",
+          "formateur_pro_prive": "300 000 – 700 000",
+          "createur_cours_en_ligne": "Variable — 500 000 à 3 000 000/mois possible"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "82%",
+        "delai_moyen_premier_emploi_mois": 4,
+        "taux_reconversion_reussie": "70%",
+        "pourcentage_e_learning_croissance": "+65% par an en Afrique",
+        "evolution_salaire_online_5ans": "+200% pour les créateurs de cours"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Pédagogie active et différenciée",
+          "score_demande": 88
+        },
+        {
+          "competence": "Outils e-learning (Moodle, Teachable, Kajabi)",
+          "score_demande": 82
+        },
+        {
+          "competence": "Création de contenu vidéo pédagogique",
+          "score_demande": 80
+        },
+        {
+          "competence": "Évaluation par compétences",
+          "score_demande": 75
+        },
+        {
+          "competence": "Gamification de l'apprentissage",
+          "score_demande": 70
+        },
+        {
+          "competence": "IA pédagogique",
+          "score_demande": 68
+        }
+      ],
+      "formations_recommandees": [
+        "FOR014"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "CAPES / Agrégation (Côte d'Ivoire)",
+          "valeur_marche": "Obligatoire public",
+          "duree_prep": "2 ans"
+        },
+        {
+          "nom": "Certification formateur de formateurs AFPA",
+          "valeur_marche": "Haute",
+          "duree_prep": "1 an"
+        },
+        {
+          "nom": "Google Educator Level 1 & 2",
+          "valeur_marche": "Haute",
+          "duree_prep": "1-2 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT018",
+        "ACT019"
+      ],
+      "alertes_marche": [
+        "💻 EdTech africaine : marché 1 Md USD en 2025 — enseignants créateurs de contenu en plein boom",
+        "📱 Cours en ligne en langues locales = niche quasi-inexistante et très demandée",
+        "🤖 Tuteurs IA = complément, non remplacement — les enseignants qui maîtrisent l'IA auront un avantage"
+      ]
+    },
+    {
+      "id": "MET012",
+      "nom": "Infirmier(ère) / Sage-femme",
+      "secteur": "Santé & Médecine",
+      "sous_secteur": "Soins Infirmiers & Obstétrique",
+      "code_riasec": "SIR",
+      "tendance_globale": {
+        "statut": "🚀 Pénurie mondiale critique",
+        "croissance_emplois_mondiale_2023_2025": "+15%",
+        "rang_wef_jobs_of_the_future": 10,
+        "horizon_saturation": "Jamais — manque mondial de 10 millions soignants (OMS 2025)",
+        "menace_automatisation": "Très faible — soin humain impossible à automatiser",
+        "score_tendance": 86
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie critique",
+        "croissance_locale_2023_2025": "+22%",
+        "nombre_postes_declares_ci_2024": "~3 500 postes non pourvus en CI",
+        "gap_offre_demande": "CI : 1 infirmier pour 5 000 habitants (norme OMS: 1/300)",
+        "principaux_recruteurs_locaux": [
+          "CHU et hôpitaux publics CI",
+          "Cliniques privées",
+          "ONG (MSF, Croix-Rouge)",
+          "MURAZ Centre (Burkina)",
+          "Médicos Sin Fronteras"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "200 000 – 350 000",
+          "confirme_3_5ans": "400 000 – 700 000",
+          "senior_specialise": "700 000 – 1 500 000",
+          "diaspora_france_eur_mois": "2 000 – 3 500"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "98%",
+        "delai_moyen_premier_emploi_mois": 0.5,
+        "taux_reconversion_reussie": "60%",
+        "pourcentage_emigration_brain_drain": "35% (vers Europe et Maghreb)",
+        "evolution_salaire_5ans": "+40%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Soins infirmiers cliniques et urgences",
+          "score_demande": 98
+        },
+        {
+          "competence": "Obstétrique et néonatologie (sage-femme)",
+          "score_demande": 95
+        },
+        {
+          "competence": "Hygiène et prévention infections",
+          "score_demande": 92
+        },
+        {
+          "competence": "Éducation thérapeutique du patient",
+          "score_demande": 80
+        },
+        {
+          "competence": "Téléconsultation infirmière",
+          "score_demande": 65
+        }
+      ],
+      "formations_recommandees": [
+        "FOR015"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Diplôme d'État infirmier CI (DEI)",
+          "valeur_marche": "Obligatoire",
+          "duree_prep": "3 ans"
+        },
+        {
+          "nom": "CEFAC (Certificat Auxiliaire de Santé)",
+          "valeur_marche": "Haute",
+          "duree_prep": "2 ans"
+        },
+        {
+          "nom": "Equivalence européenne pour migration professionnelle",
+          "valeur_marche": "Très haute",
+          "duree_prep": "6-12 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT006",
+        "ACT020"
+      ],
+      "alertes_marche": [
+        "🌍 Recrutement massif infirmiers africains par France, Belgique, Canada — opportunité diaspora",
+        "💉 Spécialisation oncologie, réanimation, urgences = salaires +50-80% vs généraliste",
+        "📱 Téléconsultation infirmière en plein essor en zones rurales africaines"
+      ]
+    },
+    {
+      "id": "MET013",
+      "nom": "Community Manager / Créateur de Contenu Digital",
+      "secteur": "Marketing & Communication",
+      "sous_secteur": "Réseaux Sociaux & Contenu",
+      "code_riasec": "AES",
+      "tendance_globale": {
+        "statut": "📈 Forte croissance — boom des réseaux sociaux",
+        "croissance_emplois_mondiale_2023_2025": "+28%",
+        "rang_wef_jobs_of_the_future": 12,
+        "horizon_saturation": "2027-2028",
+        "menace_automatisation": "Modérée — IA génère du contenu mais pas la stratégie",
+        "score_tendance": 80
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Explosion — boom des smartphones et réseaux",
+        "croissance_locale_2023_2025": "+70%",
+        "nombre_postes_declares_ci_2024": "~3 500 postes (dont 60% freelances)",
+        "gap_offre_demande": "Profils certifiés très rares face à la demande",
+        "principaux_recruteurs_locaux": [
+          "Toutes entreprises avec présence digitale",
+          "Agences de communication",
+          "Marques FMCG",
+          "Médias en ligne",
+          "Plateformes e-commerce"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "150 000 – 300 000",
+          "confirme_3_5ans": "350 000 – 700 000",
+          "senior_strategique": "800 000 – 1 800 000",
+          "influenceur_createur": "Variable — 500 000 à 10 000 000/mois pour les top créateurs"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "78%",
+        "delai_moyen_premier_emploi_mois": 2,
+        "taux_reconversion_reussie": "92%",
+        "pourcentage_travail_remote": "85%",
+        "pourcentage_freelance_viable": "88%",
+        "evolution_salaire_5ans": "+90% pour les meilleurs profils"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "TikTok Content Strategy",
+          "score_demande": 90
+        },
+        {
+          "competence": "Montage vidéo (CapCut, Premiere Pro)",
+          "score_demande": 88
+        },
+        {
+          "competence": "Copywriting & Storytelling",
+          "score_demande": 92
+        },
+        {
+          "competence": "Meta Business Suite",
+          "score_demande": 85
+        },
+        {
+          "competence": "Design Canva / Figma (posts, stories)",
+          "score_demande": 82
+        },
+        {
+          "competence": "Analytics et rapports performance",
+          "score_demande": 78
+        },
+        {
+          "competence": "IA contenu (ChatGPT, MidJourney)",
+          "score_demande": 85
+        }
+      ],
+      "formations_recommandees": [
+        "FOR009",
+        "FOR016"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Meta Community Manager Certification",
+          "valeur_marche": "Haute",
+          "duree_prep": "2-3 mois"
+        },
+        {
+          "nom": "Hootsuite Social Marketing Certification",
+          "valeur_marche": "Haute",
+          "duree_prep": "1-2 mois"
+        },
+        {
+          "nom": "Google Digital Garage",
+          "valeur_marche": "Bonne base",
+          "duree_prep": "40 heures"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT013",
+        "ACT021"
+      ],
+      "alertes_marche": [
+        "📱 TikTok = levier #1 en CI en 2024 — très peu de CM maîtrisent ce réseau",
+        "🤖 IA contenu = multiplier sa productivité par 5 — différenciateur majeur",
+        "💰 Personal branding + monétisation = path vers les 5-10M FCFA/mois pour les top créateurs CI"
+      ]
+    },
+    {
+      "id": "MET014",
+      "nom": "Logisticien / Supply Chain Manager",
+      "secteur": "Transport & Logistique",
+      "sous_secteur": "Supply Chain & Opérations",
+      "code_riasec": "CEI",
+      "tendance_globale": {
+        "statut": "📈 Forte croissance post-COVID",
+        "croissance_emplois_mondiale_2023_2025": "+22%",
+        "rang_wef_jobs_of_the_future": 18,
+        "horizon_saturation": "2028 (marché en permanente évolution avec e-commerce)",
+        "menace_automatisation": "Modérée — automatisation entrepôts mais pas du management",
+        "score_tendance": 78
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte croissance — hub Abidjan = porte d'entrée CEDEAO",
+        "croissance_locale_2023_2025": "+32%",
+        "nombre_postes_declares_ci_2024": "~1 200 postes actifs",
+        "gap_offre_demande": "Fort manque de profils CPIM/APICS certifiés",
+        "principaux_recruteurs_locaux": [
+          "Port Autonome d'Abidjan",
+          "Bolloré Transport & Logistics",
+          "DHL, UPS, FedEx Africa",
+          "Groupe CFAO",
+          "Sotra CI",
+          "Nestlé CI, Unilever CI"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "300 000 – 550 000",
+          "confirme_3_5ans": "600 000 – 1 200 000",
+          "senior_directeur": "1 500 000 – 4 000 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "88%",
+        "delai_moyen_premier_emploi_mois": 2.5,
+        "taux_reconversion_reussie": "75%",
+        "evolution_salaire_5ans": "+55%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "ERP SAP / Oracle SCM",
+          "score_demande": 90
+        },
+        {
+          "competence": "Gestion des stocks et entreposage",
+          "score_demande": 88
+        },
+        {
+          "competence": "Douanes et commerce international (Incoterms)",
+          "score_demande": 85
+        },
+        {
+          "competence": "Transport multimodal (maritime, routier, aérien)",
+          "score_demande": 82
+        },
+        {
+          "competence": "Supply Chain digitale / Track & Trace",
+          "score_demande": 78
+        },
+        {
+          "competence": "Lean Supply Chain",
+          "score_demande": 75
+        }
+      ],
+      "formations_recommandees": [
+        "FOR017"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "CPIM (Certified in Production and Inventory Management) APICS",
+          "valeur_marche": "Très haute",
+          "duree_prep": "6-12 mois"
+        },
+        {
+          "nom": "CLTD (Certified in Logistics Transport and Distribution)",
+          "valeur_marche": "Très haute",
+          "duree_prep": "6-12 mois"
+        },
+        {
+          "nom": "Certificat Douanes et Commerce International (CFCE)",
+          "valeur_marche": "Haute en CI",
+          "duree_prep": "3-6 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT022"
+      ],
+      "alertes_marche": [
+        "🚢 Port d'Abidjan = 3ème port Afrique — hub de tout l'hinterland CEDEAO",
+        "📊 Digitalisation supply chain = SAP S/4HANA maîtrisé = +40% salaire",
+        "⚡ Logistique dernier kilomètre en explosion avec e-commerce (Jumia, Glovo CI)"
+      ]
+    },
+    {
+      "id": "MET015",
+      "nom": "Product Manager (Chef de Produit Digital)",
+      "secteur": "Technologie & Numérique",
+      "sous_secteur": "Product & UX",
+      "code_riasec": "EIA",
+      "tendance_globale": {
+        "statut": "🚀 En explosion",
+        "croissance_emplois_mondiale_2023_2025": "+33%",
+        "rang_wef_jobs_of_the_future": 5,
+        "horizon_saturation": "2030+",
+        "menace_automatisation": "Faible — coordination humaine irremplaçable",
+        "score_tendance": 90
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — très rare et très bien payé",
+        "croissance_locale_2023_2025": "+75%",
+        "nombre_postes_declares_ci_2024": "~200 postes (très peu de profils formés)",
+        "gap_offre_demande": "Demande 15x supérieure à l'offre locale formée",
+        "principaux_recruteurs_locaux": [
+          "Startups fintech (Wave, CinetPay, Bizao)",
+          "Telcos digitaux",
+          "Banques digitales",
+          "Entreprises e-commerce",
+          "GAFAM (profils remote)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "600 000 – 1 000 000",
+          "confirme_3_5ans": "1 200 000 – 2 500 000",
+          "senior_5ans_plus": "2 500 000 – 6 000 000",
+          "remote_international_usd_mois": "4 000 – 12 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "96%",
+        "delai_moyen_premier_emploi_mois": 1.5,
+        "taux_reconversion_reussie": "80%",
+        "pourcentage_travail_remote": "80%",
+        "evolution_salaire_5ans": "+100%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Product Strategy & Roadmap",
+          "score_demande": 95
+        },
+        {
+          "competence": "UX Research & User Interviews",
+          "score_demande": 90
+        },
+        {
+          "competence": "Agile / Scrum / Kanban",
+          "score_demande": 88
+        },
+        {
+          "competence": "Data Analysis (Mixpanel, Amplitude)",
+          "score_demande": 85
+        },
+        {
+          "competence": "Figma (prototypage collaboratif)",
+          "score_demande": 82
+        },
+        {
+          "competence": "Stakeholder Management",
+          "score_demande": 88
+        }
+      ],
+      "formations_recommandees": [
+        "FOR018"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Product School Certification (PSC)",
+          "valeur_marche": "Très haute",
+          "duree_prep": "3-6 mois"
+        },
+        {
+          "nom": "PSPO (Professional Scrum Product Owner)",
+          "valeur_marche": "Très haute",
+          "duree_prep": "1-3 mois"
+        },
+        {
+          "nom": "Google UX Design Certificate",
+          "valeur_marche": "Haute",
+          "duree_prep": "6 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT001",
+        "ACT023"
+      ],
+      "alertes_marche": [
+        "🏆 PM = poste le plus bien payé dans les startups africaines après CTO/CEO",
+        "🌍 100% compatible remote international — accès aux marchés US/EU depuis Abidjan",
+        "📊 Connaissance du marché africain = avantage compétitif unique sur les PM occidentaux"
+      ]
+    },
+    {
+      "id": "MET016",
+      "nom": "Pharmacien",
+      "secteur": "Santé & Médecine",
+      "sous_secteur": "Pharmacie & Parapharmacie",
+      "code_riasec": "ISC",
+      "tendance_globale": {
+        "statut": "📊 Stable — forte demande dans pays émergents",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 38,
+        "horizon_saturation": "Non saturé en Afrique",
+        "menace_automatisation": "Modérée — dispensation automatisée mais conseil humain",
+        "score_tendance": 74
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte demande — sous-médicalisé",
+        "croissance_locale_2023_2025": "+25%",
+        "nombre_postes_declares_ci_2024": "~450 postes + marché libéral",
+        "gap_offre_demande": "CI : 1 pharmacien pour 20 000 habitants (norme : 1/2 000)",
+        "principaux_recruteurs_locaux": [
+          "Pharmacies d'officines privées",
+          "Hôpitaux publics et cliniques",
+          "Industrie pharmaceutique (CIPHARM, SIPHAT)",
+          "Grossistes (LABOREX, COPHARMED)",
+          "Projets santé publique"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_officine": "350 000 – 600 000",
+          "confirme_hospitalier": "700 000 – 1 300 000",
+          "industrie_pharmaceutique": "1 000 000 – 2 500 000",
+          "propre_officine": "2 000 000 – 8 000 000/mois net"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "96%",
+        "delai_moyen_premier_emploi_mois": 1,
+        "pourcentage_propre_officine": "65%",
+        "evolution_salaire_5ans": "+50%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Pharmacologie clinique et interactions médicamenteuses",
+          "score_demande": 98
+        },
+        {
+          "competence": "Réglementation pharmaceutique UEMOA/CI",
+          "score_demande": 90
+        },
+        {
+          "competence": "Gestion officine et logistique médicaments",
+          "score_demande": 85
+        },
+        {
+          "competence": "Conseil patient et automédication",
+          "score_demande": 88
+        },
+        {
+          "competence": "Pharmacovigilance",
+          "score_demande": 80
+        }
+      ],
+      "formations_recommandees": [
+        "FOR019"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Inscription Ordre des Pharmaciens CI",
+          "valeur_marche": "Obligatoire",
+          "duree_prep": "Après diplôme"
+        },
+        {
+          "nom": "Formation Dispensation Antipaludéens (OMS)",
+          "valeur_marche": "Haute",
+          "duree_prep": "2-4 semaines"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT006"
+      ],
+      "alertes_marche": [
+        "💊 Boom de la pharmacie en ligne en CI — opportunité e-pharmacie encore quasi-inexistante",
+        "🌿 Pharmacopée africaine et phytothérapie = marché de 10 Mds USD d'ici 2030",
+        "📦 Grossistes pharmaceutiques = profils rares et très bien rémunérés"
+      ]
+    },
+    {
+      "id": "MET017",
+      "nom": "Cybersécurité / Analyste SOC",
+      "secteur": "Technologie & Numérique",
+      "sous_secteur": "Cybersécurité",
+      "code_riasec": "IRC",
+      "tendance_globale": {
+        "statut": "🚀 En explosion — pénurie mondiale critique",
+        "croissance_emplois_mondiale_2023_2025": "+35%",
+        "rang_wef_jobs_of_the_future": 7,
+        "horizon_saturation": "2030+ — 3,5 millions de postes non pourvus en 2025",
+        "menace_automatisation": "Faible — les attaquants évoluent, défense humaine essentielle",
+        "score_tendance": 93
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Très émergent — marché quasi-vierge",
+        "croissance_locale_2023_2025": "+85%",
+        "nombre_postes_declares_ci_2024": "~300 postes actifs + nombreux non pourvus",
+        "gap_offre_demande": "Demande 20x supérieure à l'offre en CI",
+        "principaux_recruteurs_locaux": [
+          "Banques et institutions financières",
+          "Telcos",
+          "ARTCI (régulateur télécoms CI)",
+          "Gouvernements (DGSI)",
+          "Firmes conseil (KPMG, Deloitte Cyber)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_0_2ans": "500 000 – 900 000",
+          "confirme_3_5ans": "1 000 000 – 2 000 000",
+          "senior_5ans_plus": "2 500 000 – 6 000 000",
+          "remote_international_usd_mois": "4 000 – 10 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "97%",
+        "delai_moyen_premier_emploi_mois": 1,
+        "taux_reconversion_reussie": "82%",
+        "pourcentage_travail_remote": "65%",
+        "evolution_salaire_5ans": "+90%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "SIEM (Splunk, Microsoft Sentinel)",
+          "score_demande": 90
+        },
+        {
+          "competence": "Penetration Testing (Kali Linux, Metasploit)",
+          "score_demande": 88
+        },
+        {
+          "competence": "Cloud Security (AWS/Azure Security)",
+          "score_demande": 85
+        },
+        {
+          "competence": "Incident Response & Forensics",
+          "score_demande": 85
+        },
+        {
+          "competence": "Réseaux et protocoles TCP/IP",
+          "score_demande": 90
+        },
+        {
+          "competence": "Python pour la sécurité",
+          "score_demande": 80
+        }
+      ],
+      "formations_recommandees": [
+        "FOR020"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "CompTIA Security+",
+          "valeur_marche": "Très haute",
+          "duree_prep": "2-3 mois"
+        },
+        {
+          "nom": "CEH (Certified Ethical Hacker)",
+          "valeur_marche": "Très haute",
+          "duree_prep": "3-4 mois"
+        },
+        {
+          "nom": "CISSP (senior)",
+          "valeur_marche": "Très haute (gold standard)",
+          "duree_prep": "6-12 mois"
+        },
+        {
+          "nom": "Google Cybersecurity Certificate",
+          "valeur_marche": "Haute",
+          "duree_prep": "6 mois"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT001",
+        "ACT024"
+      ],
+      "alertes_marche": [
+        "🔒 Régulation cybersécurité UEMOA en cours = création de postes RSSI obligatoires en banques",
+        "💰 Salaires en CI 2-3x supérieurs aux autres métiers tech pour les bons profils",
+        "🌍 Bug bounty = revenus complémentaires dès le niveau intermédiaire (HackerOne, Bugcrowd)"
+      ]
+    },
+    {
+      "id": "MET018",
+      "nom": "Psychologue / Coach Professionnel",
+      "secteur": "Santé & Bien-être",
+      "sous_secteur": "Psychologie & Coaching",
+      "code_riasec": "SAI",
+      "tendance_globale": {
+        "statut": "📈 Forte croissance — crise santé mentale mondiale",
+        "croissance_emplois_mondiale_2023_2025": "+20%",
+        "rang_wef_jobs_of_the_future": 16,
+        "horizon_saturation": "2030+",
+        "menace_automatisation": "Très faible — relation thérapeutique humaine irremplaçable",
+        "score_tendance": 82
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — tabou en déclin rapide",
+        "croissance_locale_2023_2025": "+45%",
+        "nombre_postes_declares_ci_2024": "~180 postes formels + marché libéral naissant",
+        "gap_offre_demande": "1 psychologue pour 500 000 habitants en CI (norme : 1/10 000)",
+        "principaux_recruteurs_locaux": [
+          "Hôpitaux (service psychiatrie)",
+          "Écoles et universités",
+          "Entreprises (bien-être au travail)",
+          "ONG (trauma, réfugiés)",
+          "Cabinet libéral naissant"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_public": "250 000 – 450 000",
+          "confirme_privé": "500 000 – 1 000 000",
+          "coach_liberal": "1 000 000 – 4 000 000",
+          "en_ligne_international_usd_mois": "2 000 – 6 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "68%",
+        "delai_moyen_premier_emploi_mois": 7,
+        "taux_reconversion_reussie": "72%",
+        "pourcentage_liberal_possible": "90%",
+        "pourcentage_teletravail": "60%",
+        "evolution_salaire_5ans": "+80% pour les coachs certifiés"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Thérapies cognitivo-comportementales (TCC)",
+          "score_demande": 88
+        },
+        {
+          "competence": "Coaching professionnel (ICF framework)",
+          "score_demande": 85
+        },
+        {
+          "competence": "Psychologie organisationnelle",
+          "score_demande": 80
+        },
+        {
+          "competence": "Mindfulness et gestion du stress",
+          "score_demande": 78
+        },
+        {
+          "competence": "Psychologie positive",
+          "score_demande": 75
+        },
+        {
+          "competence": "Télé-thérapie et outils digitaux",
+          "score_demande": 72
+        }
+      ],
+      "formations_recommandees": [
+        "FOR021"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "PCC ou MCC (ICF International Coaching Federation)",
+          "valeur_marche": "Très haute pour le coaching",
+          "duree_prep": "2-4 ans"
+        },
+        {
+          "nom": "Certification TCC (AFTCC)",
+          "valeur_marche": "Haute",
+          "duree_prep": "2-3 ans"
+        },
+        {
+          "nom": "MBSR (Mindfulness-Based Stress Reduction)",
+          "valeur_marche": "Bonne",
+          "duree_prep": "8 semaines"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT006",
+        "ACT025"
+      ],
+      "alertes_marche": [
+        "📱 Coaching en ligne africain = marché naissant à capter maintenant",
+        "🏢 Bien-être au travail = obligation légale émergente CI — entreprises recrutent des psychologues",
+        "🎯 Coaching de carrière = niche en explosion avec essor des jeunes professionnels africains"
+      ]
+    },
+    {
+      "id": "MET019",
+      "nom": "Trader / Analyste Financier de Marché",
+      "secteur": "Finance & Comptabilité",
+      "sous_secteur": "Finance de Marché",
+      "code_riasec": "EIC",
+      "tendance_globale": {
+        "statut": "📊 Stable avec transformation algorithmique",
+        "croissance_emplois_mondiale_2023_2025": "+4%",
+        "rang_wef_jobs_of_the_future": 55,
+        "horizon_saturation": "Marché en mutation — trading algorithmique monte",
+        "menace_automatisation": "Haute pour trading de base — faible pour analyse macro et stratégie",
+        "score_tendance": 65
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Très émergent — BRVM en croissance",
+        "croissance_locale_2023_2025": "+30%",
+        "nombre_postes_declares_ci_2024": "~120 postes BRVM + marché forex informel",
+        "gap_offre_demande": "Rare mais bien rémunéré",
+        "principaux_recruteurs_locaux": [
+          "Sociétés de gestion et d'intermédiation BRVM (Sogevaleurs, Atlantique Finance)",
+          "BCEAO",
+          "Banques d'investissement",
+          "Assurances (gestionnaires actifs)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "junior_analyste": "500 000 – 900 000",
+          "trader_confirme": "1 500 000 – 4 000 000",
+          "directeur_gestion": "3 000 000 – 8 000 000"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "75%",
+        "delai_moyen_premier_emploi_mois": 6,
+        "taux_reconversion_reussie": "55%",
+        "evolution_salaire_5ans": "+65%"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Analyse technique et fondamentale",
+          "score_demande": 90
+        },
+        {
+          "competence": "Marchés financiers (actions, obligations, forex, matières premières)",
+          "score_demande": 92
+        },
+        {
+          "competence": "Python pour la finance quantitative",
+          "score_demande": 85
+        },
+        {
+          "competence": "Bloomberg / Reuters Eikon",
+          "score_demande": 80
+        },
+        {
+          "competence": "Gestion du risque (VaR, Stress Testing)",
+          "score_demande": 85
+        },
+        {
+          "competence": "BRVM, UEMOA, marchés régionaux",
+          "score_demande": 88
+        }
+      ],
+      "formations_recommandees": [
+        "FOR022"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "CFA (Chartered Financial Analyst)",
+          "valeur_marche": "Gold standard",
+          "duree_prep": "3-5 ans"
+        },
+        {
+          "nom": "CIWM (Certified Investment and Wealth Management)",
+          "valeur_marche": "Haute Afrique",
+          "duree_prep": "1-2 ans"
+        },
+        {
+          "nom": "FRM (Financial Risk Manager)",
+          "valeur_marche": "Très haute",
+          "duree_prep": "1-2 ans"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT011",
+        "ACT026"
+      ],
+      "alertes_marche": [
+        "📈 BRVM : capitalisation en hausse de 25% en 2024 — marché attractif",
+        "₿ Crypto et actifs numériques UEMOA = niche émergente avec cadre BCEAO",
+        "📊 Finance quantitative (Quant) = seul segment qui résiste à l'automatisation"
+      ]
+    },
+    {
+      "id": "MET020",
+      "nom": "Chef Cuisinier / Restaurateur",
+      "secteur": "Agroalimentaire & Restauration",
+      "sous_secteur": "Gastronomie & Restauration",
+      "code_riasec": "RAE",
+      "tendance_globale": {
+        "statut": "📈 Croissance portée par le tourisme et la gastronomie",
+        "croissance_emplois_mondiale_2023_2025": "+12%",
+        "rang_wef_jobs_of_the_future": 40,
+        "horizon_saturation": "Jamais pour l'excellence — marché de masse plus saturé",
+        "menace_automatisation": "Faible pour la haute gastronomie — modérée pour la restauration rapide",
+        "score_tendance": 72
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — boom touristique et classe moyenne",
+        "croissance_locale_2023_2025": "+35%",
+        "nombre_postes_declares_ci_2024": "Marché informel très large, ~2 000 postes formels",
+        "gap_offre_demande": "Chefs formés très rares — bonne restauration en forte demande",
+        "principaux_recruteurs_locaux": [
+          "Hôtels 4-5 étoiles (Pullman, Sofitel, Ivoire Hotel)",
+          "Restaurants gastronomiques",
+          "Traiteurs événementiels",
+          "Food trucks premium",
+          "Cloud kitchens (livraison)"
+        ],
+        "salaire_moyen_abidjan_fcfa": {
+          "commis_cuisine": "100 000 – 200 000",
+          "chef_de_partie": "250 000 – 500 000",
+          "chef_hotel_5_etoiles": "1 000 000 – 2 500 000",
+          "propre_restaurant": "Variable — 2M à 20M/mois selon établissement"
+        }
+      },
+      "statistiques_emploi": {
+        "taux_emploi_diplomes_12mois": "85%",
+        "delai_moyen_premier_emploi_mois": 2,
+        "pourcentage_propre_affaire_5ans": "70%",
+        "evolution_salaire_5ans": "+65% pour les chefs formés"
+      },
+      "competences_les_plus_demandees": [
+        {
+          "competence": "Cuisine africaine et fusion afro-européenne",
+          "score_demande": 90
+        },
+        {
+          "competence": "Pâtisserie et boulangerie fine",
+          "score_demande": 85
+        },
+        {
+          "competence": "Hygiène HACCP et sécurité alimentaire",
+          "score_demande": 95
+        },
+        {
+          "competence": "Gestion des coûts et food cost",
+          "score_demande": 80
+        },
+        {
+          "competence": "Présentation et dressage moderne",
+          "score_demande": 82
+        },
+        {
+          "competence": "Management de brigade",
+          "score_demande": 78
+        }
+      ],
+      "formations_recommandees": [
+        "FOR023"
+      ],
+      "certifications_reconnues": [
+        {
+          "nom": "Certificat HACCP (Hygiène alimentaire)",
+          "valeur_marche": "Obligatoire",
+          "duree_prep": "1-2 semaines"
+        },
+        {
+          "nom": "CAP Cuisine (France — reconnu internationalement)",
+          "valeur_marche": "Haute",
+          "duree_prep": "2 ans"
+        },
+        {
+          "nom": "Diplôme Institut Paul Bocuse",
+          "valeur_marche": "Premium international",
+          "duree_prep": "1-3 ans"
+        }
+      ],
+      "activites_complementaires_ids": [
+        "ACT027"
+      ],
+      "alertes_marche": [
+        "🍽️ Gastronomie africaine = tendance mondiale — chefs africains très en demande à l'international",
+        "📱 Food delivery (Glovo, Jumia Food) = cloud kitchen = modèle low-cost haute marge",
+        "🎥 Chef YouTubeur / TikTokeur = nouveau business model très lucratif"
+      ]
+    }
+  ],
+  "formations": [
+    {
+      "id": "FOR001",
+      "nom": "Data Science & Machine Learning Bootcamp",
+      "type": "Formation intensive",
+      "duree": "6 mois (full-time) ou 12 mois (part-time)",
+      "niveau_entree": "Bac+2 minimum — bases en maths/stats",
+      "metiers_cibles": [
+        "MET001",
+        "MET003"
+      ],
+      "tendance": {
+        "statut": "🚀 En explosion",
+        "croissance_inscriptions_2023_2025": "+85%",
+        "taux_emploi_sortants_6mois": "82%",
+        "score_roi": 95
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "Coursera — IBM Data Science Professional",
+          "cout_usd": 49,
+          "duree": "10 mois",
+          "certification": true
+        },
+        {
+          "nom": "DataCamp Career Track",
+          "cout_usd": 25,
+          "duree": "6-9 mois",
+          "certification": true
+        },
+        {
+          "nom": "Kaggle Learn (gratuit)",
+          "cout_usd": 0,
+          "duree": "Variable",
+          "certification": false
+        },
+        {
+          "nom": "École 241 (Gabon/Afrique — en français)",
+          "cout_fcfa": 500000,
+          "duree": "6 mois",
+          "certification": true
+        }
+      ],
+      "competences_acquises": [
+        "Python (Pandas, Scikit-learn)",
+        "Machine Learning",
+        "SQL",
+        "Data Visualization",
+        "Statistiques appliquées"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "500 000 – 1 200 000/mois",
+      "projets_portfolio_recommandes": [
+        "Prédiction du churn clients pour une banque africaine",
+        "Analyse de données agricoles satellites (Afrique Ouest)",
+        "Système de recommandation produits e-commerce"
+      ],
+      "alertes": [
+        "⚡ PyTorch et Hugging Face (LLMs) désormais incontournables pour les profils IA",
+        "📊 Kaggle competitions = meilleur moyen de faire son portfolio international"
+      ]
+    },
+    {
+      "id": "FOR002",
+      "nom": "Bootcamp IA Générative & Prompt Engineering",
+      "type": "Formation courte intensive",
+      "duree": "2-3 mois",
+      "niveau_entree": "Tout niveau — bases code recommandées",
+      "metiers_cibles": [
+        "MET001"
+      ],
+      "tendance": {
+        "statut": "🚀 Nouvelle formation la plus demandée de 2024",
+        "croissance_inscriptions_2023_2025": "+320%",
+        "taux_emploi_sortants_6mois": "78%",
+        "score_roi": 90
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "DeepLearning.AI — ChatGPT Prompt Engineering for Developers",
+          "cout_usd": 0,
+          "duree": "4 semaines",
+          "certification": true
+        },
+        {
+          "nom": "Anthropic API Documentation & Course",
+          "cout_usd": 0,
+          "duree": "Variable",
+          "certification": false
+        },
+        {
+          "nom": "OpenAI Academy",
+          "cout_usd": 0,
+          "duree": "Variable",
+          "certification": false
+        }
+      ],
+      "competences_acquises": [
+        "Prompt Engineering",
+        "RAG (Retrieval Augmented Generation)",
+        "API LLM",
+        "Agents IA",
+        "Fine-tuning modèles"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "600 000 – 2 000 000/mois",
+      "alertes": [
+        "🔥 Marché naissant en Afrique — être parmi les premiers = avantage énorme",
+        "📱 Applications pratiques pour l'éducation, la santé, l'agriculture africaine"
+      ]
+    },
+    {
+      "id": "FOR003",
+      "nom": "Développeur Web Full-Stack (Autodidacte ou Bootcamp)",
+      "type": "Bootcamp ou autodidaxie structurée",
+      "duree": "4-9 mois selon intensité",
+      "niveau_entree": "Aucune expérience requise",
+      "metiers_cibles": [
+        "MET002"
+      ],
+      "tendance": {
+        "statut": "📈 Demande soutenue",
+        "croissance_inscriptions_2023_2025": "+55%",
+        "taux_emploi_sortants_6mois": "75%",
+        "score_roi": 85
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "The Odin Project (100% gratuit)",
+          "cout_usd": 0,
+          "duree": "9 mois",
+          "certification": false
+        },
+        {
+          "nom": "freeCodeCamp (gratuit)",
+          "cout_usd": 0,
+          "duree": "6 mois",
+          "certification": true
+        },
+        {
+          "nom": "Scrimba Frontend Career Path",
+          "cout_usd": 200,
+          "duree": "6 mois",
+          "certification": true
+        },
+        {
+          "nom": "Le Wagon Bootcamp (Dakar/Paris)",
+          "cout_eur": 7900,
+          "duree": "9 semaines",
+          "certification": true
+        }
+      ],
+      "competences_acquises": [
+        "HTML/CSS",
+        "JavaScript / TypeScript",
+        "React.js",
+        "Node.js",
+        "SQL/NoSQL",
+        "Git"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "250 000 – 700 000/mois (Abidjan)",
+      "alertes": [
+        "📱 React Native / Flutter mobile = différenciateur fort sur marché africain",
+        "💳 Intégration Wave/Orange Money = compétence rare et très valorisée localement"
+      ]
+    },
+    {
+      "id": "FOR004",
+      "nom": "Flutter & Mobile Development",
+      "type": "Formation spécialisée",
+      "duree": "3-6 mois",
+      "niveau_entree": "Bases en programmation",
+      "metiers_cibles": [
+        "MET002"
+      ],
+      "tendance": {
+        "statut": "🚀 En forte croissance — mobile first Afrique",
+        "croissance_inscriptions_2023_2025": "+95%",
+        "taux_emploi_sortants_6mois": "80%",
+        "score_roi": 88
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "Flutter official documentation + YouTube",
+          "cout_usd": 0,
+          "duree": "3-4 mois",
+          "certification": false
+        },
+        {
+          "nom": "Udemy Flutter Bootcamp Angela Yu",
+          "cout_usd": 15,
+          "duree": "2-3 mois",
+          "certification": true
+        }
+      ],
+      "competences_acquises": [
+        "Dart",
+        "Flutter UI",
+        "Firebase",
+        "State Management (BLoC/Riverpod)",
+        "App Store / Play Store deployment"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "300 000 – 900 000/mois",
+      "alertes": [
+        "📱 L'Afrique est mobile-first — les apps mobiles demandées partout",
+        "🔗 Intégration API paiement mobile money = différenciateur local critique"
+      ]
+    },
+    {
+      "id": "FOR005",
+      "nom": "Business Intelligence & Power BI",
+      "type": "Formation certifiante",
+      "duree": "2-4 mois",
+      "niveau_entree": "Bac+2 — Excel intermédiaire",
+      "metiers_cibles": [
+        "MET003"
+      ],
+      "tendance": {
+        "statut": "📈 Forte demande en entreprises",
+        "croissance_inscriptions_2023_2025": "+68%",
+        "taux_emploi_sortants_6mois": "85%",
+        "score_roi": 90
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "Microsoft Learn — Power BI Analyst (gratuit)",
+          "cout_usd": 0,
+          "duree": "2-3 mois",
+          "certification": false
+        },
+        {
+          "nom": "Udemy Power BI A-Z",
+          "cout_usd": 15,
+          "duree": "1-2 mois",
+          "certification": true
+        },
+        {
+          "nom": "DataCamp — Data Analyst with Python",
+          "cout_usd": 25,
+          "duree": "3-4 mois",
+          "certification": true
+        }
+      ],
+      "competences_acquises": [
+        "Power BI Desktop & Service",
+        "DAX",
+        "Power Query",
+        "SQL",
+        "Tableau",
+        "Google Looker Studio"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "350 000 – 900 000/mois",
+      "alertes": [
+        "📊 Power BI = compétence que 80% des grandes entreprises CI recherchent",
+        "🔄 Formation SQL + Power BI en 3 mois = ROI immédiat en emploi"
+      ]
+    },
+    {
+      "id": "FOR006",
+      "nom": "Études de Médecine (DFGSM → Internat → Clinicat)",
+      "type": "Formation longue diplômante",
+      "duree": "9 à 11 ans (DFGSM + DFASM + Internat + Clinicat)",
+      "niveau_entree": "Baccalauréat série S / C (sciences)",
+      "metiers_cibles": [
+        "MET004"
+      ],
+      "tendance": {
+        "statut": "📊 Stable — pénurie structurelle en Afrique",
+        "croissance_inscriptions_2023_2025": "+12%",
+        "taux_emploi_sortants_6mois": "100%",
+        "score_roi": 85
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "UFR Sciences Médicales UFHB (Cocody)",
+          "type": "Public",
+          "cout_annuel_fcfa": "50 000 – 150 000"
+        },
+        {
+          "nom": "UFR Sciences Médicales de Bouaké (UBOUAKE)",
+          "type": "Public",
+          "cout_annuel_fcfa": "50 000 – 100 000"
+        },
+        {
+          "nom": "Institut de Médecine Tropicale (IMTSSA — Marseille)",
+          "type": "France",
+          "cout_annuel_eur": "5 000 – 8 000"
+        }
+      ],
+      "competences_acquises": [
+        "Anatomo-pathologie",
+        "Sémiologie",
+        "Pharmacologie",
+        "Chirurgie",
+        "Médecine interne",
+        "Urgences"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "500 000 – 3 500 000 selon spécialité",
+      "alertes": [
+        "🌍 Télémédecine = spécialisation du futur pour les médecins africains",
+        "📱 Applications mHealth pour zones rurales = débouchés entrepreneuriaux"
+      ]
+    },
+    {
+      "id": "FOR007",
+      "nom": "Études de Droit (Licence → Master → Barreau)",
+      "type": "Formation longue diplômante",
+      "duree": "5 à 7 ans",
+      "niveau_entree": "Baccalauréat toutes séries",
+      "metiers_cibles": [
+        "MET005"
+      ],
+      "tendance": {
+        "statut": "📊 Stable — niches tech en forte croissance",
+        "taux_emploi_sortants_6mois": "72%",
+        "score_roi": 70
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "UFR Sciences Juridiques UFHB",
+          "type": "Public",
+          "cout_annuel_fcfa": "50 000 – 100 000"
+        },
+        {
+          "nom": "CESAG (Dakar — Business Law)",
+          "type": "Privé régional",
+          "cout_annuel_fcfa": "1 500 000 – 3 000 000"
+        },
+        {
+          "nom": "Centre de Formation Professionnelle des Avocats (CFPA CI)",
+          "type": "Barreau",
+          "cout_annuel_fcfa": "500 000"
+        }
+      ],
+      "competences_acquises": [
+        "Droit civil",
+        "Droit commercial OHADA",
+        "Droit pénal",
+        "Droit fiscal",
+        "Procédure civile"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "350 000 – 4 000 000 selon poste",
+      "alertes": [
+        "⚖️ Spécialisation OHADA ou droit du numérique = premium de 30-50% sur le marché"
+      ]
+    },
+    {
+      "id": "FOR008",
+      "nom": "Comptabilité-Finance-Audit (BTS → DSCG → Expert-Comptable)",
+      "type": "Formation progressive diplômante",
+      "duree": "5 à 9 ans (BTS 2ans + DSCG 3ans + Stage EC 3ans)",
+      "niveau_entree": "Baccalauréat",
+      "metiers_cibles": [
+        "MET006"
+      ],
+      "tendance": {
+        "statut": "📈 Forte demande persistante",
+        "taux_emploi_sortants_6mois": "91%",
+        "score_roi": 88
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "Écoles PIGIER / CESAG / ESCA (Casablanca)",
+          "type": "Privé",
+          "cout_annuel_fcfa": "1 200 000 – 2 500 000"
+        },
+        {
+          "nom": "INTEC Paris (à distance, diplômes nationaux)",
+          "type": "Public France",
+          "cout_annuel_eur": "600 – 1 200"
+        },
+        {
+          "nom": "ACCA Online (global certification)",
+          "type": "Certification internationale",
+          "cout_usd_total": "3 000 – 5 000"
+        }
+      ],
+      "competences_acquises": [
+        "SYSCOHADA",
+        "IFRS",
+        "Audit légal",
+        "Fiscalité CI",
+        "Contrôle de gestion"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "300 000 – 4 000 000 selon niveau",
+      "alertes": [
+        "🏆 ACCA = seule certification qui donne accès aux Big Four en Afrique anglophone + CI"
+      ]
+    },
+    {
+      "id": "FOR009",
+      "nom": "Marketing Digital & Growth (Formation certifiante)",
+      "type": "Formation courte certifiante",
+      "duree": "2-6 mois",
+      "niveau_entree": "Tout niveau",
+      "metiers_cibles": [
+        "MET007",
+        "MET013"
+      ],
+      "tendance": {
+        "statut": "🚀 Formation la plus demandée en Afrique en 2024",
+        "croissance_inscriptions_2023_2025": "+120%",
+        "taux_emploi_sortants_6mois": "78%",
+        "score_roi": 88
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "Google Digital Marketing Certificate (Coursera)",
+          "cout_usd": 49,
+          "duree": "6 mois",
+          "certification": true
+        },
+        {
+          "nom": "Meta Blueprint (gratuit)",
+          "cout_usd": 0,
+          "duree": "Variable",
+          "certification": true
+        },
+        {
+          "nom": "HubSpot Academy (gratuit)",
+          "cout_usd": 0,
+          "duree": "Variable",
+          "certification": true
+        },
+        {
+          "nom": "Digital Marketing Institute Afrique",
+          "cout_usd": 150,
+          "duree": "3 mois",
+          "certification": true
+        }
+      ],
+      "competences_acquises": [
+        "SEO",
+        "Meta Ads",
+        "Google Ads",
+        "Email Marketing",
+        "Content Strategy",
+        "Analytics"
+      ],
+      "salaire_moyen_apres_formation_fcfa": "200 000 – 1 500 000/mois",
+      "alertes": [
+        "📱 TikTok Ads = formation encore rare et très recherchée en CI",
+        "🤖 Marketing IA (automatisation + génération de contenu) = différenciateur absolu 2024"
+      ]
+    },
+    {
+      "id": "FOR010",
+      "nom": "Programme d'Accélération Startup (Incubateur / Accélérateur)",
+      "type": "Programme entrepreneuriat",
+      "duree": "3-6 mois",
+      "niveau_entree": "Idée validée ou MVP existant",
+      "metiers_cibles": [
+        "MET008"
+      ],
+      "tendance": {
+        "statut": "🚀 En explosion — financement startup africain en hausse",
+        "taux_emploi_sortants_6mois": "N/A — création d'emploi",
+        "taux_startups_actives_3ans": "35%",
+        "score_roi": 85
+      },
+      "programmes_recommandes": [
+        {
+          "nom": "YCombinator Startup School (en ligne, gratuit)",
+          "cout_usd": 0,
+          "duree": "10 semaines",
+          "certification": true
+        },
+        {
+          "nom": "Google for Startups Africa",
+          "cout": "Gratuit (sélection)",
+          "duree": "Variable"
+        },
+        {
+          "nom": "Seedstars Africa Program",
+          "cout": "Equity possible",
+          "duree": "6 mois"
+        },
+        {
+          "nom": "Village by CA Abidjan",
+          "cout": "Subventionné",
+          "duree": "6-12 mois"
+        },
+        {
+          "nom": "CTIC Dakar",
+          "cout_fcfa": 500000,
+          "duree": "6 mois"
+        }
+      ],
+      "competences_acquises": [
+        "Lean Startup",
+        "Business Model Canvas",
+        "Pitch Investor",
+        "Growth Hacking",
+        "Gestion financière startup"
+      ],
+      "salaire_moyen_apres_programme_fcfa": "Variable — 0 à 5M selon traction",
+      "alertes": [
+        "💰 Orange Ventures, Partech Africa, Seedstars : 3 fonds actifs CI en 2024",
+        "🤝 Co-fondateur tech = facteur de succès #1 pour les non-tech founders"
+      ]
+    },
+    {
+      "id": "FOR011",
+      "nom": "MBA Entrepreneuriat & Management",
+      "type": "Master professionnel",
+      "duree": "1-2 ans",
+      "niveau_entree": "Bac+3 minimum + expérience pro",
+      "metiers_cibles": [
+        "MET008",
+        "MET015"
+      ],
+      "tendance": {
+        "statut": "📊 Valeur stable — ROI contesté pour les purs entrepreneurs",
+        "taux_emploi_sortants_6mois": "88%",
+        "score_roi": 72
+      },
+      "etablissements_recommandes": [
+        {
+          "nom": "CESAG Dakar (MBA Afrique de l'Ouest)",
+          "type": "Régional",
+          "cout_fcfa": "5 000 000 – 8 000 000"
+        },
+        {
+          "nom": "ESCA Maroc (MBA Excellence)",
+          "type": "Régional",
+          "cout_mad": "120 000 – 180 000"
+        },
+        {
+          "nom": "EM Lyon Africa (partenariats CI)",
+          "type": "International",
+          "cout_eur": "15 000 – 25 000"
+        },
+        {
+          "nom": "HBSAF Harvard Business School Africa Fellowship",
+          "type": "Elite",
+          "cout_usd": "Bourses disponibles"
+        }
+      ],
+      "competences_acquises": [
+        "Strategy",
+        "Finance d'entreprise",
+        "Leadership",
+        "Innovation",
+        "Gestion de projet"
+      ],
+      "alertes": [
+        "🎯 MBA utile si réseau + jobs corporate — moins pertinent pour entrepreneurs purs",
+        "📊 Bootcamp startup YC >> MBA pour la plupart des entrepreneurs africains"
+      ]
+    },
+    {
+      "id": "FOR012",
+      "nom": "Architecture et Urbanisme (Diplôme d'Architecte DPLG)",
+      "type": "Formation longue diplômante",
+      "duree": "5-6 ans",
+      "niveau_entree": "Baccalauréat série C/A (arts + maths)",
+      "metiers_cibles": [
+        "MET009"
+      ],
+      "tendance": {
+        "statut": "📈 Forte demande — boom construction CI",
+        "taux_emploi_sortants_6mois": "78%",
+        "score_roi": 75
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "INPHB École Polytechnique (Architecture) — Yamoussoukro",
+          "type": "Public CI",
+          "cout_annuel_fcfa": "100 000 – 300 000"
+        },
+        {
+          "nom": "ESIAU Abidjan (École Supérieure d'Architecture)",
+          "type": "Privé CI",
+          "cout_annuel_fcfa": "1 500 000 – 2 500 000"
+        },
+        {
+          "nom": "ENAU Tunis (North Africa)",
+          "type": "Régional",
+          "cout_annuel_tnd": "3 000 – 5 000"
+        }
+      ],
+      "competences_acquises": [
+        "AutoCAD",
+        "Revit BIM",
+        "SketchUp",
+        "Réglementation urbanisme",
+        "Gestion de chantier"
+      ],
+      "alertes": [
+        "🏗️ BIM (Building Information Modeling) = compétence différenciante désormais exigée sur grands projets"
+      ]
+    },
+    {
+      "id": "FOR013",
+      "nom": "Génie Civil & BTP (Licence/Master Ingénierie)",
+      "type": "Formation longue diplômante",
+      "duree": "3-5 ans",
+      "niveau_entree": "Baccalauréat scientifique",
+      "metiers_cibles": [
+        "MET010"
+      ],
+      "tendance": {
+        "statut": "🔥 Pénurie critique d'ingénieurs CI",
+        "taux_emploi_sortants_6mois": "95%",
+        "score_roi": 90
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "INPHB (Institut National Polytechnique Houphouët-Boigny)",
+          "type": "Référence nationale CI",
+          "cout_annuel_fcfa": "300 000 – 600 000"
+        },
+        {
+          "nom": "ESTP Paris (double diplôme partenariat)",
+          "type": "International",
+          "cout_eur": "8 000 – 12 000"
+        },
+        {
+          "nom": "IUT Génie Civil (Abobo-Adjamé)",
+          "type": "Public",
+          "cout_annuel_fcfa": "100 000 – 200 000"
+        }
+      ],
+      "competences_acquises": [
+        "Calcul structures",
+        "AutoCAD Civil",
+        "BTP",
+        "Hydraulique",
+        "VRD"
+      ],
+      "alertes": [
+        "🌍 Plan National Développement CI = 10 000 Mds FCFA investis — ingénieurs civils très demandés"
+      ]
+    },
+    {
+      "id": "FOR014",
+      "nom": "Sciences de l'Éducation / CAFOP (Formation des Maîtres)",
+      "type": "Formation diplômante",
+      "duree": "2-3 ans",
+      "niveau_entree": "Baccalauréat ou Licence selon spécialité",
+      "metiers_cibles": [
+        "MET011"
+      ],
+      "tendance": {
+        "statut": "📈 Pénurie enseignants CI",
+        "taux_emploi_sortants_6mois": "82%",
+        "score_roi": 72
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "CAFOP (Centres d'Animation et de Formation Pédagogique)",
+          "type": "Public CI",
+          "cout_annuel_fcfa": "Gratuit"
+        },
+        {
+          "nom": "ENS (École Normale Supérieure) — Abidjan",
+          "type": "Public CI",
+          "cout_annuel_fcfa": "50 000 – 150 000"
+        },
+        {
+          "nom": "FASTEF (Dakar) — Formation à distance",
+          "type": "Régional",
+          "cout_annuel_fcfa": "300 000"
+        }
+      ],
+      "alertes": [
+        "💻 Maîtrise des outils e-learning + création de contenu vidéo = +200% revenus vs enseignant classique"
+      ]
+    },
+    {
+      "id": "FOR015",
+      "nom": "Diplôme d'État Infirmier / Sage-femme",
+      "type": "Formation diplômante",
+      "duree": "3 ans",
+      "niveau_entree": "Baccalauréat scientifique",
+      "metiers_cibles": [
+        "MET012"
+      ],
+      "tendance": {
+        "statut": "🔥 Pénurie critique — emploi garanti",
+        "taux_emploi_sortants_6mois": "98%",
+        "score_roi": 88
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "INFAS (Institut National de Formation des Agents de Santé)",
+          "type": "Référence nationale CI",
+          "cout_annuel_fcfa": "50 000 – 150 000"
+        },
+        {
+          "nom": "Écoles privées infirmières accréditées (ESIM, IISS)",
+          "type": "Privé",
+          "cout_annuel_fcfa": "800 000 – 1 500 000"
+        }
+      ],
+      "alertes": [
+        "🌍 Equivalence France/Belgique/Canada possible — option diaspora très viable"
+      ]
+    },
+    {
+      "id": "FOR016",
+      "nom": "Formation Création de Contenu & Personal Branding",
+      "type": "Formation courte pratique",
+      "duree": "1-3 mois",
+      "niveau_entree": "Aucun",
+      "metiers_cibles": [
+        "MET013"
+      ],
+      "tendance": {
+        "statut": "🚀 En explosion — économie des créateurs",
+        "taux_emploi_sortants_6mois": "72% (dont 80% freelance)",
+        "score_roi": 82
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "Canva Design School (gratuit)",
+          "cout_usd": 0,
+          "duree": "Variable"
+        },
+        {
+          "nom": "CapCut Academy (gratuit)",
+          "cout_usd": 0,
+          "duree": "Variable"
+        },
+        {
+          "nom": "Creator Academy TikTok (gratuit)",
+          "cout_usd": 0,
+          "duree": "Variable"
+        },
+        {
+          "nom": "Udemy Social Media Marketing",
+          "cout_usd": 15,
+          "duree": "1-2 mois"
+        }
+      ],
+      "alertes": [
+        "📱 TikTok CI = plateforme la moins saturée — momentum à capter maintenant"
+      ]
+    },
+    {
+      "id": "FOR017",
+      "nom": "Logistique, Transport & Supply Chain (BTS/Licence)",
+      "type": "Formation diplômante",
+      "duree": "2-3 ans",
+      "niveau_entree": "Baccalauréat",
+      "metiers_cibles": [
+        "MET014"
+      ],
+      "tendance": {
+        "statut": "📈 Forte demande — hub Abidjan",
+        "taux_emploi_sortants_6mois": "88%",
+        "score_roi": 82
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "ISTC (Institut Supérieur du Transport et Communication)",
+          "type": "Privé CI",
+          "cout_annuel_fcfa": "1 000 000 – 1 800 000"
+        },
+        {
+          "nom": "CESAG Dakar — Logistique",
+          "type": "Régional",
+          "cout_annuel_fcfa": "2 500 000"
+        },
+        {
+          "nom": "ENACT Abidjan",
+          "type": "Privé CI",
+          "cout_annuel_fcfa": "800 000"
+        }
+      ],
+      "alertes": [
+        "🚢 Certifications APICS CPIM/CLTD = passeport international logistique"
+      ]
+    },
+    {
+      "id": "FOR018",
+      "nom": "Product Management Certification",
+      "type": "Formation certifiante intense",
+      "duree": "3-6 mois",
+      "niveau_entree": "Expérience pro 2+ ans recommandée",
+      "metiers_cibles": [
+        "MET015"
+      ],
+      "tendance": {
+        "statut": "🚀 Marché naissant en Afrique — opportunité unique",
+        "taux_emploi_sortants_6mois": "90%",
+        "score_roi": 95
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "Product School — Product Management Certification",
+          "cout_usd": 2500,
+          "duree": "3 mois"
+        },
+        {
+          "nom": "Pragmatic Institute",
+          "cout_usd": 3000,
+          "duree": "3 mois"
+        },
+        {
+          "nom": "Product Alliance (plus accessible)",
+          "cout_usd": 500,
+          "duree": "Variable"
+        },
+        {
+          "nom": "Reforge (avancé)",
+          "cout_usd": 2000,
+          "duree": "6 semaines"
+        }
+      ],
+      "alertes": [
+        "🌍 1 seul PM formé pour 50 ingénieurs en CI — ratio unique = premium salarial absolu"
+      ]
+    },
+    {
+      "id": "FOR019",
+      "nom": "Études de Pharmacie (PharmD)",
+      "type": "Formation longue diplômante",
+      "duree": "6 ans",
+      "niveau_entree": "Baccalauréat scientifique",
+      "metiers_cibles": [
+        "MET016"
+      ],
+      "tendance": {
+        "statut": "📈 Pénurie Afrique Ouest",
+        "taux_emploi_sortants_6mois": "96%",
+        "score_roi": 85
+      },
+      "etablissements_recommandes_ci": [
+        {
+          "nom": "UFR Sciences Pharmaceutiques UFHB",
+          "type": "Public CI",
+          "cout_annuel_fcfa": "50 000 – 150 000"
+        }
+      ],
+      "alertes": [
+        "💊 Pharmacie industrielle et industrie pharmaceutique = salaires 2x officine",
+        "🌿 Phytothérapie africaine = niche d'avenir à haute valeur ajoutée"
+      ]
+    },
+    {
+      "id": "FOR020",
+      "nom": "Cybersécurité (Bootcamp ou autodidaxie certifiée)",
+      "type": "Bootcamp / autodidaxie structurée",
+      "duree": "3-9 mois",
+      "niveau_entree": "Bases réseaux/informatique",
+      "metiers_cibles": [
+        "MET017"
+      ],
+      "tendance": {
+        "statut": "🚀 Pénurie mondiale — demande explosive",
+        "taux_emploi_sortants_6mois": "92%",
+        "score_roi": 97
+      },
+      "plateformes_recommandees": [
+        {
+          "nom": "TryHackMe (gratuit + premium)",
+          "cout_usd": 14,
+          "duree": "Variable"
+        },
+        {
+          "nom": "HackTheBox (gratuit + premium)",
+          "cout_usd": 14,
+          "duree": "Variable"
+        },
+        {
+          "nom": "Google Cybersecurity Certificate (Coursera)",
+          "cout_usd": 49,
+          "duree": "6 mois",
+          "certification": true
+        },
+        {
+          "nom": "CompTIA Security+ Self-Study",
+          "cout_usd": 200,
+          "duree": "2-3 mois",
+          "certification": true
+        }
+      ],
+      "competences_acquises": [
+        "Réseaux TCP/IP",
+        "Linux",
+        "Kali Linux",
+        "SIEM",
+        "Pentest basique",
+        "Incident Response"
+      ],
+      "alertes": [
+        "🔒 CI manque de +500 spécialistes cyber dès maintenant — marché quasi-vierge"
+      ]
+    },
+    {
+      "id": "FOR021",
+      "nom": "Psychologie Clinique & Coaching ICF",
+      "type": "Formation diplômante + certification",
+      "duree": "3-5 ans (psychologie) ou 1-2 ans (coaching)",
+      "niveau_entree": "Bac (psychologie) ou Bac+3 (coaching)",
+      "metiers_cibles": [
+        "MET018"
+      ],
+      "tendance": {
+        "statut": "📈 Boom santé mentale mondiale",
+        "taux_emploi_sortants_6mois": "68%",
+        "score_roi": 72
+      },
+      "etablissements_recommandes": [
+        {
+          "nom": "UFR SHS UFHB (Psychologie)",
+          "type": "Public CI",
+          "cout_annuel_fcfa": "50 000"
+        },
+        {
+          "nom": "École de Coaching International (ECI Paris)",
+          "type": "International",
+          "cout_eur": "5 000 – 12 000"
+        },
+        {
+          "nom": "Coaching CI (programmes locaux ICF reconnus)",
+          "type": "Local",
+          "cout_fcfa": "2 000 000 – 4 000 000"
+        }
+      ],
+      "alertes": [
+        "📱 Coaching en ligne = marché inexploité en Afrique francophone"
+      ]
+    },
+    {
+      "id": "FOR022",
+      "nom": "Finance & Marchés Financiers (CFA / BRVM)",
+      "type": "Formation certifiante",
+      "duree": "1-5 ans selon niveau",
+      "niveau_entree": "Bac+3 finance ou économie",
+      "metiers_cibles": [
+        "MET019"
+      ],
+      "tendance": {
+        "statut": "📊 Stable avec niche quant en croissance",
+        "taux_emploi_sortants_6mois": "75%",
+        "score_roi": 80
+      },
+      "certifications_recommandees": [
+        {
+          "nom": "CFA Level 1 (auto-préparation)",
+          "cout_usd": 1200,
+          "duree": "6-12 mois"
+        },
+        {
+          "nom": "Certificat Analyste Financier BCEAO/CREPMF",
+          "cout_fcfa": 1500000,
+          "duree": "6 mois"
+        },
+        {
+          "nom": "Bloomberg Market Concepts (gratuit avec Bloomberg)",
+          "cout_usd": 0,
+          "duree": "8 heures"
+        }
+      ],
+      "alertes": [
+        "📈 BRVM = 17 pays UEMOA — peu de CFA charterholder en Afrique Ouest = avantage compétitif majeur"
+      ]
+    },
+    {
+      "id": "FOR023",
+      "nom": "Arts Culinaires & Management Restauration",
+      "type": "Formation professionnelle",
+      "duree": "1-3 ans",
+      "niveau_entree": "Aucun — passion et motivation suffisent",
+      "metiers_cibles": [
+        "MET020"
+      ],
+      "tendance": {
+        "statut": "📈 Croissance portée par tourisme et classe moyenne CI",
+        "taux_emploi_sortants_6mois": "85%",
+        "score_roi": 78
+      },
+      "etablissements_recommandes": [
+        {
+          "nom": "HOTELI (Institut Hôtelier CI — Abidjan)",
+          "type": "Référence CI",
+          "cout_annuel_fcfa": "800 000 – 1 500 000"
+        },
+        {
+          "nom": "ITHA Dakar (Institut Touristique et Hôtelier d'Afrique)",
+          "type": "Régional",
+          "cout_annuel_fcfa": "1 200 000"
+        },
+        {
+          "nom": "Ecole Ferrandi Paris (prestige international)",
+          "type": "International",
+          "cout_eur": "10 000 – 15 000"
+        }
+      ],
+      "alertes": [
+        "🍽️ Food content (YouTube + Instagram) = stratégie marketing puissante pour les chefs CI"
+      ]
+    }
+  ],
+  "activites_complementaires_marche": [
+    {
+      "id": "ACT001",
+      "nom": "Contribution à des projets Open Source (GitHub)",
+      "categorie": "Tech & Numérique",
+      "metiers_beneficiaires": [
+        "MET001",
+        "MET002",
+        "MET017",
+        "MET015"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — GitHub actif = meilleur CV tech",
+        "frequence_mention_offres_emploi": "68% des offres dev mentionnent GitHub",
+        "score_employabilite": 92
+      },
+      "impact_salaire": "+8 à +15% vs profils sans contribution open source",
+      "temps_investissement_semaine": "3-5 heures",
+      "plateformes": [
+        "GitHub",
+        "GitLab",
+        "Hugging Face (IA)"
+      ],
+      "cas_succes_afrique": "Plusieurs développeurs africains ont décroché des emplois remote US/EU via leurs contributions GitHub"
+    },
+    {
+      "id": "ACT002",
+      "nom": "Compétitions Data Science (Kaggle, Zindi Africa)",
+      "categorie": "Tech & Numérique",
+      "metiers_beneficiaires": [
+        "MET001",
+        "MET003"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — Kaggle master = signal fort de compétence",
+        "frequence_mention_offres_emploi": "45% des offres data science",
+        "score_employabilite": 88
+      },
+      "impact_salaire": "+10 à +20% pour les Kaggle Experts/Masters",
+      "temps_investissement_semaine": "5-10 heures",
+      "plateformes": [
+        "Kaggle.com",
+        "Zindi.africa (spécifique Afrique)",
+        "DrivenData"
+      ],
+      "cas_succes_afrique": "Zindi.africa organise des compétitions sur des problématiques africaines — excellente visibilité"
+    },
+    {
+      "id": "ACT003",
+      "nom": "Construction de projets IA personnels (side projects)",
+      "categorie": "Tech & Numérique",
+      "metiers_beneficiaires": [
+        "MET001",
+        "MET002"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — proof of work concret",
+        "score_employabilite": 90
+      },
+      "impact_salaire": "Peut permettre de décrocher des contrats freelance dès le niveau débutant",
+      "temps_investissement_semaine": "8-15 heures",
+      "idees_projets_africains": [
+        "Traducteur automatique langues africaines (Dioula, Wolof, Haoussa)",
+        "Détecteur de maladies des cultures agricoles par image",
+        "Chatbot service client pour PME africaines"
+      ]
+    },
+    {
+      "id": "ACT004",
+      "nom": "Freelancing sur plateformes internationales (Upwork, Fiverr, Malt)",
+      "categorie": "Entrepreneuriat",
+      "metiers_beneficiaires": [
+        "MET002",
+        "MET007",
+        "MET013"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Haute — démontre capacité à livrer à des clients réels",
+        "croissance_freelancers_afrique": "+85% entre 2021-2024",
+        "score_employabilite": 85
+      },
+      "impact_salaire": "Revenus freelance 3-10x supérieurs au marché salarial local",
+      "temps_investissement_semaine": "Variable — dès 5h/semaine",
+      "plateformes": [
+        "Upwork",
+        "Fiverr",
+        "Malt (Europe)",
+        "Toptal (elite)",
+        "Gun.io (dev)"
+      ],
+      "revenu_moyen_freelance_afrique_usd_mois": {
+        "developpeur_junior": "500 – 2 000",
+        "developpeur_senior": "3 000 – 8 000",
+        "marketeur": "300 – 1 500",
+        "designer": "400 – 2 000"
+      },
+      "cas_succes_afrique": "Le Sénégal est le pays africain avec le plus de freelancers Upwork actifs"
+    },
+    {
+      "id": "ACT005",
+      "nom": "Création d'un dashboard ou portfolio data public",
+      "categorie": "Tech & Numérique",
+      "metiers_beneficiaires": [
+        "MET003"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — démontre les compétences concrètement",
+        "score_employabilite": 86
+      },
+      "impact_salaire": "+5 à +12% vs profils sans portfolio",
+      "temps_investissement_semaine": "3-5 heures",
+      "outils": [
+        "Tableau Public",
+        "Power BI Published Reports",
+        "Streamlit (Python)"
+      ],
+      "idees_projets_africains": [
+        "Dashboard évolution COVID en Afrique de l'Ouest",
+        "Analyse des prix alimentaires dans les marchés d'Abidjan",
+        "Visualisation résultats élections CEDEAO"
+      ]
+    },
+    {
+      "id": "ACT006",
+      "nom": "Bénévolat médical et humanitaire",
+      "categorie": "Santé & Social",
+      "metiers_beneficiaires": [
+        "MET004",
+        "MET012",
+        "MET016",
+        "MET018"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute pour ONG et institutions internationales",
+        "frequence_mention_offres_emploi": "85% des offres ONG/humanitaire",
+        "score_employabilite": 82
+      },
+      "impact_salaire": "+8 à +15% pour accéder aux postes ONG internationaux",
+      "temps_investissement": "Missions de 1 semaine à plusieurs mois",
+      "organisations": [
+        "Croix-Rouge CI",
+        "MSF (Médecins Sans Frontières)",
+        "OMS",
+        "UNICEF",
+        "Plan International"
+      ],
+      "cas_succes_afrique": "Les profils avec missions MSF ont 2x plus de chances d'intégrer des ONG internationales"
+    },
+    {
+      "id": "ACT007",
+      "nom": "Suivi de Patients Lors de Stages (Expérience Clinique)",
+      "categorie": "Santé",
+      "metiers_beneficiaires": [
+        "MET004"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Obligatoire — aucun médecin recruté sans expérience clinique",
+        "score_employabilite": 95
+      },
+      "impact_emploi": "Différenciateur principal dans les recrutements des cliniques privées",
+      "temps_investissement": "Stages obligatoires cursus + stages additionnels",
+      "etablissements": [
+        "CHU Cocody",
+        "CHU Treichville",
+        "Cliniques privées partenaires",
+        "Hôpitaux régionaux CI"
+      ]
+    },
+    {
+      "id": "ACT008",
+      "nom": "Club de Plaidoirie / Concours d'Éloquence",
+      "categorie": "Communication & Leadership",
+      "metiers_beneficiaires": [
+        "MET005"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute pour les cabinets d'avocats et l'entreprise",
+        "score_employabilite": 80
+      },
+      "impact_salaire": "+5 à +10% pour les profils avec distinction en éloquence",
+      "temps_investissement_semaine": "2-4 heures",
+      "organisations_ci": [
+        "Barreau de CI (concours internes)",
+        "UFHB Club Éloquence",
+        "Concours National d'Éloquence CI"
+      ],
+      "cas_succes": "Les lauréats des concours de plaidoirie sont recrutés en priorité par les grands cabinets"
+    },
+    {
+      "id": "ACT009",
+      "nom": "Maîtrise du droit OHADA — Autoformation",
+      "categorie": "Formation continue",
+      "metiers_beneficiaires": [
+        "MET005"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Critique — différenciateur absolu en Afrique francophone",
+        "score_employabilite": 90
+      },
+      "impact_salaire": "+20 à +35% vs avocats sans maîtrise OHADA",
+      "temps_investissement_semaine": "5-10 heures d'autoformation",
+      "ressources_gratuites": [
+        "Site OHADA.com",
+        "ERSUMA publications",
+        "CCJA jurisprudence en ligne"
+      ],
+      "alertes": "OHADA couvre 17 pays = marché de travail de 350 millions de personnes"
+    },
+    {
+      "id": "ACT010",
+      "nom": "Préparation ACCA / DSCG en parallèle du travail",
+      "categorie": "Formation continue",
+      "metiers_beneficiaires": [
+        "MET006"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — sésame Big Four et multinationales",
+        "score_employabilite": 92
+      },
+      "impact_salaire": "+25 à +50% avec ACCA qualifiée vs comptable sans certification internationale",
+      "temps_investissement_semaine": "8-12 heures de préparation",
+      "ressources": [
+        "ACCA Learning Platform",
+        "OpenTuition (gratuit)",
+        "Kaplan ACCA Study Texts"
+      ],
+      "alertes": "Seule certification permettant d'exercer comme audit dans 180 pays"
+    },
+    {
+      "id": "ACT011",
+      "nom": "Lecture et analyse des marchés financiers quotidienne",
+      "categorie": "Formation continue",
+      "metiers_beneficiaires": [
+        "MET006",
+        "MET019"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Haute — signal d'engagement professionnel",
+        "score_employabilite": 75
+      },
+      "impact_salaire": "Fondamental pour progresser vers des postes d'analyse et conseil",
+      "temps_investissement_jour": "30-45 minutes",
+      "ressources_recommandees": [
+        "BRVM.org",
+        "Bourse Régionale CI News",
+        "Bloomberg (accessible)",
+        "The Economist Africa"
+      ],
+      "alertes": "Connaissance approfondie marché UEMOA/CEDEAO = différenciateur unique pour les analystes"
+    },
+    {
+      "id": "ACT012",
+      "nom": "Création et test de campagnes Meta Ads (avec petit budget)",
+      "categorie": "Marketing Pratique",
+      "metiers_beneficiaires": [
+        "MET007",
+        "MET013"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — preuve de compétence opérationnelle",
+        "score_employabilite": 88
+      },
+      "impact_salaire": "Différenciateur décisif : 90% des CM déclarent savoir faire des Ads, 10% le prouvent vraiment",
+      "budget_test_recommande_fcfa": "15 000 – 50 000 (budget test minimum)",
+      "methode": "Créer une page Facebook de test → lancer une campagne → mesurer les KPIs → documenter les résultats",
+      "cas_succes": "Montrer des résultats chiffrés (CTR, CPL, ROAS) en entretien = embauche quasi garantie"
+    },
+    {
+      "id": "ACT013",
+      "nom": "Lancement d'un compte TikTok ou Instagram de niche",
+      "categorie": "Personal Branding",
+      "metiers_beneficiaires": [
+        "MET007",
+        "MET013"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute si audience démontrée",
+        "score_employabilite": 85
+      },
+      "impact_revenu": "Monétisation possible dès 10 000 abonnés (partenariats, sponsors)",
+      "temps_investissement_semaine": "5-10 heures",
+      "niches_performantes_afrique": [
+        "Finance et entrepreneuriat",
+        "Tech et startups",
+        "Cuisine et lifestyle",
+        "Éducation et conseils carrière"
+      ],
+      "cas_succes": "Des créateurs CI TikTok avec 50k abonnés gagnent 500k-2M FCFA/mois en sponsoring"
+    },
+    {
+      "id": "ACT014",
+      "nom": "Participation à des pitch competitions et hackathons entrepreneuriaux",
+      "categorie": "Entrepreneuriat",
+      "metiers_beneficiaires": [
+        "MET008",
+        "MET015"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — preuve d'initiative et d'exécution",
+        "score_employabilite": 88
+      },
+      "impact_financement": "Prix en cash + accès aux réseaux investisseurs",
+      "temps_investissement": "1 semaine intensive par compétition",
+      "competitions_ci_region": [
+        "Orange Social Venture Prize",
+        "Prix Orange de l'Entrepreneur Social (POESAM)",
+        "Seedstars Abidjan",
+        "BStartup (BOAD)",
+        "African Startup Weekend"
+      ],
+      "cas_succes": "Le pitch Orange Social Prize offre jusqu'à 25 000 EUR + accompagnement"
+    },
+    {
+      "id": "ACT015",
+      "nom": "Construction d'un réseau de mentors et d'investisseurs (LinkedIn, événements)",
+      "categorie": "Réseau",
+      "metiers_beneficiaires": [
+        "MET008"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Critique pour entrepreneuriat",
+        "score_emploi_vs_financement": "70% des startups africaines financées via réseau direct"
+      },
+      "impact_financement": "+35% chances de levée de fonds avec mentors actifs",
+      "temps_investissement_semaine": "3-5 heures",
+      "plateformes": [
+        "LinkedIn",
+        "Endeavor Africa",
+        "African Business Angel Network (ABAN)",
+        "Afrika Tikkun"
+      ],
+      "alertes": "En CI : Village by CA, CIPMEN (Niger), CTIC Dakar = lieux physiques de networking startup"
+    },
+    {
+      "id": "ACT016",
+      "nom": "Maîtrise des logiciels BIM / Revit / AutoCAD en autodidaxie",
+      "categorie": "Formation continue technique",
+      "metiers_beneficiaires": [
+        "MET009",
+        "MET010"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Obligatoire pour les grands projets depuis 2023",
+        "frequence_mention_offres": "75% des offres ingénierie BTP mentionnent BIM/Revit",
+        "score_employabilite": 90
+      },
+      "impact_salaire": "+15 à +25% vs profils AutoCAD uniquement",
+      "temps_investissement_semaine": "5-8 heures d'apprentissage",
+      "ressources": [
+        "Autodesk Revit officiel (gratuit étudiant)",
+        "YouTube BIM Afrique",
+        "Coursera BIM Fundamentals"
+      ],
+      "alertes": "Revit + AutoCAD Civil = combinaison la plus demandée en CI pour les ingénieurs 2024"
+    },
+    {
+      "id": "ACT017",
+      "nom": "Création d'un portfolio architectural en ligne",
+      "categorie": "Personal Branding",
+      "metiers_beneficiaires": [
+        "MET009"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — portfolio = CV de l'architecte",
+        "score_employabilite": 85
+      },
+      "impact_contrat": "Portfolio = outil de vente principal pour les projets libéraux",
+      "outils_recommandes": [
+        "Behance (gratuit)",
+        "Archinect",
+        "Houzz (projets résidentiels)",
+        "Instagram Architecture"
+      ],
+      "alertes": "Un bon portfolio en ligne génère des demandes directes de clients sans prospection"
+    },
+    {
+      "id": "ACT018",
+      "nom": "Création d'une chaîne YouTube ou podcast éducatif",
+      "categorie": "Personal Branding & EdTech",
+      "metiers_beneficiaires": [
+        "MET011"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — démontre expertise pédagogique",
+        "monetisation_possible": "Dès 1000 abonnés YouTube (YouTube Partner Program)",
+        "score_employabilite": 82
+      },
+      "impact_revenu": "Enseignant YouTube peut gagner 5-20x son salaire de prof traditionnel",
+      "temps_investissement_semaine": "5-10 heures",
+      "niches_educatives_porteurs_afrique": [
+        "Mathématiques niveau BAC",
+        "Anglais pour francophones africains",
+        "Préparation aux concours grandes écoles CI",
+        "Code et programmation en français"
+      ],
+      "cas_succes": "Plusieurs YouTubeurs éducatifs CI dépassent 100k abonnés et vivent de leur chaîne"
+    },
+    {
+      "id": "ACT019",
+      "nom": "Animation d'ateliers pédagogiques en communauté",
+      "categorie": "Enseignement & Service",
+      "metiers_beneficiaires": [
+        "MET011"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Haute — expérience concrète de transmission",
+        "score_employabilite": 78
+      },
+      "impact_reseau": "Crée un réseau local solide et une réputation de formateur expert",
+      "temps_investissement": "1-2 ateliers par mois",
+      "lieux_ci": [
+        "Médiathèques",
+        "Centres sociaux",
+        "Associations quartier",
+        "Jeunesses de paroisse"
+      ],
+      "alertes": "Format atelier = expérience directe mentionnable en entretien"
+    },
+    {
+      "id": "ACT020",
+      "nom": "Spécialisation infirmière (oncologie, réanimation, urgences pédiatriques)",
+      "categorie": "Formation continue spécialisée",
+      "metiers_beneficiaires": [
+        "MET012"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Critique — infirmiers spécialisés rarissimes en CI",
+        "score_employabilite": 97
+      },
+      "impact_salaire": "+50 à +80% vs infirmier généraliste",
+      "duree_formation_specialisation": "1-2 ans post-DEI",
+      "specialites_les_plus_demandees": [
+        "Réanimation / Soins intensifs",
+        "Oncologie",
+        "Néonatologie",
+        "Urgences",
+        "Hémodialyse"
+      ],
+      "alertes": "Une infirmière spécialisée en réanimation est parfois mieux payée qu'un médecin généraliste"
+    },
+    {
+      "id": "ACT021",
+      "nom": "Production de Reels/TikTok réguliers (3x/semaine minimum)",
+      "categorie": "Personal Branding",
+      "metiers_beneficiaires": [
+        "MET013"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute si audience prouvée",
+        "score_employabilite": 88
+      },
+      "impact_revenu": "1M de vues TikTok CI = 50k à 200k FCFA de revenus directs + partnerships",
+      "temps_investissement_semaine": "10-15 heures pour 3 vidéos de qualité",
+      "strategiques_formats_ci": [
+        "Vlogs lifestyle Abidjan",
+        "Finance et business tips en Dioula/Français",
+        "Cuisine fusion africaine",
+        "Humour quotidien CI"
+      ],
+      "alertes": "TikTok CI : < 1000 créateurs actifs monétisables — opportunité unique à capter maintenant"
+    },
+    {
+      "id": "ACT022",
+      "nom": "Obtention SAP SCM ou Oracle Supply Chain (certification ERP)",
+      "categorie": "Formation certifiante",
+      "metiers_beneficiaires": [
+        "MET014"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — SAP = standard mondial",
+        "frequence_mention_offres": "80% des offres supply chain manager mentionnent SAP",
+        "score_employabilite": 92
+      },
+      "impact_salaire": "+25 à +40% avec certification SAP vs sans",
+      "cout_formation_usd": "500 – 3 000 selon niveau",
+      "ressources_gratuites": [
+        "SAP Learning Hub (certains modules gratuits)",
+        "OpenSAP MOOC"
+      ],
+      "alertes": "SAP S/4HANA = migration en cours dans toutes les grandes entreprises CI — profils très demandés"
+    },
+    {
+      "id": "ACT023",
+      "nom": "Construction d'un produit SaaS personnel (side project PM/Dev)",
+      "categorie": "Entrepreneuriat Tech",
+      "metiers_beneficiaires": [
+        "MET015",
+        "MET002"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Maximale — proof of product thinking",
+        "score_employabilite": 95
+      },
+      "impact_revenu": "SaaS africain à 100 clients = 500k – 2M FCFA/mois de revenus récurrents possible",
+      "temps_investissement_semaine": "10-20 heures",
+      "idees_saas_africains_pertinents": [
+        "SaaS facturation PME africaines (alternative Sage simple)",
+        "Plateforme gestion scolaire écoles privées CI",
+        "Outil suivi agricole via mobile pour coopératives",
+        "Chatbot service client en Dioula pour boutiques"
+      ],
+      "alertes": "Les VCs africains cherchent activement des SaaS B2B — produit fonctionnel = meilleur pitch"
+    },
+    {
+      "id": "ACT024",
+      "nom": "Bug Bounty Hunting (chasse aux vulnérabilités)",
+      "categorie": "Tech Pratique",
+      "metiers_beneficiaires": [
+        "MET017"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Très haute — prouve les compétences de façon certifiée",
+        "score_employabilite": 90
+      },
+      "impact_revenu": "Bug bounty payout moyen : 300 – 10 000 USD par vulnérabilité trouvée",
+      "plateformes": [
+        "HackerOne",
+        "Bugcrowd",
+        "Intigriti",
+        "Synack (invitation)"
+      ],
+      "revenus_mensuels_possibles_usd": "500 – 5 000 selon niveau",
+      "alertes": "Plusieurs hackers éthiques africains gagnent plus de 10 000 USD/mois sur HackerOne"
+    },
+    {
+      "id": "ACT025",
+      "nom": "Certification ICF (International Coaching Federation)",
+      "categorie": "Formation professionnelle",
+      "metiers_beneficiaires": [
+        "MET018"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Critique — certification ICF = standard mondial",
+        "score_employabilite": 88
+      },
+      "impact_salaire": "Coachs ICF certifiés PCC/MCC gagnent 2-5x plus que coachs non certifiés",
+      "niveaux": [
+        "ACC (Associate Certified Coach) — 60h min",
+        "PCC (Professional Certified Coach) — 500h min",
+        "MCC (Master Certified Coach) — 2500h min"
+      ],
+      "cout_formation_eur": "3 000 – 12 000",
+      "alertes": "En CI : marché coaching professionnel quasi-inexistant = first mover advantage énorme"
+    },
+    {
+      "id": "ACT026",
+      "nom": "Trading papier (simulation) et analyse des marchés BRVM/Forex",
+      "categorie": "Finance Pratique",
+      "metiers_beneficiaires": [
+        "MET019"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Haute si résultats documentés",
+        "score_employabilite": 78
+      },
+      "impact_formation": "Paper trading sur 6 mois = meilleure formation pratique existante pour traders",
+      "plateformes_simulation": [
+        "TradingView (Paper Trading gratuit)",
+        "Thinkorswim TD Ameritrade",
+        "BRVM simulation"
+      ],
+      "alertes": "Documenter ses trades + résultats = portfolio pour entretiens dans les SGI et banques d'investissement"
+    },
+    {
+      "id": "ACT027",
+      "nom": "Stage en cuisine étoilée ou hôtel 5 étoiles",
+      "categorie": "Expérience professionnelle",
+      "metiers_beneficiaires": [
+        "MET020"
+      ],
+      "tendance_marche": {
+        "valorisation_par_recruteurs": "Critique — expérience haute gastronomie = passeport international",
+        "score_employabilite": 88
+      },
+      "impact_salaire": "+40 à +60% pour les chefs ayant une expérience étoilée",
+      "etablissements_ci": [
+        "Hôtel Ivoire Sofitel",
+        "Pullman Abidjan",
+        "Hôtel du Plateau"
+      ],
+      "etablissements_internationaux": [
+        "Restaurants étoilés Michelin France (Paris, Lyon)",
+        "Hôtels Accor premium"
+      ],
+      "alertes": "Un stage de 6 mois dans un restaurant étoilé à Paris = +300% salaire à retour en CI"
+    }
+  ],
+  "tendances_globales": {
+    "top_secteurs_afrique_2025": [
+      {
+        "rang": 1,
+        "secteur": "Intelligence Artificielle & Data",
+        "croissance": "+65%",
+        "salaire_moyen_senior_fcfa": "2.5M – 6M"
+      },
+      {
+        "rang": 2,
+        "secteur": "Cybersécurité",
+        "croissance": "+85%",
+        "salaire_moyen_senior_fcfa": "2.5M – 6M"
+      },
+      {
+        "rang": 3,
+        "secteur": "Product Management Digital",
+        "croissance": "+75%",
+        "salaire_moyen_senior_fcfa": "2.5M – 6M"
+      },
+      {
+        "rang": 4,
+        "secteur": "Fintech & Mobile Money",
+        "croissance": "+60%",
+        "salaire_moyen_senior_fcfa": "1.5M – 4M"
+      },
+      {
+        "rang": 5,
+        "secteur": "Ingénierie BTP & Infrastructures",
+        "croissance": "+40%",
+        "salaire_moyen_senior_fcfa": "1.8M – 4.5M"
+      },
+      {
+        "rang": 6,
+        "secteur": "Santé & Médecine",
+        "croissance": "+25%",
+        "salaire_moyen_senior_fcfa": "1.5M – 5M"
+      },
+      {
+        "rang": 7,
+        "secteur": "Marketing Digital",
+        "croissance": "+52%",
+        "salaire_moyen_senior_fcfa": "1M – 2.5M"
+      },
+      {
+        "rang": 8,
+        "secteur": "Entrepreneuriat & Startup",
+        "croissance": "+68%",
+        "salaire_moyen_senior_fcfa": "Variable"
+      },
+      {
+        "rang": 9,
+        "secteur": "Finance & Audit",
+        "croissance": "+28%",
+        "salaire_moyen_senior_fcfa": "1.5M – 4M"
+      },
+      {
+        "rang": 10,
+        "secteur": "Logistique & Supply Chain",
+        "croissance": "+32%",
+        "salaire_moyen_senior_fcfa": "1.5M – 4M"
+      }
+    ],
+    "metiers_en_declin": [
+      {
+        "metier": "Opérateur de saisie",
+        "raison": "Automatisation RPA",
+        "horizon": "2026-2027"
+      },
+      {
+        "metier": "Agent de centre d'appels basique",
+        "raison": "IA vocale et chatbots",
+        "horizon": "2026-2028"
+      },
+      {
+        "metier": "Comptable de saisie",
+        "raison": "Automatisation comptabilité",
+        "horizon": "2027-2029"
+      },
+      {
+        "metier": "Développeur no-code junior",
+        "raison": "Outils IA génèrent du code",
+        "horizon": "2027-2030"
+      },
+      {
+        "metier": "Graphiste Canva basique",
+        "raison": "IA génération images (DALL-E, Midjourney)",
+        "horizon": "2025-2027"
+      }
+    ],
+    "competences_transversales_universelles_2025": [
+      {
+        "competence": "Prompt Engineering (utilisation IA)",
+        "score_urgence": 95,
+        "description": "Maîtriser ChatGPT, Claude et les IA génératives dans son domaine"
+      },
+      {
+        "competence": "Anglais professionnel",
+        "score_urgence": 92,
+        "description": "Multiplier par 3-5 l'accès aux marchés et aux salaires"
+      },
+      {
+        "competence": "Communication digitale",
+        "score_urgence": 88,
+        "description": "Présence LinkedIn, personal branding, prise de parole publique"
+      },
+      {
+        "competence": "Analyse de données de base",
+        "score_urgence": 85,
+        "description": "Excel avancé ou Power BI suffit pour 80% des besoins business"
+      },
+      {
+        "competence": "Gestion de projet agile",
+        "score_urgence": 82,
+        "description": "Notion, Trello, Asana + méthode itérative"
+      },
+      {
+        "competence": "Entrepreneuriat & mentalité startup",
+        "score_urgence": 80,
+        "description": "Même en salarié, l'intrapreuneuriat est valorisé"
+      },
+      {
+        "competence": "Réseautage professionnel actif",
+        "score_urgence": 78,
+        "description": "LinkedIn actif + présence aux events sectoriels"
+      }
+    ],
+    "marche_freelance_afrique_2025": {
+      "taille_marche_usd": "2.8 milliards",
+      "croissance_annuelle": "+35%",
+      "top_pays_freelancers": [
+        "Nigeria (1er)",
+        "Kenya (2ème)",
+        "Égypte (3ème)",
+        "Ghana (4ème)",
+        "Côte d'Ivoire (en forte progression)"
+      ],
+      "top_categories_demandees": [
+        "Développement web & mobile",
+        "Marketing digital",
+        "Data & Analytics",
+        "Design graphique",
+        "Rédaction & Contenu"
+      ],
+      "plateformes_dominantes": [
+        "Upwork",
+        "Fiverr",
+        "Toptal",
+        "Malt (Europe)",
+        "Andela (tech Africa-focused)"
+      ]
+    }
+  }
+}

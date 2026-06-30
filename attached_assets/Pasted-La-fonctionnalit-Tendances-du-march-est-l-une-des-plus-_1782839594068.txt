@@ -1,0 +1,260 @@
+La fonctionnalité "Tendances du marché" est l'une des plus importantes de VoiePro, car elle répond à une question que beaucoup de personnes se posent :
+
+"Même si ce métier me plaît, est-ce qu'il aura encore de l'avenir ?"
+
+Aujourd'hui, la plupart des tests d'orientation te disent ce qui te correspond. VoiePro, lui, doit aussi te dire si ce métier est une bonne opportunité pour les années à venir.
+
+L'idée est de créer une base de données interne qui évalue chaque métier selon plusieurs indicateurs mis à jour régulièrement (par tes administrateurs ou à partir de sources publiques). Les tendances du marché permettent d'anticiper les besoins futurs en compétences et les perspectives d'embauche.
+
+Principe
+
+Après avoir obtenu ses résultats, l'utilisateur clique sur :
+
+📈 Voir les tendances du marché
+
+VoiePro affiche une fiche complète sur le métier choisi.
+
+1. Niveau de demande
+
+Cette donnée indique si les entreprises recrutent beaucoup ou peu pour ce métier.
+
+Exemple :
+
+Développeur Full Stack
+
+Demande actuelle
+
+███████████░░
+
+92 %
+
+Explication :
+
+Les entreprises recherchent activement des développeurs. Les opportunités sont nombreuses.
+
+2. Évolution du marché
+
+Montrer si le métier est :
+
+📈 En forte croissance
+
+➡ Stable
+
+📉 En baisse
+
+Exemple :
+
+Marketing Digital
+
+Évolution
+
++18 %
+
+Croissance attendue sur 5 ans
+3. Taux de recrutement
+
+VoiePro affiche :
+
+Facilité de trouver un emploi
+
+★★★★★
+
+94 %
+
+Explication :
+
+Ce métier offre actuellement d'excellentes perspectives d'embauche.
+
+4. Niveau de concurrence
+
+Deux métiers peuvent être demandés, mais l'un peut être beaucoup plus concurrentiel.
+
+Exemple :
+
+Architecte
+
+Concurrence
+
+★★★★☆
+
+Élevée
+
+ou
+
+Électricien
+
+Concurrence
+
+★★☆☆☆
+
+Faible
+5. Évolution des salaires
+
+Afficher une tendance.
+
+Exemple
+
+2025
+
+900 €
+
+↓
+
+2027
+
+1 050 €
+
+↓
+
+2030
+
+1 350 €
+6. Risque d'automatisation
+
+Très intéressant.
+
+VoiePro affiche.
+
+Comptable
+
+Risque
+
+68 %
+
+Certaines tâches seront automatisées.
+
+Ou
+
+Psychologue
+
+Risque
+
+8 %
+7. Demande internationale
+
+VoiePro indique.
+
+Demande mondiale
+
+★★★★★
+
+Le métier est recherché dans :
+
+🇨🇦 Canada
+
+🇫🇷 France
+
+🇩🇪 Allemagne
+
+🇦🇺 Australie
+8. Niveau de pénurie
+
+Certaines professions manquent de candidats.
+
+Exemple :
+
+Infirmier
+
+Pénurie
+
+Très élevée
+
+Explication :
+
+Les employeurs ont du mal à recruter.
+
+9. Compétences les plus recherchées
+
+VoiePro affiche.
+
+Pour un développeur :
+
+✔ JavaScript
+
+✔ React
+
+✔ Node.js
+
+✔ TypeScript
+
+✔ Docker
+
+Pour un comptable :
+
+✔ Excel
+
+✔ ERP
+
+✔ Fiscalité
+
+✔ Analyse financière
+
+Ainsi, l'utilisateur sait quelles compétences développer pour augmenter son employabilité.
+
+10. Secteurs qui recrutent
+
+Exemple :
+
+Développeur Web
+
+Entreprises qui recrutent :
+
+✔ Banques
+
+✔ Startups
+
+✔ Agences Web
+
+✔ Assurances
+
+✔ E-commerce
+11. Localisation des opportunités
+
+Afficher :
+
+Les régions où ce métier recrute le plus.
+
+Abidjan
+
+Paris
+
+Montréal
+
+Dubaï
+12. Prévision à 5 ans
+
+VoiePro affiche.
+
+Prévision
+
+Le métier continuera de recruter.
+
+La demande devrait augmenter de 22 %.
+13. Indice de stabilité
+Stabilité
+
+94 / 100
+
+Plus le score est élevé, plus le métier est considéré comme durable.
+
+14. Score global du marché
+
+VoiePro calcule un score à partir de plusieurs critères.
+
+Exemple :
+
+Critère	Score
+Demande actuelle	92
+Évolution	88
+Salaire	90
+Employabilité	94
+Stabilité	91
+Automatisation	85
+
+Puis :
+
+Score Marché
+
+91 / 100
+
+Excellent choix.

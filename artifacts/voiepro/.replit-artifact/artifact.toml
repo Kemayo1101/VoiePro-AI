@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "VoiePro AI"
+version = "1.0.0"
+id = "artifacts/voiepro"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23354
+
+[services.development]
+run = "pnpm --filter @workspace/voiepro run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/voiepro", "run", "build" ]
+publicDir = "artifacts/voiepro/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23354"
+BASE_PATH = "/"

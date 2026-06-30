@@ -1,0 +1,295 @@
+Le simulateur de vie est, selon moi, l'une des fonctionnalités qui peut réellement distinguer VoiePro des autres plateformes d'orientation. L'idée n'est pas seulement de dire à l'utilisateur "ce métier te correspond", mais de lui montrer à quoi pourrait ressembler sa vie s'il choisissait cette voie.
+
+Il ne s'agit pas de prédire l'avenir, mais de simuler des scénarios plausibles à partir des données disponibles dans tes bases de données (salaires, tendances du marché, temps de formation, perspectives d'évolution, etc.).
+
+Principe
+
+Après avoir reçu ses recommandations, l'utilisateur peut cliquer sur :
+
+🎯 Simuler ma vie avec ce métier
+
+Il choisit un métier parmi ceux recommandés.
+
+Par exemple :
+
+Développeur Web
+Infirmier
+Électricien
+Entrepreneur
+Data Analyst
+Enseignant
+
+Le simulateur construit alors une projection réaliste.
+
+Exemple
+
+Supposons que Sarah choisisse :
+
+Responsable Marketing
+
+VoiePro affiche une simulation.
+
+1. Temps de formation
+Formation estimée
+
+✔ BTS ou Licence
+
+Durée moyenne : 2 à 3 ans
+2. Probabilité d'embauche
+Employabilité
+
+██████████░░
+
+89 %
+3. Salaire estimé
+
+Selon son pays.
+
+Exemple :
+
+Débutant
+
+650 €
+
+↓
+
+Après 5 ans
+
+1 200 €
+
+↓
+
+Après 10 ans
+
+2 000 €
+4. Évolution possible
+Responsable Marketing
+
+↓
+
+Chef Marketing
+
+↓
+
+Directeur Marketing
+
+↓
+
+Directeur Commercial
+
+↓
+
+Consultant indépendant
+5. Compétences à développer
+
+Le simulateur indique :
+
+✔ Leadership
+
+✔ Marketing digital
+
+✔ Communication
+
+✔ Gestion de projet
+
+✔ Analyse
+
+6. Temps moyen avant autonomie
+2 ans
+7. Difficulté
+★★★★☆
+
+4 / 5
+8. Niveau de stress
+★★★☆☆
+
+Modéré
+9. Équilibre vie professionnelle
+★★★★☆
+10. Perspectives
+Le secteur est en croissance.
+
+Les recrutements augmentent.
+
+Les compétences numériques seront essentielles.
+Projection sur plusieurs années
+
+L'utilisateur peut déplacer un curseur.
+
+1 an
+
+3 ans
+
+5 ans
+
+10 ans
+
+20 ans
+
+Le simulateur met alors à jour les informations.
+
+Exemple à 10 ans
+Tu occupes un poste de Directeur Marketing.
+
+Tu diriges une équipe.
+
+Tu maîtrises le marketing stratégique.
+
+Tu disposes d'un salaire élevé.
+
+Tu peux créer ton agence.
+Simulateur financier
+
+Très intéressant.
+
+L'utilisateur choisit :
+
+Je vis en Côte d'Ivoire
+
+↓
+
+Je deviens Développeur Web
+
+VoiePro calcule :
+
+Salaire estimé
+
+Épargne potentielle
+
+Revenus cumulés sur 10 ans
+
+Pouvoir d'achat estimé
+
+Exemple
+
+Salaire moyen
+
+900 €
+
+Épargne annuelle
+
+2 000 €
+
+Après 10 ans
+
+20 000 €
+Simulateur de compétences
+
+VoiePro affiche :
+
+Aujourd'hui
+
+Communication : 65 %
+
+↓
+
+Après la formation
+
+82 %
+
+↓
+
+Après 5 ans
+
+95 %
+Simulateur d'évolution
+
+Une timeline.
+
+2026
+
+Étudiant
+
+↓
+
+2027
+
+Premier emploi
+
+↓
+
+2029
+
+Confirmé
+
+↓
+
+2032
+
+Manager
+
+↓
+
+2036
+
+Expert
+Simulateur de risque
+
+VoiePro affiche.
+
+Automatisation
+
+12 %
+
+Sécurité du métier
+
+94 %
+
+Demande mondiale
+
+88 %
+Comparateur de vies
+
+L'utilisateur peut comparer plusieurs métiers.
+
+Exemple
+
+Développeur
+
+VS
+
+Architecte
+
+VoiePro compare :
+
+Critère	Développeur	Architecte
+Salaire	✔	✔✔
+Temps de formation	✔✔	✔
+Stress	✔✔	✔
+Employabilité	✔✔	✔✔
+Télétravail	✔✔	✖
+Plan d'action
+
+À la fin.
+
+VoiePro affiche.
+
+Pour devenir Développeur
+
+Cette semaine
+
+Apprendre HTML
+
+↓
+
+Semaine suivante
+
+Créer un premier site
+
+↓
+
+Mois suivant
+
+Apprendre JavaScript
+
+↓
+
+3 mois
+
+Créer un portfolio
+
+↓
+
+6 mois
+
+Postuler à des stages

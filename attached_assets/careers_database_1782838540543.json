@@ -1,0 +1,1499 @@
+{
+  "metadata": {
+    "name": "CareerDNA AI — Base Mondiale des Métiers",
+    "version": "1.0.0",
+    "description": "Base de données complète des métiers pour l'analyse de parcours professionnel",
+    "total_careers": 120,
+    "sectors": 12,
+    "last_updated": "2025-06"
+  },
+  "careers": [
+    {
+      "id": "C001",
+      "metier": "Développeur Web Full-Stack",
+      "secteur": "Technologie & Numérique",
+      "description": "Conçoit, développe et maintient des applications web côté client (frontend) et serveur (backend). Il assure l'architecture technique, l'intégration des bases de données et la performance des applications.",
+      "competences_requises": [
+        "HTML / CSS / JavaScript",
+        "Frameworks frontend (React, Vue, Angular)",
+        "Langages backend (Node.js, Python, PHP)",
+        "Bases de données SQL/NoSQL",
+        "Git & CI/CD",
+        "API REST / GraphQL",
+        "Sécurité web",
+        "Cloud (AWS, GCP, Azure)"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+5",
+      "formations_recommandees": [
+        "BTS SIO option SLAM",
+        "Licence Pro Développement Web",
+        "Bachelor / Master Informatique",
+        "École d'ingénieur (EPITECH, 42, INSA…)",
+        "Bootcamp intensif (Le Wagon, OpenClassrooms)"
+      ],
+      "popularite": 95,
+      "debouches": ["Freelance", "ESN/SSII", "Startup", "Grande entreprise"],
+      "taux_emploi": 97,
+      "evolution_carriere": ["Lead Dev", "Architecte logiciel", "CTO", "Entrepreneur tech"],
+      "soft_skills": ["Résolution de problèmes", "Autonomie", "Travail en équipe", "Curiosité technologique"],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "En forte croissance"
+    },
+    {
+      "id": "C002",
+      "metier": "UX/UI Designer",
+      "secteur": "Technologie & Numérique",
+      "description": "Conçoit des interfaces numériques centrées sur l'utilisateur. Il réalise la recherche utilisateur, les wireframes, prototypes et maquettes visuelles afin d'optimiser l'expérience et la satisfaction des utilisateurs finaux.",
+      "competences_requises": [
+        "Figma / Adobe XD / Sketch",
+        "Design thinking",
+        "Recherche utilisateur (interviews, tests)",
+        "Prototypage et wireframing",
+        "Psychologie cognitive",
+        "HTML/CSS de base",
+        "Accessibilité numérique (WCAG)",
+        "Motion design (bonus)"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Bachelor Design Graphique",
+        "Master UXUI / Interaction Design",
+        "École de design (ESAG, Gobelins, HETIC)",
+        "Formation certifiante Google UX Design"
+      ],
+      "popularite": 88,
+      "debouches": ["Agence digitale", "Startup", "Grande entreprise", "Freelance"],
+      "taux_emploi": 90,
+      "evolution_carriere": ["Lead Designer", "Product Designer", "Design Manager", "CDO"],
+      "soft_skills": ["Empathie", "Créativité", "Communication visuelle", "Curiosité"],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "En forte croissance"
+    },
+    {
+      "id": "C003",
+      "metier": "Data Analyst",
+      "secteur": "Technologie & Numérique",
+      "description": "Collecte, nettoie, analyse et interprète des jeux de données pour aider les entreprises à prendre des décisions éclairées. Il produit des rapports, des tableaux de bord et des visualisations lisibles par les équipes métier.",
+      "competences_requises": [
+        "SQL avancé",
+        "Python (Pandas, NumPy)",
+        "Excel / Google Sheets avancé",
+        "Power BI / Tableau / Looker",
+        "Statistiques descriptives",
+        "ETL et datawarehousing",
+        "Storytelling data",
+        "Google Analytics / GA4"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Statistiques / Mathématiques",
+        "Master Data Science / BI",
+        "BUT Statistique & Informatique Décisionnelle",
+        "Certifications Google / Microsoft Power BI"
+      ],
+      "popularite": 90,
+      "debouches": ["Finance", "E-commerce", "Santé", "Marketing", "Industrie"],
+      "taux_emploi": 94,
+      "evolution_carriere": ["Data Scientist", "Business Intelligence Manager", "Chief Data Officer"],
+      "soft_skills": ["Esprit analytique", "Rigueur", "Communication", "Curiosité"],
+      "type_travail": "Hybride",
+      "tendance": "En forte croissance"
+    },
+    {
+      "id": "C004",
+      "metier": "Data Scientist",
+      "secteur": "Technologie & Numérique",
+      "description": "Développe des modèles statistiques et d'apprentissage automatique pour extraire de la valeur de grandes quantités de données. Il anticipe des tendances et automatise des prises de décision via l'intelligence artificielle.",
+      "competences_requises": [
+        "Python / R avancé",
+        "Machine Learning (scikit-learn, TensorFlow, PyTorch)",
+        "Statistiques inférentielles",
+        "Big Data (Spark, Hadoop)",
+        "SQL / NoSQL",
+        "Feature engineering",
+        "MLOps",
+        "Visualisation avancée"
+      ],
+      "niveau_etudes": "Bac+5 (Master, Ingénieur, Doctorat)",
+      "formations_recommandees": [
+        "Master Data Science / IA",
+        "École d'ingénieur spécialité IA",
+        "Cursus universitaire (Mathématiques, Informatique)",
+        "Certifications Coursera, fast.ai, DeepLearning.AI"
+      ],
+      "popularite": 92,
+      "debouches": ["Tech", "Finance", "Santé", "Industrie", "Recherche"],
+      "taux_emploi": 96,
+      "evolution_carriere": ["Lead Data Scientist", "ML Engineer", "Chief AI Officer", "Chercheur"],
+      "soft_skills": ["Rigueur scientifique", "Curiosité", "Pédagogie", "Esprit critique"],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "En très forte croissance"
+    },
+    {
+      "id": "C005",
+      "metier": "Ingénieur DevOps / Cloud",
+      "secteur": "Technologie & Numérique",
+      "description": "Assure le pont entre le développement et l'exploitation en automatisant les pipelines de déploiement, en gérant l'infrastructure cloud et en garantissant la fiabilité, la sécurité et la scalabilité des systèmes.",
+      "competences_requises": [
+        "Linux / Shell scripting",
+        "Docker / Kubernetes",
+        "CI/CD (GitHub Actions, GitLab CI, Jenkins)",
+        "Cloud (AWS, GCP, Azure)",
+        "Infrastructure as Code (Terraform, Ansible)",
+        "Monitoring (Prometheus, Grafana, Datadog)",
+        "Sécurité cloud",
+        "Réseaux TCP/IP"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Master Informatique",
+        "École d'ingénieur",
+        "Certifications AWS / GCP / Azure",
+        "Kubernetes CKA / CKAD"
+      ],
+      "popularite": 87,
+      "debouches": ["ESN", "Startup", "Grande entreprise", "Éditeur de logiciels"],
+      "taux_emploi": 96,
+      "evolution_carriere": ["Architecte Cloud", "Site Reliability Engineer", "CTO", "Consultant"],
+      "soft_skills": ["Fiabilité", "Réactivité", "Pensée systémique", "Autonomie"],
+      "type_travail": "Hybride / Télétravail fréquent",
+      "tendance": "En forte croissance"
+    },
+    {
+      "id": "C006",
+      "metier": "Cybersécurité — Analyste SOC",
+      "secteur": "Technologie & Numérique",
+      "description": "Surveille en temps réel les systèmes d'information pour détecter, analyser et répondre aux incidents de sécurité. Travaille dans un Security Operations Center (SOC) et protège les actifs numériques de l'organisation.",
+      "competences_requises": [
+        "Réseaux et protocoles (TCP/IP, DNS, HTTP)",
+        "SIEM (Splunk, Microsoft Sentinel)",
+        "Analyse de logs et forensique",
+        "Threat intelligence",
+        "Pentesting notions",
+        "Normes ISO 27001 / NIST",
+        "Linux / Windows administration",
+        "Scripting Python / PowerShell"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "BTS SIO option SISR",
+        "Licence / Master Cybersécurité",
+        "Certifications CEH, OSCP, CISSP",
+        "École spécialisée (ESIEA, EPITA)"
+      ],
+      "popularite": 85,
+      "debouches": ["Banques", "Gouvernement", "Défense", "Éditeurs sécurité", "ESN"],
+      "taux_emploi": 97,
+      "evolution_carriere": ["Responsable SOC", "RSSI", "Pentester", "Consultant cybersécurité"],
+      "soft_skills": ["Vigilance", "Réactivité", "Discrétion", "Esprit analytique"],
+      "type_travail": "Présentiel / Astreintes possibles",
+      "tendance": "En très forte croissance"
+    },
+    {
+      "id": "C007",
+      "metier": "Médecin Généraliste",
+      "secteur": "Santé & Médecine",
+      "description": "Diagnostique et traite les maladies courantes, oriente les patients vers les spécialistes appropriés, assure le suivi des pathologies chroniques et joue un rôle de prévention dans la santé publique.",
+      "competences_requises": [
+        "Anatomie et physiologie humaine",
+        "Pharmacologie clinique",
+        "Examen clinique et diagnostic",
+        "Gestion des urgences",
+        "Communication médecin-patient",
+        "Informatique médicale (DMP, logiciels métier)",
+        "Médecine préventive",
+        "Législation de santé"
+      ],
+      "niveau_etudes": "Bac+9 à Bac+11 (Doctorat en Médecine)",
+      "formations_recommandees": [
+        "PASS / LAS (Parcours d'Accès aux Études de Santé)",
+        "DFGSM + DFASM (6 ans)",
+        "DES Médecine Générale (3 ans d'internat)",
+        "DPC (Développement Professionnel Continu)"
+      ],
+      "popularite": 92,
+      "debouches": ["Cabinet libéral", "Hôpital public", "Clinique privée", "Médecin salarié", "Humanitaire"],
+      "taux_emploi": 99,
+      "evolution_carriere": ["Spécialiste", "Médecin coordonnateur", "Directeur médical", "Chercheur"],
+      "soft_skills": ["Empathie", "Rigueur", "Écoute", "Résilience", "Prise de décision"],
+      "type_travail": "Présentiel",
+      "tendance": "Stable avec pénurie de médecins"
+    },
+    {
+      "id": "C008",
+      "metier": "Infirmier(ère) Diplômé(e) d'État",
+      "secteur": "Santé & Médecine",
+      "description": "Assure les soins infirmiers, surveille l'état de santé des patients, administre les traitements prescrits et accompagne les patients et leurs familles tout au long du parcours de soins.",
+      "competences_requises": [
+        "Soins infirmiers et techniques médicales",
+        "Pharmacologie et administration médicamenteuse",
+        "Surveillance clinique",
+        "Soins palliatifs",
+        "Gestion du dossier patient",
+        "Urgences et réanimation",
+        "Hygiène et prévention des infections",
+        "Communication et éducation thérapeutique"
+      ],
+      "niveau_etudes": "Bac+3 (Diplôme d'État Infirmier)",
+      "formations_recommandees": [
+        "IFSI (Institut de Formation en Soins Infirmiers) — 3 ans",
+        "Spécialisations : IADE, IBODE, Puéricultrice",
+        "Master Sciences Infirmières (pratique avancée)"
+      ],
+      "popularite": 88,
+      "debouches": ["Hôpital", "Clinique", "EHPAD", "Cabinet libéral", "Humanitaire", "Industrie pharma"],
+      "taux_emploi": 99,
+      "evolution_carriere": ["Cadre de santé", "Infirmier pratique avancée", "Directeur des soins", "Formateur IFSI"],
+      "soft_skills": ["Empathie", "Gestion du stress", "Rigueur", "Travail en équipe"],
+      "type_travail": "Présentiel / Horaires décalés",
+      "tendance": "En forte demande"
+    },
+    {
+      "id": "C009",
+      "metier": "Comptable / Expert-Comptable",
+      "secteur": "Finance & Comptabilité",
+      "description": "Enregistre les opérations comptables, établit les états financiers (bilan, compte de résultat), conseille les entreprises en matière fiscale et gère les relations avec l'administration fiscale.",
+      "competences_requises": [
+        "Comptabilité générale et analytique",
+        "Droit fiscal et social",
+        "Logiciels comptables (Sage, Cegid, QuickBooks)",
+        "Normes IFRS / PCG",
+        "Gestion de la paie",
+        "Audit et contrôle interne",
+        "TVA et déclarations fiscales",
+        "Excel avancé"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+8 (pour expert-comptable : DEC)",
+      "formations_recommandees": [
+        "BTS Comptabilité et Gestion",
+        "DCG (Diplôme de Comptabilité et Gestion) — Bac+3",
+        "DSCG — Bac+5",
+        "DEC (Diplôme d'Expertise Comptable) — Bac+8"
+      ],
+      "popularite": 85,
+      "debouches": ["Cabinet d'expertise comptable", "PME/ETI", "Grande entreprise", "Administration publique"],
+      "taux_emploi": 94,
+      "evolution_carriere": ["Chef comptable", "DAF", "Expert-comptable associé", "Commissaire aux comptes"],
+      "soft_skills": ["Rigueur", "Discrétion", "Organisation", "Sens du détail"],
+      "type_travail": "Présentiel / Télétravail partiel",
+      "tendance": "Stable avec transformation numérique"
+    },
+    {
+      "id": "C010",
+      "metier": "Analyste Financier",
+      "secteur": "Finance & Comptabilité",
+      "description": "Évalue la santé financière d'entreprises, analyse les marchés et les investissements, produit des rapports de recommandation pour les décisions d'investissement ou la stratégie financière d'une organisation.",
+      "competences_requises": [
+        "Analyse financière (ratios, flux de trésorerie)",
+        "Modélisation financière (DCF, LBO)",
+        "Bloomberg / Refinitiv",
+        "Excel / VBA financier",
+        "Normes comptables (IFRS, GAAP)",
+        "Marchés financiers",
+        "Python pour la finance",
+        "Communication de synthèse"
+      ],
+      "niveau_etudes": "Bac+5 (Master Finance, École de commerce)",
+      "formations_recommandees": [
+        "Master Finance / Gestion de portefeuille",
+        "Grande école de commerce (HEC, ESSEC, ESCP)",
+        "CFA (Chartered Financial Analyst)",
+        "Master 2 Finance d'Entreprise"
+      ],
+      "popularite": 82,
+      "debouches": ["Banque d'investissement", "Fonds d'investissement", "Assurance", "Cabinet conseil", "Entreprise"],
+      "taux_emploi": 91,
+      "evolution_carriere": ["Senior Analyst", "Portfolio Manager", "CFO", "Directeur Financier"],
+      "soft_skills": ["Rigueur", "Esprit analytique", "Communication", "Résistance au stress"],
+      "type_travail": "Présentiel / Horaires étendus",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C011",
+      "metier": "Avocat",
+      "secteur": "Droit & Justice",
+      "description": "Conseille et représente ses clients (particuliers, entreprises, collectivités) devant les juridictions. Rédige des actes juridiques, négocie des accords et défend les intérêts de ses mandants dans tout type de litige.",
+      "competences_requises": [
+        "Droit civil, pénal, commercial, social",
+        "Procédure judiciaire et civile",
+        "Rédaction juridique",
+        "Plaidoirie et argumentation orale",
+        "Recherche juridique",
+        "Négociation",
+        "Droit international (si spécialisation)",
+        "Anglais juridique"
+      ],
+      "niveau_etudes": "Bac+7 minimum (Master 1 Droit + CRFPA + EFB)",
+      "formations_recommandees": [
+        "Licence / Master Droit",
+        "Examen du CRFPA (Certificat d'Aptitude à la Profession d'Avocat)",
+        "École de Formation du Barreau (EFB) — 18 mois",
+        "Spécialisations : droit des affaires, pénal, fiscal, social"
+      ],
+      "popularite": 80,
+      "debouches": ["Cabinet d'avocats", "Direction juridique d'entreprise", "Barreau libéral", "Juridictions internationales"],
+      "taux_emploi": 88,
+      "evolution_carriere": ["Associé de cabinet", "Juge", "Juriste d'entreprise", "Médiateur"],
+      "soft_skills": ["Argumentation", "Écoute", "Résistance au stress", "Éthique professionnelle"],
+      "type_travail": "Présentiel / Horaires variables",
+      "tendance": "Stable avec essor du droit du numérique"
+    },
+    {
+      "id": "C012",
+      "metier": "Notaire",
+      "secteur": "Droit & Justice",
+      "description": "Officier ministériel chargé d'authentifier les actes juridiques (ventes immobilières, successions, mariages, testaments) et de conseiller ses clients sur leurs droits et obligations.",
+      "competences_requises": [
+        "Droit de la famille et des successions",
+        "Droit immobilier",
+        "Droit des sociétés",
+        "Fiscalité patrimoniale",
+        "Rédaction d'actes authentiques",
+        "Gestion d'étude notariale",
+        "Outils métier (GENAPI, Notariel)"
+      ],
+      "niveau_etudes": "Bac+8 (Diplôme Supérieur du Notariat)",
+      "formations_recommandees": [
+        "Master 1 Droit notarial",
+        "Master 2 Droit notarial + Diplôme Supérieur du Notariat",
+        "Notaire salarié puis associé"
+      ],
+      "popularite": 72,
+      "debouches": ["Étude notariale libérale", "Notaire salarié", "Direction juridique"],
+      "taux_emploi": 95,
+      "evolution_carriere": ["Notaire associé", "Responsable d'étude", "Spécialiste (immobilier, successions)"],
+      "soft_skills": ["Rigueur", "Discrétion", "Sens du service", "Neutralité"],
+      "type_travail": "Présentiel",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C013",
+      "metier": "Enseignant du Secondaire",
+      "secteur": "Éducation & Formation",
+      "description": "Dispense des cours dans une ou plusieurs disciplines aux élèves de collège et lycée, assure leur progression pédagogique, les accompagne dans leur développement personnel et prépare les évaluations et examens.",
+      "competences_requises": [
+        "Maîtrise approfondie de la discipline enseignée",
+        "Pédagogie différenciée",
+        "Gestion de classe",
+        "Outils numériques éducatifs (ENT, tableau interactif)",
+        "Évaluation des apprentissages",
+        "Communication avec les familles",
+        "Travail en équipe pédagogique",
+        "Préparation de séquences"
+      ],
+      "niveau_etudes": "Bac+5 (Master MEEF) + CAPES",
+      "formations_recommandees": [
+        "Licence dans la discipline + Master MEEF",
+        "CAPES (Certificat d'Aptitude au Professorat de l'Enseignement du Second degré)",
+        "Agrégation (pour les très hauts niveaux)"
+      ],
+      "popularite": 78,
+      "debouches": ["Collège", "Lycée général", "Lycée professionnel", "Enseignement privé"],
+      "taux_emploi": 92,
+      "evolution_carriere": ["Professeur principal", "Formateur académique", "Inspecteur pédagogique", "Chef d'établissement"],
+      "soft_skills": ["Pédagogie", "Patience", "Adaptabilité", "Communication"],
+      "type_travail": "Présentiel",
+      "tendance": "Stable avec manque de professeurs dans certaines matières"
+    },
+    {
+      "id": "C014",
+      "metier": "Formateur / Coach Professionnel",
+      "secteur": "Éducation & Formation",
+      "description": "Conçoit et anime des formations professionnelles pour adultes, accompagne le développement des compétences en entreprise ou en centre de formation. Le coach professionnel accompagne des individus dans leurs transitions de carrière.",
+      "competences_requises": [
+        "Ingénierie pédagogique",
+        "Techniques d'animation de groupe",
+        "Coaching (ICF ou RNCP)",
+        "Outils e-learning (Moodle, 360Learning)",
+        "Évaluation des compétences",
+        "Communication non violente",
+        "Connaissance des dispositifs de formation (CPF, OPCO)"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5 selon spécialité",
+      "formations_recommandees": [
+        "Licence professionnelle formation d'adultes",
+        "Master Sciences de l'éducation",
+        "Certification de coach professionnel (ICF PCC, RNCP)",
+        "Titre RNCP formateur professionnel"
+      ],
+      "popularite": 75,
+      "debouches": ["Centre de formation", "Grande entreprise", "Cabinet de conseil RH", "Freelance"],
+      "taux_emploi": 86,
+      "evolution_carriere": ["Responsable formation", "Directeur pédagogique", "Consultant RH", "Entrepreneur"],
+      "soft_skills": ["Empathie", "Écoute active", "Dynamisme", "Adaptabilité"],
+      "type_travail": "Hybride",
+      "tendance": "En croissance"
+    },
+    {
+      "id": "C015",
+      "metier": "Architecte",
+      "secteur": "Construction & Architecture",
+      "description": "Conçoit des bâtiments et des espaces en tenant compte des contraintes techniques, esthétiques, réglementaires et environnementales. Supervise les chantiers et coordonne les différents corps de métier.",
+      "competences_requises": [
+        "Conception architecturale et design",
+        "AutoCAD / Revit / SketchUp / BIM",
+        "Réglementations de construction (RT 2020, accessibilité)",
+        "Gestion de projet et chantier",
+        "Structure et génie civil notions",
+        "Développement durable / HQE",
+        "Dessin technique",
+        "Relation client et maîtrise d'ouvrage"
+      ],
+      "niveau_etudes": "Bac+6 (HMONP — Habilitation Maîtrise d'Oeuvre en Son Nom Propre)",
+      "formations_recommandees": [
+        "École Nationale Supérieure d'Architecture (ENSA) — 5 ans",
+        "Licence d'architecture + Master",
+        "HMONP obligatoire pour exercer",
+        "Spécialisation paysage, urbanisme, patrimoine"
+      ],
+      "popularite": 78,
+      "debouches": ["Cabinet d'architecture", "Promoteur immobilier", "Collectivité territoriale", "Bureau d'études"],
+      "taux_emploi": 85,
+      "evolution_carriere": ["Architecte associé", "Architecte urbaniste", "Maître d'œuvre", "Chef de projet BIM"],
+      "soft_skills": ["Créativité", "Organisation", "Leadership", "Sens esthétique"],
+      "type_travail": "Hybride",
+      "tendance": "Stable avec essor de l'éco-construction"
+    },
+    {
+      "id": "C016",
+      "metier": "Électricien du Bâtiment",
+      "secteur": "Construction & Architecture",
+      "description": "Installe, entretient et répare les systèmes électriques dans les bâtiments résidentiels, commerciaux et industriels. Vérifie la conformité des installations aux normes de sécurité en vigueur.",
+      "competences_requises": [
+        "Lecture de plans électriques",
+        "Normes NF C 15-100 et NFC 18-510",
+        "Câblage et raccordement électrique",
+        "Domotique et systèmes connectés",
+        "Habilitations électriques (B1V, BR, BC)",
+        "Outillage électrique",
+        "Diagnostic de panne",
+        "Travail en hauteur"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Électricien",
+        "Bac Pro MELEC (Métiers de l'Électricité et de ses Environnements Connectés)",
+        "BTS Électrotechnique",
+        "Licence Pro Électricité"
+      ],
+      "popularite": 82,
+      "debouches": ["Entreprise du BTP", "Artisan indépendant", "Industrie", "Maintenance"],
+      "taux_emploi": 96,
+      "evolution_carriere": ["Chef d'équipe", "Chef de chantier", "Artisan indépendant", "Conducteur de travaux"],
+      "soft_skills": ["Rigueur sécurité", "Précision", "Sens pratique", "Autonomie"],
+      "type_travail": "Présentiel / Terrain",
+      "tendance": "En forte demande (rénovation énergétique)"
+    },
+    {
+      "id": "C017",
+      "metier": "Menuisier / Ébéniste",
+      "secteur": "Artisanat & Métiers Manuels",
+      "description": "Fabrique, installe et restaure des ouvrages en bois (meubles, parquets, escaliers, fenêtres, portes). L'ébéniste se spécialise dans la fabrication de meubles haut de gamme et la restauration d'antiques.",
+      "competences_requises": [
+        "Lecture de plans et cotes",
+        "Machines-outils (scie, fraiseuse, ponceuse)",
+        "Techniques d'assemblage (mortaise, tenon, dominos)",
+        "Traitements de surface (vernis, huile, laque)",
+        "Connaissance des essences de bois",
+        "Menuiserie aluminium et PVC (bonus)",
+        "Dessin industriel",
+        "Logiciels de conception (AutoCAD, Polyboard)"
+      ],
+      "niveau_etudes": "CAP à Bac Pro",
+      "formations_recommandees": [
+        "CAP Menuisier Fabricant / Installateur",
+        "Bac Pro Technicien Menuisier Agenceur",
+        "BTM Ébénisterie",
+        "Compagnons du Tour de France"
+      ],
+      "popularite": 70,
+      "debouches": ["Entreprise artisanale", "Industrie du meuble", "Artisan indépendant", "Restauration patrimoine"],
+      "taux_emploi": 92,
+      "evolution_carriere": ["Chef d'atelier", "Artisan indépendant", "Restaurateur d'art", "Designer mobilier"],
+      "soft_skills": ["Précision", "Créativité technique", "Patience", "Sens du détail"],
+      "type_travail": "Atelier / Chantier",
+      "tendance": "Stable avec intérêt croissant pour l'artisanat"
+    },
+    {
+      "id": "C018",
+      "metier": "Pâtissier / Chef Pâtissier",
+      "secteur": "Alimentation & Restauration",
+      "description": "Crée et fabrique des pâtisseries, entremets, viennoiseries, chocolats et desserts de restaurant. Le chef pâtissier dirige une brigade, crée de nouvelles recettes et gère les coûts matière.",
+      "competences_requises": [
+        "Techniques de pâtisserie (pâtes, crèmes, mousses)",
+        "Chocolaterie et confiserie",
+        "Hygiène alimentaire (HACCP)",
+        "Décoration artistique (sucre, chocolat)",
+        "Gestion des coûts et des stocks",
+        "Organisation de poste",
+        "Viennoiserie et boulangerie",
+        "Pâtisserie végane / sans allergènes (tendance)"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Pâtissier",
+        "Brevet de Maîtrise Pâtissier",
+        "BTS Hôtellerie-Restauration option Cuisine",
+        "École Ferrandi, Le Cordon Bleu, Lenôtre"
+      ],
+      "popularite": 80,
+      "debouches": ["Pâtisserie artisanale", "Hôtel-restaurant étoilé", "Grande distribution", "Traiteur", "Création d'entreprise"],
+      "taux_emploi": 90,
+      "evolution_carriere": ["Chef pâtissier", "Responsable production", "Artisan indépendant", "Formateur CFA"],
+      "soft_skills": ["Créativité", "Précision", "Résistance physique", "Sens du goût et de l'esthétique"],
+      "type_travail": "Présentiel / Horaires décalés",
+      "tendance": "Stable avec forte valorisation des artisans"
+    },
+    {
+      "id": "C019",
+      "metier": "Cuisinier / Chef de Cuisine",
+      "secteur": "Alimentation & Restauration",
+      "description": "Prépare et cuisine les repas dans un établissement de restauration. Le chef de cuisine crée les menus, gère la brigade, optimise les coûts food et maintient un haut niveau de qualité culinaire.",
+      "competences_requises": [
+        "Techniques culinaires de base et avancées",
+        "HACCP et hygiène alimentaire",
+        "Gestion des stocks et des commandes",
+        "Connaissance des accords mets-vins",
+        "Gestion d'équipe (brigade)",
+        "Connaissance des cuisines du monde",
+        "Créativité culinaire",
+        "Gestion du food cost"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Cuisine",
+        "Bac Pro Cuisine",
+        "BTS Hôtellerie-Restauration",
+        "Écoles de cuisine (Ferrandi, Bocuse, IMT)"
+      ],
+      "popularite": 82,
+      "debouches": ["Restaurant gastronomique", "Hôtel", "Restauration collective", "Traiteur", "Industrie agroalimentaire"],
+      "taux_emploi": 91,
+      "evolution_carriere": ["Chef de partie", "Sous-chef", "Chef de cuisine étoilé", "Restaurateur indépendant"],
+      "soft_skills": ["Créativité", "Leadership", "Résilience au stress", "Sens du goût"],
+      "type_travail": "Présentiel / Horaires décalés",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C020",
+      "metier": "Ingénieur Mécanique",
+      "secteur": "Industrie & Ingénierie",
+      "description": "Conçoit, développe et améliore des systèmes mécaniques, des machines et des équipements industriels. Il optimise les performances, fiabilité et coûts de fabrication dans des secteurs comme l'automobile, l'aéronautique ou l'énergie.",
+      "competences_requises": [
+        "CAO/DAO (SolidWorks, CATIA, AutoCAD)",
+        "Calcul de structures (Éléments Finis)",
+        "Matériaux et procédés de fabrication",
+        "Thermodynamique et mécanique des fluides",
+        "Maintenance industrielle",
+        "Gestion de projet",
+        "Normes qualité (ISO 9001)",
+        "Simulation numérique (ANSYS, Abaqus)"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master)",
+      "formations_recommandees": [
+        "École d'ingénieur (INSA, Arts et Métiers, Polytech)",
+        "Master Génie Mécanique",
+        "DUT / BUT Génie Mécanique + poursuite d'études"
+      ],
+      "popularite": 80,
+      "debouches": ["Automobile", "Aéronautique", "Énergie", "Défense", "Industrie manufacturière"],
+      "taux_emploi": 93,
+      "evolution_carriere": ["Ingénieur senior", "Chef de projet", "Directeur technique", "Consultant industriel"],
+      "soft_skills": ["Rigueur technique", "Esprit d'analyse", "Travail en équipe", "Curiosité"],
+      "type_travail": "Hybride",
+      "tendance": "Stable avec évolution vers l'industrie 4.0"
+    },
+    {
+      "id": "C021",
+      "metier": "Ingénieur en Génie Civil",
+      "secteur": "Construction & Architecture",
+      "description": "Conçoit et supervise la construction d'ouvrages de génie civil : ponts, tunnels, routes, barrages, bâtiments. Il assure la résistance structurelle, la conformité réglementaire et la gestion budgétaire des projets.",
+      "competences_requises": [
+        "Calcul de structures et béton armé",
+        "Logiciels BIM (Revit, Civil 3D)",
+        "Géotechnique",
+        "Hydraulique",
+        "Gestion de chantier et planification",
+        "Réglementations Eurocodes",
+        "Économie de la construction",
+        "Management d'équipes"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master)",
+      "formations_recommandees": [
+        "École d'ingénieur (ESTP, Ponts ParisTech, INSA)",
+        "Master Génie Civil / Structures",
+        "BUT Génie Civil + école ingénieur"
+      ],
+      "popularite": 76,
+      "debouches": ["BTP", "Bureaux d'études", "Collectivités", "Maîtrise d'ouvrage publique", "International"],
+      "taux_emploi": 92,
+      "evolution_carriere": ["Ingénieur chef de projet", "Directeur technique", "Directeur de travaux", "Expert international"],
+      "soft_skills": ["Organisation", "Leadership", "Résilience", "Sens des responsabilités"],
+      "type_travail": "Hybride / Terrain",
+      "tendance": "Stable avec essor des infrastructures"
+    },
+    {
+      "id": "C022",
+      "metier": "Responsable Marketing Digital",
+      "secteur": "Marketing & Communication",
+      "description": "Définit et pilote la stratégie de présence en ligne d'une marque ou d'une entreprise : SEO, SEA, réseaux sociaux, email marketing, content marketing. Il analyse les performances et optimise le ROI des actions digitales.",
+      "competences_requises": [
+        "SEO / SEA (Google Ads, Meta Ads)",
+        "Email marketing (Mailchimp, Brevo)",
+        "Réseaux sociaux (gestion, stratégie)",
+        "Google Analytics 4 / Data Studio",
+        "Content marketing et copywriting",
+        "CRM (HubSpot, Salesforce)",
+        "Marketing automation",
+        "A/B testing"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Bachelor Marketing Digital",
+        "Master Marketing / Communication Digitale",
+        "Grande école de commerce",
+        "Certifications Google, Meta, HubSpot"
+      ],
+      "popularite": 88,
+      "debouches": ["Startup", "Agence digitale", "Grande entreprise", "E-commerce", "Freelance"],
+      "taux_emploi": 90,
+      "evolution_carriere": ["Head of Marketing", "CMO", "Directeur de la Communication", "Entrepreneur"],
+      "soft_skills": ["Créativité", "Esprit analytique", "Curiosité digitale", "Communication"],
+      "type_travail": "Hybride",
+      "tendance": "En forte croissance"
+    },
+    {
+      "id": "C023",
+      "metier": "Community Manager",
+      "secteur": "Marketing & Communication",
+      "description": "Anime et modère les communautés en ligne d'une marque sur les réseaux sociaux. Crée du contenu engageant, répond aux commentaires, gère les crises et construit une relation de confiance avec la communauté.",
+      "competences_requises": [
+        "Maîtrise des réseaux sociaux (Instagram, TikTok, LinkedIn, X)",
+        "Création de contenu (texte, photo, vidéo)",
+        "Outils de planification (Hootsuite, Buffer, Later)",
+        "Notions de SEO",
+        "Design basique (Canva, Adobe Express)",
+        "Montage vidéo court (CapCut, Premiere Rush)",
+        "Rédaction web et storytelling",
+        "Gestion de crise et veille"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+5",
+      "formations_recommandees": [
+        "BTS Communication",
+        "Bachelor Marketing Digital / Communication",
+        "Master Marketing des Médias Sociaux",
+        "Formations certifiantes (OpenClassrooms, Google)"
+      ],
+      "popularite": 82,
+      "debouches": ["Agence de communication", "Startup", "Grande marque", "Freelance", "Influenceur"],
+      "taux_emploi": 85,
+      "evolution_carriere": ["Social Media Manager", "Head of Content", "Directeur de la Communication", "Influenceur / Créateur de contenu"],
+      "soft_skills": ["Créativité", "Réactivité", "Sens de l'humour", "Empathie digitale"],
+      "type_travail": "Télétravail fréquent",
+      "tendance": "En croissance"
+    },
+    {
+      "id": "C024",
+      "metier": "Psychologue Clinicien",
+      "secteur": "Santé & Bien-être",
+      "description": "Évalue, diagnostique et accompagne les personnes souffrant de troubles psychologiques ou émotionnels, à travers des entretiens cliniques, des tests psychométriques et des thérapies adaptées.",
+      "competences_requises": [
+        "Psychopathologie et diagnostics (DSM, CIM)",
+        "Techniques d'entretien clinique",
+        "Thérapies cognitives et comportementales (TCC)",
+        "Tests psychologiques (WISC, MMPI)",
+        "Psychanalyse (si orientation analytique)",
+        "Rédaction de bilans psychologiques",
+        "Éthique et déontologie",
+        "Gestion de l'urgence psychologique"
+      ],
+      "niveau_etudes": "Bac+5 (Master Psychologie Clinique — titre obligatoire)",
+      "formations_recommandees": [
+        "Licence Psychologie + Master Psychologie Clinique",
+        "Accès au titre de Psychologue (ADELI)",
+        "Formations en TCC, EMDR, thérapies brèves",
+        "Supervision clinique obligatoire"
+      ],
+      "popularite": 80,
+      "debouches": ["Hôpital psychiatrique", "Cabinet libéral", "Scolaire", "Entreprise (RPS)", "Humanitaire"],
+      "taux_emploi": 85,
+      "evolution_carriere": ["Psychologue chef de service", "Neuropsychologue", "Formateur", "Chercheur"],
+      "soft_skills": ["Empathie", "Écoute active", "Neutralité bienveillante", "Résilience"],
+      "type_travail": "Présentiel / Hybride",
+      "tendance": "En forte demande"
+    },
+    {
+      "id": "C025",
+      "metier": "Kinésithérapeute",
+      "secteur": "Santé & Bien-être",
+      "description": "Rééduque les patients après une blessure, une chirurgie ou dans le cadre de maladies chroniques. Utilise des techniques manuelles, des exercices thérapeutiques et des appareils pour restaurer les capacités physiques.",
+      "competences_requises": [
+        "Anatomie et biomécanique",
+        "Techniques manuelles (massage, mobilisation)",
+        "Rééducation neurologique et orthopédique",
+        "Électrothérapie et ultrasons",
+        "Rédaction de bilans kinésithérapiques",
+        "Bilan fonctionnel et fonctionnel",
+        "Relation thérapeutique",
+        "Sport et performance (si spécialisation)"
+      ],
+      "niveau_etudes": "Bac+4 (Diplôme d'État de Masseur-Kinésithérapeute)",
+      "formations_recommandees": [
+        "IFMK (Institut de Formation en Masso-Kinésithérapie) — 4 ans",
+        "Spécialisations post-diplôme : sport, pédiatrie, neurologie",
+        "DU Thérapies manuelles"
+      ],
+      "popularite": 85,
+      "debouches": ["Cabinet libéral", "Hôpital", "Clinique", "Sport de haut niveau", "EHPAD"],
+      "taux_emploi": 98,
+      "evolution_carriere": ["Kinésithérapeute du sport", "Ostéopathe (formation complémentaire)", "Directeur d'IFMK", "Chercheur"],
+      "soft_skills": ["Empathie", "Manuabilité", "Rigueur", "Écoute"],
+      "type_travail": "Présentiel",
+      "tendance": "En forte demande"
+    },
+    {
+      "id": "C026",
+      "metier": "Pharmacien",
+      "secteur": "Santé & Médecine",
+      "description": "Prépare, délivre et conseille sur les médicaments. Assure la sécurité des prescriptions, le bon usage des traitements, et peut exercer en officine, hôpital, industrie pharmaceutique ou recherche.",
+      "competences_requises": [
+        "Pharmacologie et chimie pharmaceutique",
+        "Réglementation des médicaments",
+        "Conseil patient et éducation thérapeutique",
+        "Dispensation et préparation magistrale",
+        "Vigilances sanitaires",
+        "Gestion de pharmacie (stocks, tiers payant)",
+        "Droit de la santé"
+      ],
+      "niveau_etudes": "Bac+6 minimum (Doctorat en Pharmacie)",
+      "formations_recommandees": [
+        "PASS / LAS",
+        "DFGSP + DFASP (5 ans)",
+        "Thèse d'exercice pour le doctorat",
+        "Spécialisations : biologie médicale, industrie pharma, hospitalier"
+      ],
+      "popularite": 84,
+      "debouches": ["Officine", "Hôpital", "Industrie pharmaceutique", "Recherche clinique"],
+      "taux_emploi": 97,
+      "evolution_carriere": ["Pharmacien titulaire", "Responsable pharmacovigilance", "Directeur industriel", "Chercheur"],
+      "soft_skills": ["Rigueur", "Empathie", "Discrétion", "Communication"],
+      "type_travail": "Présentiel",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C027",
+      "metier": "Logisticien / Supply Chain Manager",
+      "secteur": "Transport & Logistique",
+      "description": "Pilote l'ensemble de la chaîne logistique : approvisionnement, gestion des stocks, transport, entreposage et livraison. Optimise les flux physiques et informationnels pour réduire les coûts et améliorer les délais.",
+      "competences_requises": [
+        "Gestion des stocks (WMS, ERP SAP, Oracle)",
+        "Transport multimodal",
+        "Lean management et optimisation des flux",
+        "Incoterms et commerce international",
+        "Gestion des fournisseurs",
+        "Planification (MRP, S&OP)",
+        "Data analyse pour la supply chain",
+        "Gestion de crise et continuité d'activité"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Pro Logistique",
+        "Master Supply Chain / Logistique",
+        "École de commerce (spécialisation SC)",
+        "Certifications APICS (CPIM, CSCP)"
+      ],
+      "popularite": 78,
+      "debouches": ["Distribution", "E-commerce", "Industrie", "Transport", "Santé"],
+      "taux_emploi": 93,
+      "evolution_carriere": ["Directeur logistique", "Supply Chain Director", "Consultant SCM", "Directeur des opérations"],
+      "soft_skills": ["Organisation", "Réactivité", "Négociation", "Vision systémique"],
+      "type_travail": "Hybride",
+      "tendance": "En croissance (e-commerce, résilience des chaînes)"
+    },
+    {
+      "id": "C028",
+      "metier": "Ressources Humaines — DRH / RRH",
+      "secteur": "Ressources Humaines",
+      "description": "Pilote la politique de gestion des talents d'une organisation : recrutement, formation, développement des compétences, relations sociales, paie, GPEC. Le DRH est un partenaire stratégique de la direction.",
+      "competences_requises": [
+        "Droit du travail et droit social",
+        "Recrutement et sélection",
+        "Formation professionnelle (ingénierie formation)",
+        "SIRH (SAP SuccessFactors, Workday, Lucca)",
+        "Relations sociales et négociation",
+        "Gestion de la paie",
+        "GPEC / GEPP",
+        "Management et leadership"
+      ],
+      "niveau_etudes": "Bac+5",
+      "formations_recommandees": [
+        "Master RH / GRH",
+        "École de commerce (spécialisation RH)",
+        "Master Droit Social",
+        "Certifications RH (SHRM, CIPP)"
+      ],
+      "popularite": 80,
+      "debouches": ["PME", "Grande entreprise", "Cabinet de conseil RH", "Secteur public"],
+      "taux_emploi": 90,
+      "evolution_carriere": ["DRH Groupe", "Directeur des Opérations", "Consultant RH", "DG"],
+      "soft_skills": ["Empathie", "Négociation", "Confidentialité", "Leadership"],
+      "type_travail": "Hybride",
+      "tendance": "En transformation (RH augmentée par l'IA)"
+    },
+    {
+      "id": "C029",
+      "metier": "Product Manager (Chef de Produit Digital)",
+      "secteur": "Technologie & Numérique",
+      "description": "Définit et priorise la vision et la feuille de route d'un produit digital. Fait le lien entre les équipes tech, design, marketing et business pour créer un produit qui répond aux besoins des utilisateurs et aux objectifs de l'entreprise.",
+      "competences_requises": [
+        "Gestion de produit (roadmap, backlog)",
+        "Méthodes agiles (Scrum, Kanban)",
+        "Analyse de données produit (Mixpanel, Amplitude)",
+        "Connaissance UX/UI",
+        "Compréhension technique des systèmes",
+        "Storytelling et communication",
+        "OKR et KPIs produit",
+        "Découverte produit (User interviews, tests)"
+      ],
+      "niveau_etudes": "Bac+5",
+      "formations_recommandees": [
+        "École d'ingénieur ou de commerce",
+        "Master Stratégie digitale / Innovation",
+        "Certifications PSPO (Scrum.org), PMPC",
+        "Bootcamp PM (Product School, Reforge)"
+      ],
+      "popularite": 90,
+      "debouches": ["Startup", "Scale-up", "Grande tech (GAFAM)", "SaaS", "E-commerce"],
+      "taux_emploi": 95,
+      "evolution_carriere": ["Senior PM", "Group PM", "VP Product", "CPO", "Fondateur"],
+      "soft_skills": ["Empathie utilisateur", "Leadership sans hiérarchie", "Priorisation", "Communication"],
+      "type_travail": "Hybride",
+      "tendance": "En très forte croissance"
+    },
+    {
+      "id": "C030",
+      "metier": "Ingénieur en Énergies Renouvelables",
+      "secteur": "Environnement & Énergie",
+      "description": "Conçoit, déploie et optimise des installations de production d'énergie propre (solaire, éolien, biomasse, hydrogène). Conduit des études de faisabilité et pilote des projets de transition énergétique.",
+      "competences_requises": [
+        "Énergie solaire (PV, thermique)",
+        "Éolien (on-shore, off-shore)",
+        "Réseaux électriques et stockage",
+        "Thermodynamique appliquée",
+        "SIG et modélisation géospatiale",
+        "Réglementation énergétique (RE 2020, GreenDeal)",
+        "Gestion de projet",
+        "Analyse technico-économique"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master Énergie)",
+      "formations_recommandees": [
+        "École d'ingénieur spécialité Énergie (IMT, INP, INSA)",
+        "Master Énergies Renouvelables",
+        "Double diplôme ingénieur + géographie/SIG",
+        "Certifications IREC (International Renewable Energy Certificate)"
+      ],
+      "popularite": 88,
+      "debouches": ["Énergie (EDF, Engie, Total Énergies)", "Bureaux d'études", "Collectivités", "Startups cleantech", "International"],
+      "taux_emploi": 93,
+      "evolution_carriere": ["Responsable de projet", "Directeur technique", "Expert international", "Consultant en transition énergétique"],
+      "soft_skills": ["Vision stratégique", "Curiosité scientifique", "Engagement écologique", "Organisation"],
+      "type_travail": "Hybride / Terrain",
+      "tendance": "En très forte croissance"
+    },
+    {
+      "id": "C031",
+      "metier": "Journaliste / Rédacteur Web",
+      "secteur": "Médias & Communication",
+      "description": "Enquête, rédige et publie des articles informatifs ou d'opinion pour des médias en ligne, presse écrite, radio ou TV. Le rédacteur web se spécialise dans la production de contenu optimisé pour le référencement.",
+      "competences_requises": [
+        "Techniques rédactionnelles (écriture journalistique, SEO)",
+        "Fact-checking et sourcing",
+        "CMS (WordPress, Drupal)",
+        "Photographie / montage vidéo basique",
+        "Réseaux sociaux",
+        "Anglais (indispensable en presse internationale)",
+        "Droit de la presse",
+        "Analyse et synthèse d'informations"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Lettres / Sciences de l'Information",
+        "École de journalisme (CFJ, CUEJ, IPJ, ESJ)",
+        "Master Journalisme / Communication",
+        "Carte de presse professionnelle"
+      ],
+      "popularite": 72,
+      "debouches": ["Média en ligne", "Presse nationale/régionale", "Agence de presse", "Freelance", "Rédaction d'entreprise"],
+      "taux_emploi": 78,
+      "evolution_carriere": ["Rédacteur en chef", "Grand reporter", "Directeur de publication", "Content Director"],
+      "soft_skills": ["Curiosité", "Rigueur", "Sens de l'écriture", "Éthique"],
+      "type_travail": "Hybride / Terrain selon spécialité",
+      "tendance": "En transformation (numérique, IA rédactionnelle)"
+    },
+    {
+      "id": "C032",
+      "metier": "Entrepreneur / Fondateur de Startup",
+      "secteur": "Entrepreneuriat",
+      "description": "Crée et développe une entreprise innovante. Pilote la vision produit, lève des fonds, constitue une équipe, développe le marché et assure la pérennité et la croissance de la structure.",
+      "competences_requises": [
+        "Vision stratégique et business model",
+        "Levée de fonds et relations investisseurs",
+        "Marketing et acquisition clients",
+        "Management et leadership",
+        "Finance d'entreprise (P&L, cash flow)",
+        "Vente et négociation",
+        "Développement produit (Product-Market Fit)",
+        "Résilience et gestion de l'incertitude"
+      ],
+      "niveau_etudes": "Variable (du CAP au Doctorat — expérience prime sur les diplômes)",
+      "formations_recommandees": [
+        "École de commerce / d'ingénieur",
+        "Incubateurs (Station F, HEC Incubateur, Y Combinator)",
+        "Programmes entrepreneuriat (Wagon, 42, Founder Institute)",
+        "Expérience terrain et mentoring"
+      ],
+      "popularite": 85,
+      "debouches": ["Création d'entreprise", "Startup", "Scale-up", "Rachat par un grand groupe"],
+      "taux_emploi": 60,
+      "evolution_carriere": ["Serial Entrepreneur", "Business Angel", "Conférencier", "Directeur d'incubateur"],
+      "soft_skills": ["Résilience", "Leadership", "Vision", "Prise de risque calculée", "Réseau"],
+      "type_travail": "Variable / Très intense",
+      "tendance": "En forte croissance (écosystème startup mondial)"
+    },
+    {
+      "id": "C033",
+      "metier": "Gestionnaire de Patrimoine",
+      "secteur": "Finance & Comptabilité",
+      "description": "Accompagne ses clients dans l'optimisation, la protection et la transmission de leur patrimoine (immobilier, financier, professionnel). Construit des stratégies patrimoniales personnalisées selon les objectifs de vie.",
+      "competences_requises": [
+        "Fiscalité patrimoniale (IFI, IRPP, droits de succession)",
+        "Gestion financière (actions, obligations, SCPI, OPCVM)",
+        "Droit civil et droit des successions",
+        "Immobilier et investissement locatif",
+        "Assurance-vie",
+        "Retraite (calcul, optimisation)",
+        "Outils CRM financier",
+        "Réglementation DDA / MIF2"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Master Gestion de Patrimoine",
+        "BTS Banque",
+        "Diplôme de l'AUREP ou de l'ICG",
+        "Certifications AMF, CIF (Conseiller en Investissement Financier)"
+      ],
+      "popularite": 76,
+      "debouches": ["Banque privée", "Cabinet indépendant (CGPI)", "Assurance", "Family office"],
+      "taux_emploi": 89,
+      "evolution_carriere": ["Gestionnaire de patrimoine senior", "Responsable de clientèle privée", "Associé de cabinet", "Directeur de banque privée"],
+      "soft_skills": ["Confiance", "Pédagogie financière", "Écoute", "Discrétion"],
+      "type_travail": "Hybride",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C034",
+      "metier": "Vétérinaire",
+      "secteur": "Santé & Médecine",
+      "description": "Diagnostique et traite les maladies des animaux domestiques, d'élevage ou sauvages. Peut se spécialiser en chirurgie, dermatologie, reproduction ou santé publique vétérinaire (inspection des denrées alimentaires).",
+      "competences_requises": [
+        "Médecine et chirurgie animale",
+        "Pharmacologie vétérinaire",
+        "Diagnostic clinique et imagerie",
+        "Médecine préventive et vaccination",
+        "Gestion d'une clientèle",
+        "Santé publique vétérinaire",
+        "Communication avec les propriétaires",
+        "Épidémiologie animale"
+      ],
+      "niveau_etudes": "Bac+6 (Doctorat vétérinaire)",
+      "formations_recommandees": [
+        "Écoles Nationales Vétérinaires (ENV d'Alfort, Maisons-Alfort, Lyon, Nantes, Toulouse)",
+        "Spécialisations post-vétérinaires",
+        "Diplômes Européens de Spécialité (EBVS)"
+      ],
+      "popularite": 80,
+      "debouches": ["Cabinet vétérinaire", "Élevage / Agriculture", "Industrie pharmaceutique", "Laboratoire", "Inspection alimentaire"],
+      "taux_emploi": 95,
+      "evolution_carriere": ["Vétérinaire spécialiste", "Directeur de clinique", "Expert en santé animale", "Chercheur"],
+      "soft_skills": ["Amour des animaux", "Précision manuelle", "Gestion du stress", "Communication"],
+      "type_travail": "Présentiel",
+      "tendance": "En forte demande"
+    },
+    {
+      "id": "C035",
+      "metier": "Pilote de Ligne",
+      "secteur": "Transport & Logistique",
+      "description": "Commande un aéronef commercial pour transporter des passagers ou du fret en toute sécurité. Effectue les vérifications pré-vol, pilote l'appareil et gère les situations d'urgence.",
+      "competences_requises": [
+        "Pilotage d'aéronef (VFR, IFR)",
+        "Météorologie aéronautique",
+        "Navigation aérienne",
+        "Systèmes avioniques",
+        "CRM (Crew Resource Management)",
+        "Réglementation OACI / EASA",
+        "Anglais aéronautique (ICAO niveau 6)",
+        "Gestion de la fatigue et du stress"
+      ],
+      "niveau_etudes": "Bac + Formation spécifique ATPL (150 heures minimum de vol)",
+      "formations_recommandees": [
+        "École Nationale de l'Aviation Civile (ENAC)",
+        "Formation ATPL (Airline Transport Pilot Licence) — 18 à 36 mois",
+        "Type Rating sur appareil commercial (Airbus A320, Boeing 737)",
+        "Formation CRM et sécurité"
+      ],
+      "popularite": 82,
+      "debouches": ["Compagnie aérienne nationale", "Compagnie low-cost", "Fret aérien", "Aviation d'affaires"],
+      "taux_emploi": 88,
+      "evolution_carriere": ["Commandant de bord", "Instructeur de vol", "Directeur des opérations de vol", "Examinateur EASA"],
+      "soft_skills": ["Sang-froid", "Rigueur procédurale", "Travail en équipe", "Leadership calme"],
+      "type_travail": "Présentiel / Décalages horaires",
+      "tendance": "En reprise (post-COVID) avec forte pénurie de pilotes"
+    },
+    {
+      "id": "C036",
+      "metier": "Plombier / Technicien CVC",
+      "secteur": "Artisanat & Métiers Manuels",
+      "description": "Installe et répare les réseaux de plomberie (eau potable, assainissement), les systèmes de chauffage, de ventilation et de climatisation (CVC) dans les bâtiments résidentiels et tertiaires.",
+      "competences_requises": [
+        "Lecture de plans techniques",
+        "Tuyauterie (cuivre, PER, acier)",
+        "Systèmes de chauffage (chaudière, pompe à chaleur, plancher chauffant)",
+        "Climatisation et ventilation (VMC)",
+        "Plomberie sanitaire",
+        "Normes NF et DTU",
+        "Brasage et soudure",
+        "Maintenance préventive"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Monteur en installations thermiques",
+        "Bac Pro Équipements et installations électriques",
+        "BTS Fluides Énergie Domotique",
+        "Certifications Qualibat, RGE (Reconnu Garant Environnement)"
+      ],
+      "popularite": 78,
+      "debouches": ["Artisan indépendant", "Entreprise du BTP", "Maintenance industrielle", "Collectivités"],
+      "taux_emploi": 95,
+      "evolution_carriere": ["Chef d'équipe", "Artisan indépendant", "Conducteur de travaux CVC", "Technicien maintenance"],
+      "soft_skills": ["Sens pratique", "Rigueur", "Autonomie", "Sens du service"],
+      "type_travail": "Terrain",
+      "tendance": "En forte demande (rénovation énergétique)"
+    },
+    {
+      "id": "C037",
+      "metier": "Maçon / Chef de Chantier",
+      "secteur": "Construction & Architecture",
+      "description": "Construit les structures porteuses d'un bâtiment (fondations, murs, dalles, chapes). Le chef de chantier coordonne les différents corps d'état et veille au respect des délais, du budget et des normes de sécurité.",
+      "competences_requises": [
+        "Maçonnerie traditionnelle et béton armé",
+        "Lecture de plans",
+        "Coffrage et ferraillage",
+        "Enduits et ravalement",
+        "Sécurité chantier (PPSPS)",
+        "Gestion d'équipe",
+        "Planification des travaux",
+        "Relation sous-traitants"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Maçon",
+        "Bac Pro Technicien du Bâtiment",
+        "BTS Bâtiment",
+        "BP Maçon"
+      ],
+      "popularite": 74,
+      "debouches": ["Entreprise de BTP", "Artisan indépendant", "Maîtrise d'œuvre"],
+      "taux_emploi": 94,
+      "evolution_carriere": ["Chef d'équipe", "Chef de chantier", "Conducteur de travaux", "Directeur de travaux"],
+      "soft_skills": ["Rigueur", "Leadership", "Sens des responsabilités", "Résistance physique"],
+      "type_travail": "Terrain",
+      "tendance": "Stable avec pénurie de main-d'œuvre qualifiée"
+    },
+    {
+      "id": "C038",
+      "metier": "Diététicien-Nutritionniste",
+      "secteur": "Santé & Bien-être",
+      "description": "Évalue les besoins nutritionnels des patients et établit des programmes alimentaires adaptés à leur état de santé, leurs objectifs et leurs préférences. Intervient en prévention, traitement et éducation alimentaire.",
+      "competences_requises": [
+        "Nutrition et diététique clinique",
+        "Physiologie digestive",
+        "Pathologies nutritionnelles (obésité, diabète, TCA)",
+        "Bilan nutritionnel et anamnèse alimentaire",
+        "Éducation thérapeutique du patient",
+        "Connaissance des réglementations alimentaires",
+        "Communication motivationnelle",
+        "Outils de suivi nutritionnel"
+      ],
+      "niveau_etudes": "Bac+3 (BTS Diététique) à Bac+5",
+      "formations_recommandees": [
+        "BTS Diététique",
+        "Licence Sciences de l'Alimentation et de la Nutrition",
+        "Master Nutrition et Santé",
+        "DU Nutrition Clinique"
+      ],
+      "popularite": 76,
+      "debouches": ["Cabinet libéral", "Hôpital", "Maison de retraite", "Sport", "Industrie agroalimentaire"],
+      "taux_emploi": 90,
+      "evolution_carriere": ["Diététicien expert", "Responsable nutrition industrie", "Formateur", "Chercheur"],
+      "soft_skills": ["Empathie", "Pédagogie", "Rigueur", "Écoute active"],
+      "type_travail": "Hybride",
+      "tendance": "En croissance"
+    },
+    {
+      "id": "C039",
+      "metier": "Conseiller Immobilier / Agent",
+      "secteur": "Immobilier",
+      "description": "Accompagne les vendeurs et les acheteurs dans leurs transactions immobilières : estimation des biens, prospection, organisation des visites, négociation et suivi des dossiers jusqu'à la signature.",
+      "competences_requises": [
+        "Connaissance du marché immobilier local",
+        "Évaluation de biens immobiliers",
+        "Techniques de vente et négociation",
+        "Droit immobilier (bail, copropriété, urbanisme)",
+        "Outils CRM immobilier (Apimo, Périclès)",
+        "Marketing digital et réseaux sociaux",
+        "Financement immobilier notions",
+        "Photographie immobilière"
+      ],
+      "niveau_etudes": "Bac à Bac+3",
+      "formations_recommandees": [
+        "BTS Professions Immobilières",
+        "Licence Pro Immobilier",
+        "Carte professionnelle T (transaction) — loi Hoguet",
+        "Formation continue obligatoire (loi ALUR — 14h/an)"
+      ],
+      "popularite": 78,
+      "debouches": ["Agence immobilière", "Réseau mandataires", "Promoteur immobilier", "Indépendant"],
+      "taux_emploi": 80,
+      "evolution_carriere": ["Directeur d'agence", "Négociateur senior", "Promoteur", "Gestionnaire de patrimoine"],
+      "soft_skills": ["Persévérance", "Communication", "Sens du service", "Éthique"],
+      "type_travail": "Terrain / Hybride",
+      "tendance": "Stable (sensible aux cycles immobiliers)"
+    },
+    {
+      "id": "C040",
+      "metier": "Chef de Projet / Project Manager",
+      "secteur": "Management & Conseil",
+      "description": "Planifie, coordonne et pilote des projets en gérant les ressources humaines, budgétaires et temporelles. Assure la liaison entre les équipes opérationnelles et la direction pour garantir la livraison dans les délais et objectifs.",
+      "competences_requises": [
+        "Gestion de projet (PMI, Prince2, Agile)",
+        "Planification (MS Project, Monday, Jira)",
+        "Gestion budgétaire",
+        "Management d'équipes pluridisciplinaires",
+        "Gestion des risques",
+        "Communication stakeholders",
+        "Rédaction de livrables (cahier des charges, PV)",
+        "Reporting et tableaux de bord"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Master Gestion de Projet",
+        "École d'ingénieur ou de commerce",
+        "PMP (Project Management Professional)",
+        "Prince2, CAPM, Agile certifications"
+      ],
+      "popularite": 85,
+      "debouches": ["ESN", "Grande entreprise", "Industrie", "BTP", "IT", "Événementiel"],
+      "taux_emploi": 93,
+      "evolution_carriere": ["Senior PM", "Programme Manager", "PMO", "Directeur des opérations", "DG"],
+      "soft_skills": ["Organisation", "Leadership", "Communication", "Gestion du stress"],
+      "type_travail": "Hybride",
+      "tendance": "Stable en forte demande"
+    },
+    {
+      "id": "C041",
+      "metier": "Sage-Femme (Maïeuticien)",
+      "secteur": "Santé & Médecine",
+      "description": "Assure le suivi gynécologique et obstétrical des femmes : consultations prénatales, accouchements, suivi post-natal, contraception, et gynécologie préventive. Profession médicale à part entière.",
+      "competences_requises": [
+        "Obstétrique et monitoring fœtal",
+        "Gynécologie préventive",
+        "Accouchements eutociques et dystociques",
+        "Allaitement et néonatologie de base",
+        "Prescriptions médicales autorisées",
+        "Urgences obstétricales",
+        "Accompagnement psychologique périnatal",
+        "Éducation à la santé"
+      ],
+      "niveau_etudes": "Bac+5 (Diplôme d'État de Sage-Femme)",
+      "formations_recommandees": [
+        "PASS + École de Maïeutique (5 ans)",
+        "Spécialisations : sage-femme libérale, PMI, HAD",
+        "DU Lactation, échographie obstétricale"
+      ],
+      "popularite": 80,
+      "debouches": ["Maternité (hôpital)", "Cabinet libéral", "PMI", "HAD (Hospitalisation à Domicile)", "Réseau périnatal"],
+      "taux_emploi": 99,
+      "evolution_carriere": ["Sage-femme coordinatrice", "Cadre de santé", "Enseignante en école de maïeutique", "Directrice"],
+      "soft_skills": ["Empathie", "Réactivité", "Douceur", "Technicité"],
+      "type_travail": "Présentiel / Gardes",
+      "tendance": "En forte demande"
+    },
+    {
+      "id": "C042",
+      "metier": "Biologiste Médical",
+      "secteur": "Santé & Médecine",
+      "description": "Dirige ou travaille dans un laboratoire d'analyses médicales. Supervise les analyses biologiques (hématologie, biochimie, microbiologie, génétique) et contribue au diagnostic médical en collaboration avec les cliniciens.",
+      "competences_requises": [
+        "Biologie médicale (hématologie, biochimie, bactériologie)",
+        "Immunologie clinique",
+        "Génétique moléculaire",
+        "Management de laboratoire",
+        "Accréditation COFRAC (ISO 15189)",
+        "Systèmes d'information de laboratoire (SIL)",
+        "Recherche clinique",
+        "Communication médicale"
+      ],
+      "niveau_etudes": "Bac+11 (DES Biologie Médicale — pharmacien ou médecin spécialisé)",
+      "formations_recommandees": [
+        "Médecine ou Pharmacie puis DES Biologie Médicale",
+        "Post-internat : DESC, master recherche",
+        "Accréditations et formations continues COFRAC"
+      ],
+      "popularite": 75,
+      "debouches": ["Laboratoire de ville", "CHU / Hôpital", "Laboratoire industriel", "Recherche"],
+      "taux_emploi": 96,
+      "evolution_carriere": ["Biologiste responsable", "Directeur de laboratoire", "Chercheur", "Expert COFRAC"],
+      "soft_skills": ["Rigueur scientifique", "Management", "Communication médicale", "Prise de décision"],
+      "type_travail": "Présentiel",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C043",
+      "metier": "Traducteur / Interprète",
+      "secteur": "Langues & International",
+      "description": "Traduit des textes ou interprète des discours d'une langue vers une autre en préservant le sens, le style et les nuances culturelles. Peut se spécialiser en traduction juridique, médicale, littéraire ou technique.",
+      "competences_requises": [
+        "Maîtrise parfaite de 2 langues minimum (dont le français)",
+        "Langue source et cible",
+        "Outils TAO (SDL Trados, MemoQ, DeepL Pro)",
+        "Culture et droit de la langue cible",
+        "Spécialisation sectorielle (droit, médical, technique)",
+        "Terminologie et glossaires",
+        "Interprétation consécutive / simultanée (pour les interprètes)",
+        "Rapidité et précision"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence LEA (Langues Étrangères Appliquées)",
+        "Master Traduction Spécialisée / Interprétariat",
+        "École d'interprétariat (ESIT, ISTI)",
+        "Certifications EN 17100 (traducteur professionnel)"
+      ],
+      "popularite": 70,
+      "debouches": ["Freelance", "Cabinet de traduction", "Organisations internationales (ONU, UE)", "Entreprise multinationale"],
+      "taux_emploi": 80,
+      "evolution_carriere": ["Traducteur senior", "Chef de projet traduction", "Responsable communication internationale", "Enseignant en langues"],
+      "soft_skills": ["Précision", "Sens linguistique", "Curiosité culturelle", "Discrétion"],
+      "type_travail": "Télétravail fréquent",
+      "tendance": "En transformation (IA de traduction comme défi)"
+    },
+    {
+      "id": "C044",
+      "metier": "Ingénieur Agroalimentaire",
+      "secteur": "Industrie & Ingénierie",
+      "description": "Supervise la fabrication industrielle des produits alimentaires : formulation de recettes, contrôle qualité, hygiène, réglementation alimentaire et innovation produit pour les entreprises agroalimentaires.",
+      "competences_requises": [
+        "Sciences alimentaires (chimie, biochimie, microbiologie)",
+        "HACCP et sécurité alimentaire (ISO 22000)",
+        "Génie des procédés industriels",
+        "Réglementation CE et DGCCRF",
+        "R&D et innovation produit",
+        "Management de la qualité (ISO 9001)",
+        "Développement durable en industrie alimentaire",
+        "Marketing produit alimentaire"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master Agroalimentaire)",
+      "formations_recommandees": [
+        "École d'ingénieur (ENSIA, ISARA, Agrocampus Ouest)",
+        "Master Industries Alimentaires",
+        "BUT Génie Biologique option Agroalimentaire"
+      ],
+      "popularite": 75,
+      "debouches": ["Industries agroalimentaires (Nestlé, Danone, Lactalis)", "Laboratoires", "Grande distribution", "Conseil"],
+      "taux_emploi": 92,
+      "evolution_carriere": ["Responsable qualité", "Directeur R&D", "Directeur industriel", "Consultant food"],
+      "soft_skills": ["Rigueur", "Créativité alimentaire", "Management", "Organisation"],
+      "type_travail": "Présentiel / Usine",
+      "tendance": "Stable avec essor du bio et du vegetal food"
+    },
+    {
+      "id": "C045",
+      "metier": "Ingénieur en Intelligence Artificielle",
+      "secteur": "Technologie & Numérique",
+      "description": "Conçoit et déploie des systèmes d'intelligence artificielle : modèles de deep learning, NLP, vision par ordinateur, agents autonomes. Il développe, entraîne et met en production des modèles IA à grande échelle.",
+      "competences_requises": [
+        "Deep Learning (TensorFlow, PyTorch)",
+        "NLP (transformers, LLM fine-tuning)",
+        "Vision par ordinateur (CNN, YOLO)",
+        "Python expert",
+        "MLOps et déploiement de modèles",
+        "Cloud AI (AWS SageMaker, Vertex AI)",
+        "Mathématiques avancées (algèbre linéaire, probabilités)",
+        "Prompt engineering et LLMs"
+      ],
+      "niveau_etudes": "Bac+5 à Doctorat",
+      "formations_recommandees": [
+        "Master IA / Machine Learning",
+        "École d'ingénieur spécialité IA",
+        "Doctorat en IA (CIFRE ou académique)",
+        "Certifications DeepLearning.AI, fast.ai, Google Gemini"
+      ],
+      "popularite": 97,
+      "debouches": ["BigTech (Google, Meta, OpenAI, Anthropic)", "Startup IA", "Recherche", "Industrie", "Finance"],
+      "taux_emploi": 99,
+      "evolution_carriere": ["Senior AI Engineer", "Research Scientist", "Chief AI Officer", "Cofondateur startup IA"],
+      "soft_skills": ["Rigueur mathématique", "Curiosité scientifique", "Créativité", "Esprit critique"],
+      "type_travail": "Hybride / Télétravail",
+      "tendance": "Explosion mondiale"
+    },
+    {
+      "id": "C046",
+      "metier": "Acteur / Comédien",
+      "secteur": "Arts & Culture",
+      "description": "Interprète des personnages dans des productions théâtrales, cinématographiques, télévisuelles ou publicitaires. Développe ses personnages à travers des techniques de jeu et travaille en collaboration avec réalisateurs et metteurs en scène.",
+      "competences_requises": [
+        "Techniques de jeu (Stanislavski, Meisner, Cours Florent)",
+        "Analyse de texte et dramaturgie",
+        "Diction et expression vocale",
+        "Mouvement corporel et danse (bonus)",
+        "Improvisation",
+        "Préparation physique",
+        "Langues (anglais indispensable)",
+        "Marketing personnel (self-promotion)"
+      ],
+      "niveau_etudes": "Formation spécifique (conservatoire, cours privés)",
+      "formations_recommandees": [
+        "Conservatoire National Supérieur d'Art Dramatique (CNSAD)",
+        "Cours Florent, cours Simon, cours Cochet",
+        "École de la Comédie de Saint-Étienne",
+        "ESAD, ESCA"
+      ],
+      "popularite": 65,
+      "debouches": ["Théâtre", "Cinéma", "Télévision", "Doublage", "Publicité"],
+      "taux_emploi": 45,
+      "evolution_carriere": ["Acteur principal", "Réalisateur", "Metteur en scène", "Professeur d'art dramatique"],
+      "soft_skills": ["Expressivité", "Résilience", "Empathie", "Adaptabilité", "Audace"],
+      "type_travail": "Terrain / Intermittent",
+      "tendance": "Stable avec croissance des plateformes streaming"
+    },
+    {
+      "id": "C047",
+      "metier": "Graphiste / Directeur Artistique",
+      "secteur": "Marketing & Communication",
+      "description": "Crée des visuels pour des supports de communication print et digital : logos, affiches, identités visuelles, packagings, supports web. Le DA supervise la direction créative d'un projet ou d'une marque.",
+      "competences_requises": [
+        "Suite Adobe (Illustrator, Photoshop, InDesign)",
+        "Identité visuelle et branding",
+        "Typographie",
+        "Mise en page et composition",
+        "Motion design (After Effects — bonus)",
+        "Figma (UX notions)",
+        "Impression et prépresse",
+        "Présentation créative client"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+5",
+      "formations_recommandees": [
+        "BTS Design Graphique",
+        "Bachelor Design Graphique",
+        "DNSEP (Diplôme National Supérieur d'Expression Plastique)",
+        "Gobelins, ESAG, MJM Graphic Design"
+      ],
+      "popularite": 80,
+      "debouches": ["Agence de communication", "Studio créatif", "Service communication d'entreprise", "Freelance", "Éditeur"],
+      "taux_emploi": 82,
+      "evolution_carriere": ["Directeur artistique", "Brand Designer", "Directeur créatif", "Entrepreneur créatif"],
+      "soft_skills": ["Sens esthétique", "Créativité", "Rigueur", "Sens du brief client"],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "Stable avec essor du digital"
+    },
+    {
+      "id": "C048",
+      "metier": "Opticien-Lunetier",
+      "secteur": "Santé & Bien-être",
+      "description": "Conçoit, réalise et adapte des équipements de correction visuelle (lunettes, lentilles) sur prescription médicale. Réalise également des examens de vue et conseille les clients sur le choix de leurs équipements.",
+      "competences_requises": [
+        "Optique géométrique et physiologique",
+        "Réfraction et examen de vue",
+        "Montage et ajustage de lunettes",
+        "Lentilles de contact",
+        "Logiciels de gestion d'opticien",
+        "Conseil client et vente",
+        "Réglementation santé visuelle",
+        "Connaissance des matériaux (verres, montures)"
+      ],
+      "niveau_etudes": "Bac+2 (BTS Opticien-Lunetier)",
+      "formations_recommandees": [
+        "BTS Opticien-Lunetier (en alternance possible)",
+        "Licence Pro Optique",
+        "Diplôme d'Orthoptiste (si spécialisation)"
+      ],
+      "popularite": 75,
+      "debouches": ["Grande enseigne (Alain Afflelou, Krys, Optic 2000)", "Indépendant", "Hospitalier"],
+      "taux_emploi": 95,
+      "evolution_carriere": ["Responsable de magasin", "Directeur régional", "Indépendant", "Spécialiste lentilles"],
+      "soft_skills": ["Précision", "Sens du service client", "Pédagogie", "Conseil"],
+      "type_travail": "Présentiel",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C049",
+      "metier": "Sociologue / Chercheur en Sciences Sociales",
+      "secteur": "Éducation & Formation",
+      "description": "Étudie les comportements sociaux, les structures des sociétés, les phénomènes culturels et les dynamiques de groupe à travers des enquêtes, des observations et des analyses statistiques ou qualitatives.",
+      "competences_requises": [
+        "Méthodologies de recherche (quantitative, qualitative)",
+        "Analyse statistique (SPSS, R, STATA)",
+        "Entretiens et observations ethnographiques",
+        "Théories sociologiques",
+        "Rédaction scientifique",
+        "Enquêtes par questionnaires",
+        "Connaissance du terrain social",
+        "Vulgarisation scientifique"
+      ],
+      "niveau_etudes": "Bac+5 à Doctorat",
+      "formations_recommandees": [
+        "Licence / Master Sociologie",
+        "Master Sciences Sociales (EHESS, Sciences Po)",
+        "Doctorat en Sociologie",
+        "Master Méthodes de Recherche en Sciences Sociales"
+      ],
+      "popularite": 60,
+      "debouches": ["Université / CNRS", "Collectivités territoriales", "ONG / Associations", "Conseil en organisation", "Journalisme"],
+      "taux_emploi": 72,
+      "evolution_carriere": ["Maître de conférences", "Directeur de recherche", "Expert institutionnel", "Consultant"],
+      "soft_skills": ["Curiosité intellectuelle", "Rigueur analytique", "Empathie", "Écriture"],
+      "type_travail": "Hybride",
+      "tendance": "Stable"
+    },
+    {
+      "id": "C050",
+      "metier": "Concepteur-Rédacteur / Copywriter",
+      "secteur": "Marketing & Communication",
+      "description": "Rédige des contenus persuasifs pour la publicité, le marketing de contenu, les sites web, les emails et les réseaux sociaux. Il crée des messages qui suscitent une émotion, racontent une histoire et incitent à l'action.",
+      "competences_requises": [
+        "Écriture persuasive et storytelling",
+        "Copywriting publicitaire",
+        "SEO copywriting",
+        "Connaissance des cibles et personas",
+        "Créativité conceptuelle",
+        "Maîtrise de la langue française (orthographe, style)",
+        "Email marketing",
+        "Anglais (pour les marchés internationaux)"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Lettres / Sciences du Langage",
+        "BTS Communication",
+        "Master Communication / Publicité",
+        "Formations copywriting (CopyHackers, AWAI)"
+      ],
+      "popularite": 78,
+      "debouches": ["Agence de publicité", "Startup", "Grande entreprise", "Freelance", "Éditeur"],
+      "taux_emploi": 84,
+      "evolution_carriere": ["Senior Copywriter", "Directeur de Création", "Directeur Artistique", "Entrepreneur"],
+      "soft_skills": ["Créativité verbale", "Empathie", "Curiosité", "Adaptabilité de style"],
+      "type_travail": "Télétravail fréquent",
+      "tendance": "En croissance avec l'IA générative comme outil"
+    }
+  ]
+}

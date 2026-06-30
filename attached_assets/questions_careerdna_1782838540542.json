@@ -1,0 +1,3921 @@
+{
+  "metadata": {
+    "name": "CareerDNA AI — Banque Complète de Questions d'Analyse de Profil",
+    "version": "2.0.0",
+    "description": "Base exhaustive de questions servant à analyser en profondeur la personnalité, les aptitudes, les valeurs, les intérêts, les compétences et le contexte de vie d'un utilisateur. Conçue pour alimenter le moteur IA CareerDNA et générer des recommandations de carrière ultra-personnalisées.",
+    "total_questions": 135,
+    "modules": 12,
+    "types_de_questions": [
+      "single_choice",
+      "multi_choice",
+      "scale",
+      "scale_bipolar",
+      "rank_top3",
+      "rank_top5",
+      "open_text",
+      "dropdown",
+      "number",
+      "boolean",
+      "image_choice",
+      "scenario"
+    ],
+    "dimensions_analysees": [
+      "Personnalité & Caractère (Big Five + extensions)",
+      "Intelligences multiples (Gardner)",
+      "Style cognitif & Apprentissage (VARK + méta-cognition)",
+      "Valeurs & Éthique professionnelle",
+      "Intérêts & Passions (RIASEC Holland)",
+      "Compétences techniques & transversales",
+      "Contexte de vie & Contraintes réelles",
+      "Objectifs & Horizon temporel",
+      "Style de travail & Collaboration",
+      "Préférences sectorielles",
+      "Potentiel entrepreneurial",
+      "Intelligence émotionnelle & Sociale"
+    ],
+    "scoring_system": {
+      "methode": "Pondération multi-dimensionnelle avec score de compatibilité par métier",
+      "poids_par_dimension": {
+        "personnalite": 0.2,
+        "aptitudes_cognitives": 0.2,
+        "valeurs": 0.15,
+        "interets": 0.15,
+        "competences": 0.12,
+        "contexte_vie": 0.08,
+        "objectifs": 0.05,
+        "style_travail": 0.05
+      },
+      "seuils_compatibilite": {
+        "tres_compatible": 80,
+        "compatible": 60,
+        "possible_avec_effort": 40,
+        "exclu": 0
+      },
+      "facteurs_eliminatoires": [
+        "Refus catégorique de la dimension principale du métier (ex: 'Je déteste le contact humain' pour médecin)",
+        "Contrainte géographique incompatible avec le métier",
+        "Niveau d'études cible inaccessible selon le contexte"
+      ],
+      "bonus_scores": [
+        "Expérience antérieure dans le domaine (+15 pts)",
+        "Passion déclarée forte (+10 pts)",
+        "Réseau déjà existant dans le secteur (+8 pts)",
+        "Certification ou formation complémentaire (+5 pts)"
+      ],
+      "livrables_generes": [
+        "Top 5 métiers compatibles avec score de compatibilité",
+        "Profil radar des compétences",
+        "Feuille de route personnalisée 12 mois",
+        "Gap analysis formations/compétences manquantes",
+        "Top 5 activités complémentaires recommandées",
+        "Données salariales personnalisées par pays ciblé",
+        "3 modèles inspirants (role models) selon le profil",
+        "Archétype de carrière (Explorer, Bâtisseur, Serviteur, Créateur, Stratège, Gardien)"
+      ]
+    }
+  },
+  "modules": [
+    {
+      "id": "M01",
+      "nom": "Identité & Contexte de Vie",
+      "description": "Comprendre qui est l'utilisateur, son environnement, ses contraintes réelles et son point de départ.",
+      "icone": "🧑",
+      "ordre": 1,
+      "questions": [
+        {
+          "id": "Q001",
+          "texte": "Quel est votre âge ?",
+          "sous_texte": "Votre âge nous aide à calibrer les recommandations de formation et les délais réalistes.",
+          "type": "number",
+          "options": {
+            "min": 14,
+            "max": 70,
+            "unite": "ans"
+          },
+          "obligatoire": true,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Détermine les contraintes temporelles et l'horizon de formation réaliste"
+        },
+        {
+          "id": "Q002",
+          "texte": "Quel est votre genre ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "homme",
+              "label": "Homme"
+            },
+            {
+              "valeur": "femme",
+              "label": "Femme"
+            },
+            {
+              "valeur": "autre",
+              "label": "Autre / Je préfère ne pas préciser"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Données statistiques et inclusion de biais genrés dans les recommandations"
+        },
+        {
+          "id": "Q003",
+          "texte": "Dans quel pays vivez-vous actuellement ?",
+          "type": "dropdown",
+          "options": [
+            "Côte d'Ivoire",
+            "Sénégal",
+            "Cameroun",
+            "Mali",
+            "Guinée",
+            "Burkina Faso",
+            "Togo",
+            "Bénin",
+            "Niger",
+            "Ghana",
+            "Nigeria",
+            "Maroc",
+            "Tunisie",
+            "Algérie",
+            "Égypte",
+            "Afrique du Sud",
+            "France",
+            "Belgique",
+            "Suisse",
+            "Canada",
+            "États-Unis",
+            "Autre"
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Filtre les opportunités d'emploi locales, les formations disponibles et les données salariales"
+        },
+        {
+          "id": "Q004",
+          "texte": "Quel est votre niveau d'études actuel ou le plus élevé atteint ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "brevet",
+              "label": "BEPC / Brevet des collèges"
+            },
+            {
+              "valeur": "bac",
+              "label": "Baccalauréat"
+            },
+            {
+              "valeur": "bac1",
+              "label": "Bac +1 (L1 / 1ère année universitaire)"
+            },
+            {
+              "valeur": "bac2",
+              "label": "Bac +2 (BTS, DUT, L2)"
+            },
+            {
+              "valeur": "bac3",
+              "label": "Bac +3 (Licence / Bachelor)"
+            },
+            {
+              "valeur": "bac4",
+              "label": "Bac +4 (Master 1 / Maîtrise)"
+            },
+            {
+              "valeur": "bac5",
+              "label": "Bac +5 (Master 2 / Grande École)"
+            },
+            {
+              "valeur": "bac8",
+              "label": "Doctorat (Bac +8)"
+            },
+            {
+              "valeur": "aucun",
+              "label": "Aucun diplôme formel"
+            },
+            {
+              "valeur": "formation_pro",
+              "label": "Formation professionnelle (CAP, BEP, certificat métier)"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Filtre les métiers accessibles sans formation complémentaire"
+        },
+        {
+          "id": "Q005",
+          "texte": "Quelle est votre situation professionnelle actuelle ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "etudiant",
+              "label": "Étudiant(e) à temps plein"
+            },
+            {
+              "valeur": "salarie",
+              "label": "Salarié(e) en poste"
+            },
+            {
+              "valeur": "independant",
+              "label": "Indépendant(e) / Freelance"
+            },
+            {
+              "valeur": "entrepreneur",
+              "label": "Entrepreneur(e) / Dirigeant(e)"
+            },
+            {
+              "valeur": "chomage",
+              "label": "En recherche d'emploi"
+            },
+            {
+              "valeur": "reconversion",
+              "label": "En reconversion professionnelle"
+            },
+            {
+              "valeur": "stage",
+              "label": "En stage ou alternance"
+            },
+            {
+              "valeur": "informel",
+              "label": "Secteur informel / Petit commerce"
+            },
+            {
+              "valeur": "inactif",
+              "label": "Inactif(ve) (parent au foyer, aidant…)"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Oriente l'urgence des recommandations et le type de parcours proposé"
+        },
+        {
+          "id": "Q006",
+          "texte": "Combien d'années d'expérience professionnelle avez-vous (tous emplois confondus) ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "0",
+              "label": "Aucune (étudiant ou sans expérience)"
+            },
+            {
+              "valeur": "1-2",
+              "label": "Moins de 2 ans"
+            },
+            {
+              "valeur": "3-5",
+              "label": "3 à 5 ans"
+            },
+            {
+              "valeur": "6-10",
+              "label": "6 à 10 ans"
+            },
+            {
+              "valeur": "11-20",
+              "label": "11 à 20 ans"
+            },
+            {
+              "valeur": "20+",
+              "label": "Plus de 20 ans"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Calibre le niveau de recommandation (junior, confirmé, senior)"
+        },
+        {
+          "id": "Q007",
+          "texte": "Avez-vous des charges familiales ou des contraintes personnelles importantes à prendre en compte ?",
+          "sous_texte": "Enfants à charge, parents à soutenir, handicap, situation de santé particulière…",
+          "type": "multi_choice",
+          "options": [
+            {
+              "valeur": "enfants",
+              "label": "J'ai des enfants à charge"
+            },
+            {
+              "valeur": "parents",
+              "label": "Je soutiens financièrement ma famille"
+            },
+            {
+              "valeur": "handicap",
+              "label": "Je vis avec un handicap ou une maladie chronique"
+            },
+            {
+              "valeur": "aidant",
+              "label": "Je suis aidant(e) d'un proche"
+            },
+            {
+              "valeur": "aucune",
+              "label": "Aucune contrainte particulière"
+            },
+            {
+              "valeur": "autre",
+              "label": "Autre contrainte"
+            }
+          ],
+          "max_choices": 5,
+          "obligatoire": false,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Filtre les formations trop longues ou les métiers nécessitant une grande mobilité"
+        },
+        {
+          "id": "Q008",
+          "texte": "Êtes-vous prêt(e) à vous déplacer ou à changer de pays pour votre carrière ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "local",
+              "label": "Non, je souhaite rester dans ma ville actuelle"
+            },
+            {
+              "valeur": "pays",
+              "label": "Je peux me déplacer dans mon pays"
+            },
+            {
+              "valeur": "afrique",
+              "label": "Je suis prêt(e) à partir en Afrique"
+            },
+            {
+              "valeur": "international",
+              "label": "Je suis ouvert(e) à l'international (Europe, Amérique, Asie…)"
+            },
+            {
+              "valeur": "partout",
+              "label": "Je suis prêt(e) à aller partout où les opportunités se trouvent"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Élargit ou restreint le bassin d'opportunités recommandées"
+        },
+        {
+          "id": "Q009",
+          "texte": "Quel salaire mensuel net visez-vous dans les 3 prochaines années ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "150-300k",
+              "label": "150 000 – 300 000 FCFA / mois (survie / démarrage)"
+            },
+            {
+              "valeur": "300-600k",
+              "label": "300 000 – 600 000 FCFA / mois (confort)"
+            },
+            {
+              "valeur": "600k-1m",
+              "label": "600 000 – 1 000 000 FCFA / mois (ambition)"
+            },
+            {
+              "valeur": "1-3m",
+              "label": "1 000 000 – 3 000 000 FCFA / mois (haute performance)"
+            },
+            {
+              "valeur": "3m+",
+              "label": "Plus de 3 000 000 FCFA / mois (top 1%)"
+            },
+            {
+              "valeur": "non_prioritaire",
+              "label": "L'argent n'est pas ma priorité principale"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Filtre les métiers dont le plafond salarial est incompatible avec l'objectif"
+        },
+        {
+          "id": "Q010",
+          "texte": "Quelles langues maîtrisez-vous ?",
+          "type": "multi_choice",
+          "options": [
+            {
+              "valeur": "francais",
+              "label": "Français (langue maternelle ou très bonne maîtrise)"
+            },
+            {
+              "valeur": "anglais_pro",
+              "label": "Anglais professionnel (C1/C2)"
+            },
+            {
+              "valeur": "anglais_moyen",
+              "label": "Anglais intermédiaire (A2/B1/B2)"
+            },
+            {
+              "valeur": "espagnol",
+              "label": "Espagnol"
+            },
+            {
+              "valeur": "arabe",
+              "label": "Arabe"
+            },
+            {
+              "valeur": "portugais",
+              "label": "Portugais"
+            },
+            {
+              "valeur": "chinois",
+              "label": "Mandarin / Chinois"
+            },
+            {
+              "valeur": "dioula",
+              "label": "Dioula / Bambara"
+            },
+            {
+              "valeur": "autre_africaine",
+              "label": "Autre langue africaine"
+            },
+            {
+              "valeur": "autre",
+              "label": "Autre langue"
+            }
+          ],
+          "max_choices": 8,
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "L'anglais professionnel multiplie les opportunités et le potentiel salarial"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "nom": "Personnalité & Traits de Caractère",
+      "description": "Analyser les traits de personnalité profonds selon le modèle Big Five et des dimensions complémentaires essentielles pour l'orientation professionnelle.",
+      "icone": "🧠",
+      "ordre": 2,
+      "questions": [
+        {
+          "id": "Q011",
+          "texte": "Dans un groupe, quel rôle prenez-vous naturellement ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "leader_formel",
+              "label": "Je prends la tête du groupe spontanément"
+            },
+            {
+              "valeur": "leader_informel",
+              "label": "Je deviens une référence sans en avoir le titre"
+            },
+            {
+              "valeur": "executant_efficace",
+              "label": "Je préfère exécuter les décisions que les prendre"
+            },
+            {
+              "valeur": "specialiste",
+              "label": "Je contribue via mon expertise plutôt que par le leadership"
+            },
+            {
+              "valeur": "mediateur",
+              "label": "Je joue souvent le rôle de médiateur / pacificateur"
+            },
+            {
+              "valeur": "observateur",
+              "label": "J'observe avant d'intervenir, je parle rarement mais pertinemment"
+            },
+            {
+              "valeur": "createur_idees",
+              "label": "Je génère les idées que les autres mettent en œuvre"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Indicateur leadership (Big Five: dominance), oriente vers métiers managériaux ou d'expertise"
+        },
+        {
+          "id": "Q012",
+          "texte": "Comment vous rechargez-vous en énergie ?",
+          "sous_texte": "Pensez à ce qui vous dynamise vraiment, pas à ce que vous faites par obligation.",
+          "type": "scale_bipolar",
+          "pole_gauche": "Je me ressource dans la solitude et les activités calmes",
+          "pole_droit": "Je me ressource en étant entouré(e) et en interagissant avec d'autres",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Extraversion/Introversion (Big Five) — oriente vers métiers de contact ou d'analyse"
+        },
+        {
+          "id": "Q013",
+          "texte": "Comment réagissez-vous face à un changement important et soudain dans votre vie ou votre travail ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "tres_positif",
+              "label": "Je suis enthousiaste — le changement est une opportunité"
+            },
+            {
+              "valeur": "adapte_bien",
+              "label": "Je m'adapte assez bien, même si ça prend un peu de temps"
+            },
+            {
+              "valeur": "accepte_difficilement",
+              "label": "J'accepte le changement mais j'ai besoin d'un temps d'adaptation"
+            },
+            {
+              "valeur": "difficile",
+              "label": "Le changement me perturbe significativement"
+            },
+            {
+              "valeur": "tres_difficile",
+              "label": "Le changement brutal est une grande source de stress pour moi"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Ouverture au changement — détermine compatibilité avec métiers évolutifs vs stables"
+        },
+        {
+          "id": "Q014",
+          "texte": "Quel style de travail vous décrit le mieux ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "planifie",
+              "label": "Je planifie tout à l'avance et je suis mon plan strictement"
+            },
+            {
+              "valeur": "flexible",
+              "label": "Je planifie mais je m'adapte facilement selon les situations"
+            },
+            {
+              "valeur": "spontane",
+              "label": "Je préfère réagir aux événements plutôt que d'anticiper"
+            },
+            {
+              "valeur": "intuitif",
+              "label": "Je fais confiance à mon intuition plus qu'aux plans détaillés"
+            },
+            {
+              "valeur": "iteratif",
+              "label": "J'essaie, j'échoue, j'apprends, je recommence (approche agile)"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Conscienciosité (Big Five) — oriente vers métiers de rigueur vs métiers d'improvisation"
+        },
+        {
+          "id": "Q015",
+          "texte": "Face aux règles et procédures établies, vous êtes plutôt…",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "conformiste",
+              "label": "Je les respecte scrupuleusement — elles existent pour une bonne raison"
+            },
+            {
+              "valeur": "pragmatique",
+              "label": "Je les suis quand elles ont du sens, mais je les questionne si nécessaire"
+            },
+            {
+              "valeur": "reformateur",
+              "label": "Je cherche à améliorer les règles plutôt qu'à simplement les suivre"
+            },
+            {
+              "valeur": "transgresseur_constructif",
+              "label": "J'enfreins les règles quand je pense que c'est utile — les règles bloquent l'innovation"
+            },
+            {
+              "valeur": "createur_regles",
+              "label": "Je préfère créer mes propres règles et systèmes"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Rapport à l'autorité — crucial pour secteur public vs startup, entrepreneur vs salarié"
+        },
+        {
+          "id": "Q016",
+          "texte": "Quand vous devez défendre une opinion face à quelqu'un en désaccord, vous…",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "cedez",
+              "label": "Je cède souvent pour éviter le conflit, même si j'ai raison"
+            },
+            {
+              "valeur": "cherchez_compromis",
+              "label": "Je cherche un terrain d'entente sans imposer mon point de vue"
+            },
+            {
+              "valeur": "argumentez",
+              "label": "J'argumente calmement et je reste ferme sur mes convictions"
+            },
+            {
+              "valeur": "convainquez",
+              "label": "Je m'assure de convaincre l'autre — j'utilise tous les arguments nécessaires"
+            },
+            {
+              "valeur": "imposez",
+              "label": "Je maintiens ma position fermement, parfois au prix du relationnel"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Assertivité — essentielle pour métiers de négociation, leadership, commercial"
+        },
+        {
+          "id": "Q017",
+          "texte": "Comment gérez-vous vos émotions dans des situations professionnelles difficiles (deadline, conflit, échec) ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "tres_stable",
+              "label": "Je reste calme et rationnel, les émotions ne m'envahissent presque pas"
+            },
+            {
+              "valeur": "stable",
+              "label": "Je peux ressentir des émotions fortes mais je les maîtrise bien"
+            },
+            {
+              "valeur": "variable",
+              "label": "Parfois les émotions prennent le dessus, mais je récupère vite"
+            },
+            {
+              "valeur": "intense",
+              "label": "Mes émotions sont souvent intenses et influencent mes décisions"
+            },
+            {
+              "valeur": "tres_emotif",
+              "label": "Je suis très sensible émotionnellement — les situations difficiles me touchent profondément"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Stabilité émotionnelle (Névrosisme inversé Big Five) — déterminant pour métiers de pression"
+        },
+        {
+          "id": "Q018",
+          "texte": "Quel environnement de travail vous correspond le mieux ? (choisissez jusqu'à 2)",
+          "type": "multi_choice",
+          "max_choices": 2,
+          "options": [
+            {
+              "valeur": "bureau_calme",
+              "label": "Bureau calme, individuel, sans interruptions"
+            },
+            {
+              "valeur": "open_space",
+              "label": "Open space dynamique avec beaucoup d'interactions"
+            },
+            {
+              "valeur": "teletravail",
+              "label": "Télétravail complet depuis chez moi"
+            },
+            {
+              "valeur": "terrain",
+              "label": "Sur le terrain, en déplacement, en extérieur"
+            },
+            {
+              "valeur": "labo_atelier",
+              "label": "Laboratoire, atelier, environnement technique"
+            },
+            {
+              "valeur": "contact_public",
+              "label": "En contact direct et constant avec des clients / patients / élèves"
+            },
+            {
+              "valeur": "hybride",
+              "label": "Hybride : quelques jours au bureau, quelques jours à distance"
+            },
+            {
+              "valeur": "coworking",
+              "label": "Espaces de coworking / environnements créatifs partagés"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Filtre l'environnement de travail dans les recommandations métiers"
+        },
+        {
+          "id": "Q019",
+          "texte": "Quelle affirmation décrit le mieux votre rapport à la rigueur et à l'organisation ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "tres_rigoureux",
+              "label": "Je suis très rigoureux(se) — je classe, range et planifie tout naturellement"
+            },
+            {
+              "valeur": "rigoureux_quand_besoin",
+              "label": "Je suis rigoureux(se) quand la tâche l'exige, mais je n'en fais pas une religion"
+            },
+            {
+              "valeur": "creatif_desordre",
+              "label": "Mon bureau semble en désordre mais j'ai un système personnel qui fonctionne"
+            },
+            {
+              "valeur": "besoin_aide",
+              "label": "L'organisation n'est pas mon point fort — j'ai besoin d'outils ou de quelqu'un pour m'aider"
+            },
+            {
+              "valeur": "desorganise",
+              "label": "Je suis naturellement peu organisé(e) et j'assume cette caractéristique"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Conscienciosité — crucial pour distinguer les métiers créatifs des métiers analytiques"
+        },
+        {
+          "id": "Q020",
+          "texte": "Comment réagissez-vous face à l'échec ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "rebondit_vite",
+              "label": "Je l'analyse brièvement et je rebondis rapidement sans me morfondre"
+            },
+            {
+              "valeur": "apprend_continue",
+              "label": "J'en tire des leçons, je mets du temps mais je continue"
+            },
+            {
+              "valeur": "affecte_mais_surmonte",
+              "label": "L'échec m'affecte significativement, mais je finis par me relever"
+            },
+            {
+              "valeur": "demotivant",
+              "label": "L'échec me décourage durablement et remet en question mes capacités"
+            },
+            {
+              "valeur": "evite_risques",
+              "label": "Pour éviter l'échec, je préfère ne pas prendre de risques"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Résilience — déterminant pour l'entrepreneuriat et les métiers à haute pression"
+        },
+        {
+          "id": "Q021",
+          "texte": "Quel est votre rapport au risque ?",
+          "type": "scale",
+          "pole_gauche": "Je fuis le risque — la sécurité avant tout",
+          "pole_droit": "J'adore le risque — pas de gain sans prise de risque",
+          "echelle": 10,
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Appétit au risque — filtre entrepreneur/trader vs fonctionnaire/salarié stable"
+        },
+        {
+          "id": "Q022",
+          "texte": "Avez-vous tendance à être plutôt compétitif(ve) ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "tres_competitif",
+              "label": "Très compétitif(ve) — je veux être le/la meilleur(e) dans ce que je fais"
+            },
+            {
+              "valeur": "competitif",
+              "label": "Assez compétitif(ve) — j'aime me surpasser par rapport à mes anciens résultats"
+            },
+            {
+              "valeur": "collaboratif",
+              "label": "Je préfère collaborer plutôt que compétitionner"
+            },
+            {
+              "valeur": "non_competitif",
+              "label": "La compétition ne m'intéresse pas — je vise l'excellence personnelle uniquement"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Orientation compétitive — essentielle pour sport, business, trading, droit"
+        },
+        {
+          "id": "Q023",
+          "texte": "Complétez cette phrase : 'Mon principal moteur dans la vie, c'est…'",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "impact_social",
+              "label": "…avoir un impact positif sur les autres et sur le monde"
+            },
+            {
+              "valeur": "reussite_financiere",
+              "label": "…la réussite financière et l'indépendance économique"
+            },
+            {
+              "valeur": "excellence_craft",
+              "label": "…maîtriser parfaitement mon métier et y exceller"
+            },
+            {
+              "valeur": "liberte",
+              "label": "…la liberté : choisir mon temps, mes projets, mon mode de vie"
+            },
+            {
+              "valeur": "reconnaissance",
+              "label": "…être reconnu(e) et respecté(e) pour ce que j'accomplis"
+            },
+            {
+              "valeur": "creation",
+              "label": "…créer des choses nouvelles qui n'existaient pas avant moi"
+            },
+            {
+              "valeur": "connexion",
+              "label": "…les relations humaines profondes et la communauté"
+            },
+            {
+              "valeur": "connaissance",
+              "label": "…apprendre et comprendre sans cesse — la quête de connaissance"
+            },
+            {
+              "valeur": "securite",
+              "label": "…la stabilité et la sécurité pour moi et les miens"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Motivation profonde (driver principal) — filtre les secteurs les plus alignés"
+        },
+        {
+          "id": "Q024",
+          "texte": "Dans quelle mesure vous souciez-vous de l'opinion des autres sur votre carrière ?",
+          "type": "scale",
+          "pole_gauche": "Je m'en moque complètement — je suis ma propre voie",
+          "pole_droit": "L'opinion des autres est très importante dans mes choix",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Autonomie vs conformisme social — détermine l'alignement possible avec les aspirations réelles"
+        },
+        {
+          "id": "Q025",
+          "texte": "Quand vous devez apprendre quelque chose de nouveau, vous…",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "plongez_directement",
+              "label": "Je plonge directement dans la pratique — j'apprends en faisant"
+            },
+            {
+              "valeur": "theorie_dabord",
+              "label": "Je lis et comprends la théorie avant de pratiquer"
+            },
+            {
+              "valeur": "observation",
+              "label": "J'observe quelqu'un de compétent avant d'essayer moi-même"
+            },
+            {
+              "valeur": "apprentissage_social",
+              "label": "J'apprends mieux en groupe, avec des interactions et des discussions"
+            },
+            {
+              "valeur": "decompose",
+              "label": "Je décompose le sujet en petites parties et avance progressivement"
+            },
+            {
+              "valeur": "intuition",
+              "label": "J'avance à l'intuition, je lis peu et je teste beaucoup"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Style d'apprentissage — aligne avec les méthodes de formation recommandées"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "nom": "Intelligences & Aptitudes Naturelles",
+      "description": "Identifier les formes d'intelligence dominantes selon la théorie des intelligences multiples de Howard Gardner, enrichie de questions sur le style cognitif.",
+      "icone": "💡",
+      "ordre": 3,
+      "questions": [
+        {
+          "id": "Q026",
+          "texte": "Quelle activité vous a toujours semblé naturellement facile, comme si votre cerveau était 'câblé' pour ça ?",
+          "type": "multi_choice",
+          "max_choices": 3,
+          "options": [
+            {
+              "valeur": "logique_maths",
+              "label": "Résoudre des problèmes logiques et mathématiques"
+            },
+            {
+              "valeur": "langage_mots",
+              "label": "Jouer avec les mots, écrire, lire, argumenter"
+            },
+            {
+              "valeur": "musique_rythme",
+              "label": "Entendre des rythmes, mémoriser des mélodies, analyser le son"
+            },
+            {
+              "valeur": "espace_visuel",
+              "label": "Visualiser des objets en 3D, lire des cartes, dessiner, imaginer des espaces"
+            },
+            {
+              "valeur": "corps_mouvement",
+              "label": "Maîtriser votre corps, vos mains, faire du sport ou de l'artisanat avec habileté"
+            },
+            {
+              "valeur": "nature_biologie",
+              "label": "Reconnaître, classifier et comprendre les plantes, animaux et systèmes naturels"
+            },
+            {
+              "valeur": "introspection",
+              "label": "Vous analyser vous-même, comprendre vos émotions et motivations"
+            },
+            {
+              "valeur": "relations_humaines",
+              "label": "Comprendre les autres, lire leurs émotions, les motiver"
+            },
+            {
+              "valeur": "systemes_abstraits",
+              "label": "Voir des patterns abstraits, des connexions cachées entre les choses"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Intelligences multiples Gardner — base principale du scoring aptitudes"
+        },
+        {
+          "id": "Q027",
+          "texte": "Quel style d'apprentissage vous correspond le mieux ?",
+          "sous_texte": "Choisissez le mode avec lequel vous retenez le mieux et apprenez le plus vite.",
+          "type": "rank_top3",
+          "options": [
+            {
+              "valeur": "visuel",
+              "label": "Visuel — j'apprends mieux avec des schémas, graphiques, vidéos, images"
+            },
+            {
+              "valeur": "auditif",
+              "label": "Auditif — j'apprends mieux en écoutant, en discutant, via des podcasts"
+            },
+            {
+              "valeur": "kinesthesique",
+              "label": "Kinesthésique — j'apprends mieux par la pratique, l'expérimentation, le mouvement"
+            },
+            {
+              "valeur": "lecture_ecriture",
+              "label": "Lecture/Écriture — j'apprends mieux en lisant des textes et en prenant des notes"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "VARK — aligne les recommandations de formation avec le style d'apprentissage"
+        },
+        {
+          "id": "Q028",
+          "texte": "Dans vos études, quelles matières étaient naturellement vos points forts ? (choisissez toutes celles qui s'appliquent)",
+          "type": "multi_choice",
+          "max_choices": 6,
+          "options": [
+            {
+              "valeur": "mathematiques",
+              "label": "Mathématiques"
+            },
+            {
+              "valeur": "physique_chimie",
+              "label": "Physique-Chimie"
+            },
+            {
+              "valeur": "biologie_svt",
+              "label": "Biologie / SVT / Sciences de la vie"
+            },
+            {
+              "valeur": "francais_litterature",
+              "label": "Français / Littérature / Langues"
+            },
+            {
+              "valeur": "histoire_geo",
+              "label": "Histoire-Géographie / Sciences sociales"
+            },
+            {
+              "valeur": "philosophie",
+              "label": "Philosophie / Éthique"
+            },
+            {
+              "valeur": "informatique",
+              "label": "Informatique / Technologie"
+            },
+            {
+              "valeur": "arts_plastiques",
+              "label": "Arts plastiques / Musique / Arts du spectacle"
+            },
+            {
+              "valeur": "sport_eps",
+              "label": "Sport / EPS"
+            },
+            {
+              "valeur": "economie_gestion",
+              "label": "Économie / Gestion / Comptabilité"
+            },
+            {
+              "valeur": "droit",
+              "label": "Droit / Sciences politiques"
+            },
+            {
+              "valeur": "aucune_particuliere",
+              "label": "Aucune matière n'était vraiment mon point fort"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Corrèle avec les clusters de métiers par domaine académique"
+        },
+        {
+          "id": "Q029",
+          "texte": "Quel type de problème résolvez-vous le mieux naturellement ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "abstrait_logique",
+              "label": "Problèmes abstraits et logiques (algorithmes, équations, déductions)"
+            },
+            {
+              "valeur": "humains_relationnels",
+              "label": "Problèmes humains (conflits, motivation, communication)"
+            },
+            {
+              "valeur": "createurs_esthetiques",
+              "label": "Problèmes créatifs (design, narration, expression artistique)"
+            },
+            {
+              "valeur": "concrets_manuels",
+              "label": "Problèmes concrets et manuels (réparer, construire, assembler)"
+            },
+            {
+              "valeur": "systemiques",
+              "label": "Problèmes complexes et systémiques (organisation, stratégie, architecture)"
+            },
+            {
+              "valeur": "empiriques",
+              "label": "Problèmes empiriques et scientifiques (observer, tester des hypothèses, analyser des données)"
+            },
+            {
+              "valeur": "commerciaux",
+              "label": "Problèmes commerciaux (vendre, négocier, convaincre, trouver des opportunités)"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Style de résolution de problèmes — déterminant pour le cluster de métiers"
+        },
+        {
+          "id": "Q030",
+          "texte": "Comment qualifieriez-vous votre rapport aux détails ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Je suis très attentif(ve) aux détails — rien ne m'échappe",
+          "pole_droit": "Je préfère la vue d'ensemble — les détails m'ennuient",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Détail vs big picture — essentiel pour distinguer comptable/chirurgien vs stratège/entrepreneur"
+        },
+        {
+          "id": "Q031",
+          "texte": "Quel type de mémoire est votre point fort ?",
+          "type": "multi_choice",
+          "max_choices": 2,
+          "options": [
+            {
+              "valeur": "visuelle",
+              "label": "Mémoire visuelle — je retiens ce que j'ai vu (images, couleurs, schémas)"
+            },
+            {
+              "valeur": "auditive",
+              "label": "Mémoire auditive — je retiens ce que j'ai entendu (voix, sons, mélodies)"
+            },
+            {
+              "valeur": "semantique",
+              "label": "Mémoire sémantique — je retiens le sens et les concepts"
+            },
+            {
+              "valeur": "episodique",
+              "label": "Mémoire épisodique — je retiens les histoires, anecdotes, situations vécues"
+            },
+            {
+              "valeur": "procedurale",
+              "label": "Mémoire procédurale — je retiens les gestes et les procédures par la pratique"
+            },
+            {
+              "valeur": "spatiale",
+              "label": "Mémoire spatiale — je retiens les lieux, les trajets, les positions"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Confirme le profil d'intelligence dominant"
+        },
+        {
+          "id": "Q032",
+          "texte": "À quelle vitesse pensez-vous et travaillez-vous généralement ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "tres_rapide_surface",
+              "label": "Très vite — je traite beaucoup d'informations simultanément, parfois superficiellement"
+            },
+            {
+              "valeur": "rapide_efficace",
+              "label": "Rapidement et efficacement — vitesse ET profondeur"
+            },
+            {
+              "valeur": "lent_profond",
+              "label": "Lentement mais profondément — je prends le temps d'analyser avant d'agir"
+            },
+            {
+              "valeur": "variable",
+              "label": "Cela dépend du sujet — je suis rapide dans mes domaines de confort, lent ailleurs"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Vitesse vs profondeur cognitive — oriente vers métiers d'analyse lente vs décision rapide"
+        },
+        {
+          "id": "Q033",
+          "texte": "Êtes-vous plutôt à l'aise avec le travail en autonomie totale ?",
+          "type": "scale",
+          "pole_gauche": "J'ai besoin de cadre et de directives claires",
+          "pole_droit": "Je m'épanouis dans une totale liberté d'organisation",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Autonomie cognitive — distingue les profils freelance/entrepreneur des profils salariés encadrés"
+        },
+        {
+          "id": "Q034",
+          "texte": "Pensez-vous être une personne plutôt créative ?",
+          "type": "scale",
+          "pole_gauche": "Non — je suis meilleur(e) pour exécuter et optimiser que pour inventer",
+          "pole_droit": "Oui — j'ai constamment de nouvelles idées et j'aime innover",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Créativité — différencie les profils exécutants des profils innovateurs"
+        },
+        {
+          "id": "Q035",
+          "texte": "Votre orientation naturelle selon le modèle RIASEC est…",
+          "sous_texte": "Choisissez les 2 profils qui vous ressemblent le plus.",
+          "type": "multi_choice",
+          "max_choices": 2,
+          "options": [
+            {
+              "valeur": "realiste",
+              "label": "🔧 Réaliste — j'aime travailler de mes mains, en plein air ou avec des machines"
+            },
+            {
+              "valeur": "investigateur",
+              "label": "🔬 Investigateur — j'aime analyser, rechercher, résoudre des problèmes intellectuels"
+            },
+            {
+              "valeur": "artistique",
+              "label": "🎨 Artistique — j'aime créer, m'exprimer librement, innover sans règles strictes"
+            },
+            {
+              "valeur": "social",
+              "label": "🤝 Social — j'aime aider, enseigner, soigner, accompagner les autres"
+            },
+            {
+              "valeur": "entreprenant",
+              "label": "🚀 Entreprenant — j'aime convaincre, diriger, vendre, lancer des projets"
+            },
+            {
+              "valeur": "conventionnel",
+              "label": "📊 Conventionnel — j'aime l'ordre, les données, les procédures et l'organisation"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Code Holland RIASEC — l'un des systèmes d'orientation les plus validés scientifiquement"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "nom": "Valeurs & Sens au Travail",
+      "description": "Comprendre ce qui donne du sens au travail pour l'utilisateur, ses valeurs profondes et ce qu'il refuse catégoriquement.",
+      "icone": "⚖️",
+      "ordre": 4,
+      "questions": [
+        {
+          "id": "Q036",
+          "texte": "Parmi ces valeurs professionnelles, classez vos 3 priorités absolues :",
+          "type": "rank_top3",
+          "options": [
+            {
+              "valeur": "autonomie",
+              "label": "Autonomie — choisir comment et quand je travaille"
+            },
+            {
+              "valeur": "impact",
+              "label": "Impact — contribuer à quelque chose qui dépasse mon propre intérêt"
+            },
+            {
+              "valeur": "remuneration",
+              "label": "Rémunération — être très bien payé pour mon travail"
+            },
+            {
+              "valeur": "apprentissage",
+              "label": "Apprentissage — évoluer et apprendre en permanence"
+            },
+            {
+              "valeur": "securite",
+              "label": "Sécurité — avoir un emploi stable et prévisible"
+            },
+            {
+              "valeur": "reconnaissance",
+              "label": "Reconnaissance — être respecté et valorisé dans mon travail"
+            },
+            {
+              "valeur": "equilibre",
+              "label": "Équilibre vie-travail — ne jamais sacrifier ma vie personnelle"
+            },
+            {
+              "valeur": "ambiance",
+              "label": "Ambiance — travailler avec des personnes que j'apprécie"
+            },
+            {
+              "valeur": "leadership",
+              "label": "Leadership — avoir du pouvoir et de l'influence"
+            },
+            {
+              "valeur": "creativite",
+              "label": "Créativité — avoir la liberté d'innover et d'expérimenter"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Valeurs de travail — filtre des clusters de métiers selon les priorités déclarées"
+        },
+        {
+          "id": "Q037",
+          "texte": "Quel type d'organisation vous correspond le mieux ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "grande_entreprise",
+              "label": "Grande entreprise — structure, ressources, sécurité, évolution balisée"
+            },
+            {
+              "valeur": "pme",
+              "label": "PME / ETI — polyvalence, proximité, impact visible"
+            },
+            {
+              "valeur": "startup",
+              "label": "Startup — vitesse, innovation, risque, potentiel de croissance rapide"
+            },
+            {
+              "valeur": "independant",
+              "label": "Indépendant — liberté totale, je travaille seul ou je choisis mes clients"
+            },
+            {
+              "valeur": "public",
+              "label": "Secteur public / ONG — mission de service, stabilité, impact social"
+            },
+            {
+              "valeur": "propre_entreprise",
+              "label": "Ma propre entreprise — je veux créer et contrôler mon environnement de A à Z"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Type de structure — filtre direct sur les recommandations d'environnement de travail"
+        },
+        {
+          "id": "Q038",
+          "texte": "Qu'est-ce qui vous donne le plus de satisfaction dans votre travail ?",
+          "type": "rank_top3",
+          "options": [
+            {
+              "valeur": "probleme_resolu",
+              "label": "Résoudre un problème difficile que personne n'avait résolu avant"
+            },
+            {
+              "valeur": "impact_visible",
+              "label": "Voir l'impact concret de mon travail sur la vie des gens"
+            },
+            {
+              "valeur": "creation_quelque_chose",
+              "label": "Avoir créé quelque chose qui n'existait pas"
+            },
+            {
+              "valeur": "reconnaissance_pairs",
+              "label": "La reconnaissance de mes collègues et supérieurs"
+            },
+            {
+              "valeur": "argent_gagne",
+              "label": "Avoir bien gagné ma vie ce mois"
+            },
+            {
+              "valeur": "appris_quelque_chose",
+              "label": "Avoir appris quelque chose de nouveau"
+            },
+            {
+              "valeur": "relation_construite",
+              "label": "Avoir aidé ou accompagné quelqu'un avec succès"
+            },
+            {
+              "valeur": "systeme_ameliore",
+              "label": "Avoir amélioré un processus ou une organisation"
+            },
+            {
+              "valeur": "objectif_depasse",
+              "label": "Avoir dépassé mes propres objectifs"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Source de satisfaction — renforce le scoring des métiers alignés avec ces sources"
+        },
+        {
+          "id": "Q039",
+          "texte": "Y a-t-il quelque chose que vous refusez catégoriquement de faire dans un cadre professionnel ?",
+          "type": "multi_choice",
+          "max_choices": 5,
+          "options": [
+            {
+              "valeur": "vente_pression",
+              "label": "Vendre sous pression ou manipuler des clients"
+            },
+            {
+              "valeur": "hierarchie_rigide",
+              "label": "Travailler dans une hiérarchie très rigide et autoritaire"
+            },
+            {
+              "valeur": "contact_mort",
+              "label": "Être en contact avec la mort, le sang ou la maladie"
+            },
+            {
+              "valeur": "travail_physique",
+              "label": "Faire un travail physiquement difficile ou salissant"
+            },
+            {
+              "valeur": "bureau_sedentaire",
+              "label": "Rester assis(e) derrière un bureau toute la journée"
+            },
+            {
+              "valeur": "repetitif",
+              "label": "Faire des tâches répétitives sans variation"
+            },
+            {
+              "valeur": "pression_extreme",
+              "label": "Travailler sous pression extrême et chronique"
+            },
+            {
+              "valeur": "voyages_frequents",
+              "label": "Voyager trop souvent ou être souvent séparé(e) de ma famille"
+            },
+            {
+              "valeur": "sans_sens",
+              "label": "Travailler pour une entreprise dont je ne partage pas les valeurs"
+            },
+            {
+              "valeur": "jugement_public",
+              "label": "Être jugé(e) ou évalué(e) publiquement en permanence"
+            },
+            {
+              "valeur": "aucun_refus",
+              "label": "Je n'ai pas de refus catégorique — j'accepte les compromis nécessaires"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Anti-valeurs — facteurs éliminatoires appliqués sur la liste des métiers"
+        },
+        {
+          "id": "Q040",
+          "texte": "Comment définissez-vous personnellement la réussite professionnelle ?",
+          "type": "open_text",
+          "longueur_max": 400,
+          "placeholder": "Ex: Pour moi, réussir c'est avoir la liberté de choisir mes projets tout en gagnant suffisamment pour offrir une bonne vie à ma famille…",
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Analyse sémantique pour identifier les valeurs et les dimensions de réussite implicites"
+        },
+        {
+          "id": "Q041",
+          "texte": "Quel est votre rapport à l'argent ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "finalite_principale",
+              "label": "L'argent est ma finalité principale — je veux être riche"
+            },
+            {
+              "valeur": "liberte_outil",
+              "label": "L'argent est un outil de liberté — j'en veux assez pour ne pas dépendre de personne"
+            },
+            {
+              "valeur": "confort",
+              "label": "Je veux un confort honnête — bien vivre sans être obsédé(e) par l'argent"
+            },
+            {
+              "valeur": "securite",
+              "label": "L'argent représente surtout la sécurité — ne jamais manquer"
+            },
+            {
+              "valeur": "secondaire",
+              "label": "L'argent est secondaire — je préfère faire un travail qui a du sens même moins bien payé"
+            },
+            {
+              "valeur": "investissement",
+              "label": "L'argent est un moyen d'investir et de créer plus d'argent — je pense capital et patrimoine"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Rapport à l'argent — calibre les recommandations salariales et l'orientation entrepreneur vs salarié"
+        },
+        {
+          "id": "Q042",
+          "texte": "Le prestige et la notoriété de votre métier sont-ils importants pour vous ?",
+          "type": "scale",
+          "pole_gauche": "Pas du tout — je préfère travailler dans l'ombre",
+          "pole_droit": "Très important — je veux une carrière reconnue et valorisée socialement",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Besoin de prestige — favorise les métiers à haute visibilité sociale"
+        },
+        {
+          "id": "Q043",
+          "texte": "Souhaitez-vous que votre travail contribue à résoudre de grands problèmes sociaux ou environnementaux ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "imperatif",
+              "label": "Oui, c'est impératif — je ne pourrais pas travailler sans mission sociale ou écologique"
+            },
+            {
+              "valeur": "important",
+              "label": "Oui, c'est important mais pas rédhibitoire"
+            },
+            {
+              "valeur": "bonus",
+              "label": "Ce serait un bonus appréciable, mais pas une priorité"
+            },
+            {
+              "valeur": "indifferent",
+              "label": "Non, je sépare clairement mes valeurs personnelles et mon travail"
+            },
+            {
+              "valeur": "non",
+              "label": "Non — je suis focalisé(e) sur ma propre performance et ma réussite individuelle"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Impact social — renforce les secteurs ONG, santé, éducation, environnement"
+        },
+        {
+          "id": "Q044",
+          "texte": "Quel est votre rapport à l'équilibre entre vie professionnelle et vie personnelle ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "travail_prioritaire",
+              "label": "Je suis prêt(e) à tout sacrifier pour ma carrière, au moins pendant quelques années"
+            },
+            {
+              "valeur": "ambitieux_equilibre",
+              "label": "Je veux réussir ET bien vivre — je refuse de choisir"
+            },
+            {
+              "valeur": "equilibre_prioritaire",
+              "label": "L'équilibre est ma priorité — le travail ne doit pas empiéter sur ma vie personnelle"
+            },
+            {
+              "valeur": "flexible",
+              "label": "Ça dépend des phases de vie — je m'adapte selon les circonstances"
+            },
+            {
+              "valeur": "integration_totale",
+              "label": "Je n'ai pas de séparation claire — j'aime que travail et vie personnelle se mélangent"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Équilibre vie-travail — filtre les métiers à haute pression (trading, chirurgie) vs bien-être"
+        },
+        {
+          "id": "Q045",
+          "texte": "Comment vous positionnez-vous par rapport au pouvoir et à l'influence sur les autres ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "recherche_pouvoir",
+              "label": "Je recherche le pouvoir — avoir de l'influence sur les décisions me motive profondément"
+            },
+            {
+              "valeur": "influence_expertise",
+              "label": "Je préfère l'influence par l'expertise plutôt que par la hiérarchie"
+            },
+            {
+              "valeur": "influence_douce",
+              "label": "J'influence de manière douce — par la persuasion et l'exemple"
+            },
+            {
+              "valeur": "indifferent_pouvoir",
+              "label": "Le pouvoir ne m'intéresse pas — je préfère l'excellence dans ma tâche"
+            },
+            {
+              "valeur": "fuit_pouvoir",
+              "label": "Je fuis les positions de pouvoir — trop de responsabilités et de pressions"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Rapport au pouvoir — différencie les profils managériaux des profils experts"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "nom": "Intérêts & Passions",
+      "description": "Identifier les domaines qui fascinent naturellement l'utilisateur, ses sources de plaisir intrinsèque et les activités dans lesquelles il entre en état de 'flow'.",
+      "icone": "❤️",
+      "ordre": 5,
+      "questions": [
+        {
+          "id": "Q046",
+          "texte": "Quels sont vos loisirs et activités préférés en dehors du travail ? (choisissez tous ceux qui s'appliquent)",
+          "type": "multi_choice",
+          "max_choices": 8,
+          "options": [
+            {
+              "valeur": "lecture",
+              "label": "Lecture (livres, articles, essais)"
+            },
+            {
+              "valeur": "sport",
+              "label": "Sport et activité physique"
+            },
+            {
+              "valeur": "musique",
+              "label": "Musique (écoute ou pratique)"
+            },
+            {
+              "valeur": "art_creation",
+              "label": "Arts et création (dessin, peinture, photo, artisanat)"
+            },
+            {
+              "valeur": "gaming",
+              "label": "Jeux vidéo"
+            },
+            {
+              "valeur": "cuisine",
+              "label": "Cuisine et gastronomie"
+            },
+            {
+              "valeur": "voyage",
+              "label": "Voyages et découvertes culturelles"
+            },
+            {
+              "valeur": "tech_bricolage",
+              "label": "Technologie et bricolage (DIY, gadgets, projets tech)"
+            },
+            {
+              "valeur": "nature",
+              "label": "Nature (jardinage, randonnée, animaux)"
+            },
+            {
+              "valeur": "ecriture",
+              "label": "Écriture (journal, blog, fiction)"
+            },
+            {
+              "valeur": "cinema_series",
+              "label": "Cinéma et séries"
+            },
+            {
+              "valeur": "reseaux_sociaux",
+              "label": "Réseaux sociaux et création de contenu"
+            },
+            {
+              "valeur": "bénévolat",
+              "label": "Bénévolat et engagement associatif"
+            },
+            {
+              "valeur": "jeux_strategie",
+              "label": "Jeux de stratégie (échecs, puzzles, jeux de cartes)"
+            },
+            {
+              "valeur": "meditation",
+              "label": "Méditation et pratiques spirituelles"
+            },
+            {
+              "valeur": "shopping",
+              "label": "Shopping et mode"
+            },
+            {
+              "valeur": "danse",
+              "label": "Danse"
+            },
+            {
+              "valeur": "autre",
+              "label": "Autre"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Loisirs — confirment ou infirment les clusters d'intérêts identifiés"
+        },
+        {
+          "id": "Q047",
+          "texte": "Quels domaines vous fascinent naturellement et vous amènent à lire, regarder des vidéos ou vous documenter spontanément ? (choisissez tous ceux qui s'appliquent)",
+          "type": "multi_choice",
+          "max_choices": 6,
+          "options": [
+            {
+              "valeur": "technologie_ia",
+              "label": "Technologie, IA, innovation numérique"
+            },
+            {
+              "valeur": "sante_medecine",
+              "label": "Santé, médecine, biologie humaine"
+            },
+            {
+              "valeur": "business_entrepreneuriat",
+              "label": "Business, entrepreneuriat, startup"
+            },
+            {
+              "valeur": "finance_investissement",
+              "label": "Finance, investissement, économie"
+            },
+            {
+              "valeur": "psychologie_comportement",
+              "label": "Psychologie, comportement humain, neurosciences"
+            },
+            {
+              "valeur": "arts_culture",
+              "label": "Arts, culture, design, esthétique"
+            },
+            {
+              "valeur": "droit_justice",
+              "label": "Droit, justice, politique, société"
+            },
+            {
+              "valeur": "science_recherche",
+              "label": "Sciences fondamentales (physique, chimie, biologie, maths)"
+            },
+            {
+              "valeur": "environnement_ecologie",
+              "label": "Environnement, écologie, développement durable"
+            },
+            {
+              "valeur": "spiritualite_philosophie",
+              "label": "Spiritualité, philosophie, religion"
+            },
+            {
+              "valeur": "histoire_civilisations",
+              "label": "Histoire, civilisations, archéologie"
+            },
+            {
+              "valeur": "sport_performance",
+              "label": "Sport, performance physique, nutrition"
+            },
+            {
+              "valeur": "education_pedagogie",
+              "label": "Éducation, pédagogie, développement de l'enfant"
+            },
+            {
+              "valeur": "architecture_urbanisme",
+              "label": "Architecture, urbanisme, design d'intérieur"
+            },
+            {
+              "valeur": "mode_beaute",
+              "label": "Mode, beauté, lifestyle"
+            },
+            {
+              "valeur": "cuisine_gastronomie",
+              "label": "Cuisine, gastronomie, alimentation"
+            },
+            {
+              "valeur": "voyage_geographie",
+              "label": "Voyage, géographie, cultures du monde"
+            },
+            {
+              "valeur": "agriculture_nature",
+              "label": "Agriculture, permaculture, monde rural"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Domaines de fascination — pondération forte sur les secteurs recommandés"
+        },
+        {
+          "id": "Q048",
+          "texte": "Si vous pouviez suivre quelqu'un pendant une journée entière pour découvrir son métier, qui choisiriez-vous ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "medecin_chirurgien",
+              "label": "Un chirurgien en salle d'opération"
+            },
+            {
+              "valeur": "entrepreneur_tech",
+              "label": "Un fondateur de startup tech"
+            },
+            {
+              "valeur": "avocat_penal",
+              "label": "Un avocat pénaliste lors d'un procès"
+            },
+            {
+              "valeur": "artiste_createur",
+              "label": "Un artiste / designer / créatif dans son studio"
+            },
+            {
+              "valeur": "scientifique_labo",
+              "label": "Un chercheur scientifique dans son laboratoire"
+            },
+            {
+              "valeur": "manager_international",
+              "label": "Un dirigeant d'entreprise internationale"
+            },
+            {
+              "valeur": "journaliste_terrain",
+              "label": "Un journaliste de terrain en reportage"
+            },
+            {
+              "valeur": "architecte",
+              "label": "Un architecte sur un chantier majeur"
+            },
+            {
+              "valeur": "trader_finance",
+              "label": "Un trader ou analyste sur les marchés financiers"
+            },
+            {
+              "valeur": "prof_formateur",
+              "label": "Un professeur ou formateur d'exception"
+            },
+            {
+              "valeur": "diplomat_politique",
+              "label": "Un diplomate ou une personnalité politique"
+            },
+            {
+              "valeur": "cuisinier_chef",
+              "label": "Un chef étoilé dans sa cuisine"
+            },
+            {
+              "valeur": "militaire_special",
+              "label": "Un militaire ou agent de forces spéciales"
+            },
+            {
+              "valeur": "agriculteur_innovant",
+              "label": "Un entrepreneur agricole ou agroalimentaire"
+            },
+            {
+              "valeur": "influenceur_createur",
+              "label": "Un créateur de contenu / influenceur majeur"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Métier aspirationnel 'shadow day' — révèle souvent les envies profondes dissimulées"
+        },
+        {
+          "id": "Q049",
+          "texte": "Quand vous êtes en état de 'flow' (temps qui passe vite, totalement absorbé(e)), vous êtes en train de…",
+          "type": "open_text",
+          "longueur_max": 300,
+          "placeholder": "Ex: Je suis en état de flow quand je code un projet complexe ou quand j'explique quelque chose à quelqu'un et que ça 'clique'…",
+          "obligatoire": false,
+          "dimension_analysee": "interets",
+          "impact_scoring": "État de flow — indicateur puissant des activités naturellement alignées avec le profil"
+        },
+        {
+          "id": "Q050",
+          "texte": "Avez-vous un projet personnel (même embryonnaire) auquel vous pensez souvent et que vous n'avez pas encore lancé ?",
+          "type": "open_text",
+          "longueur_max": 400,
+          "placeholder": "Ex: Je rêve de créer une plateforme éducative pour les enfants de ma région / J'ai une idée d'application qui n'existe pas encore…",
+          "obligatoire": false,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Projet non lancé — révèle les aspirations profondes et le potentiel entrepreneurial"
+        },
+        {
+          "id": "Q051",
+          "texte": "Y a-t-il un domaine ou métier que vous auriez voulu explorer mais que vous avez abandonné ou repoussé ?",
+          "type": "open_text",
+          "longueur_max": 300,
+          "placeholder": "Ex: J'aurais voulu être médecin mais j'ai arrêté les études à cause de la famille / J'aurais aimé faire de la musique professionnellement…",
+          "obligatoire": false,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Aspirations réprimées — signal fort d'intérêts non exploités, parfois encore réactivables"
+        },
+        {
+          "id": "Q052",
+          "texte": "Dans 10 ans, quel impact voulez-vous avoir eu sur votre environnement ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "bati_entreprise",
+              "label": "J'aurai bâti une entreprise qui emploie des gens et crée de la richesse"
+            },
+            {
+              "valeur": "sauve_vies",
+              "label": "J'aurai contribué à améliorer la santé ou la vie de milliers de personnes"
+            },
+            {
+              "valeur": "enseigne_genere",
+              "label": "J'aurai transmis mon savoir à une nouvelle génération"
+            },
+            {
+              "valeur": "cree_oeuvres",
+              "label": "J'aurai créé des œuvres, produits ou innovations qui me survivront"
+            },
+            {
+              "valeur": "change_politique",
+              "label": "J'aurai contribué à changer des lois, des politiques ou des systèmes"
+            },
+            {
+              "valeur": "bati_patrimoine",
+              "label": "J'aurai bâti un patrimoine financier solide pour ma famille"
+            },
+            {
+              "valeur": "inspire_autres",
+              "label": "J'aurai inspiré d'autres personnes à réaliser leurs potentiels"
+            },
+            {
+              "valeur": "explorer_monde",
+              "label": "J'aurai exploré le monde et vécu des expériences extraordinaires"
+            },
+            {
+              "valeur": "expert_reconnu",
+              "label": "Je serai reconnu(e) comme un expert de référence dans mon domaine"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Vision prospective — aligne les recommandations avec la trajectoire de vie souhaitée"
+        },
+        {
+          "id": "Q053",
+          "texte": "Quel est votre rapport à la technologie ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "passionnee",
+              "label": "Passionné(e) — je suis la tech en permanence, j'adore les nouveaux outils"
+            },
+            {
+              "valeur": "utilisateur_confort",
+              "label": "Utilisateur confortable — j'utilise la tech avec aisance sans en être obsédé"
+            },
+            {
+              "valeur": "moyen",
+              "label": "Moyen — je l'utilise quand c'est nécessaire mais ça ne me passionne pas"
+            },
+            {
+              "valeur": "reserve",
+              "label": "Réservé(e) — je préfère les méthodes traditionnelles"
+            },
+            {
+              "valeur": "hostile",
+              "label": "Plutôt hostile — la technologie m'inquiète ou me semble déshumanisante"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Rapport à la tech — filtre les métiers nécessitant une appétence technologique forte"
+        },
+        {
+          "id": "Q054",
+          "texte": "Quelle est votre sensibilité aux questions écologiques et de développement durable ?",
+          "type": "scale",
+          "pole_gauche": "Faible — ce n'est pas une priorité dans mes choix professionnels",
+          "pole_droit": "Très forte — je veux impérativement travailler dans une organisation eco-responsable",
+          "echelle": 7,
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Sensibilité écologique — renforce les secteurs environnement, RSE, énergie renouvelable"
+        },
+        {
+          "id": "Q055",
+          "texte": "Votre passion (sport, musique, art, cuisine, voyage…) pourrait-elle devenir votre métier ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "oui_deja_reflechi",
+              "label": "Oui — j'y ai déjà réfléchi et c'est une piste sérieuse"
+            },
+            {
+              "valeur": "peut_etre_a_explorer",
+              "label": "Peut-être — je n'y avais pas pensé mais c'est intéressant à explorer"
+            },
+            {
+              "valeur": "hobby_uniquement",
+              "label": "Non — je préfère que ma passion reste un hobby sans pression"
+            },
+            {
+              "valeur": "pas_de_passion_claire",
+              "label": "Je n'ai pas de passion suffisamment définie pour ça"
+            },
+            {
+              "valeur": "deja_metier",
+              "label": "C'est déjà mon métier ou je suis en train de le faire"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Potentiel de monétisation des passions — ouvre des recommandations créatives ou entrepreneuriales"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "nom": "Compétences Actuelles & Expériences",
+      "description": "Évaluer les compétences techniques et transversales réelles de l'utilisateur, ses expériences concrètes et ses domaines de maîtrise.",
+      "icone": "🛠️",
+      "ordre": 6,
+      "questions": [
+        {
+          "id": "Q056",
+          "texte": "Comment évalueriez-vous vos compétences en mathématiques et en logique ?",
+          "type": "scale",
+          "pole_gauche": "Très faible — je fuis les chiffres et les formules",
+          "pole_droit": "Très fort — j'aime les problèmes mathématiques complexes",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Compétences maths — filtre les métiers nécessitant une forte numératie (finance, ingénierie, IA)"
+        },
+        {
+          "id": "Q057",
+          "texte": "Comment évalueriez-vous vos compétences rédactionnelles en français ?",
+          "type": "scale",
+          "pole_gauche": "Très faible — l'écriture est un effort constant",
+          "pole_droit": "Excellent — j'écris avec fluidité, clarté et style",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Compétences rédactionnelles — essentielles pour droit, communication, journalisme, conseil"
+        },
+        {
+          "id": "Q058",
+          "texte": "Comment évalueriez-vous vos compétences en communication orale ?",
+          "type": "scale",
+          "pole_gauche": "Très faible — je suis très mal à l'aise à l'oral",
+          "pole_droit": "Excellent — je suis à l'aise face à un public, je convaincs facilement",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Communication orale — critique pour commercial, manager, avocat, enseignant, médecin"
+        },
+        {
+          "id": "Q059",
+          "texte": "Avez-vous des compétences en programmation informatique ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "aucune",
+              "label": "Aucune — je ne sais pas coder"
+            },
+            {
+              "valeur": "notions",
+              "label": "Des notions de base (HTML, CSS, quelques lignes de Python…)"
+            },
+            {
+              "valeur": "debutant",
+              "label": "Débutant(e) — je peux faire des programmes simples"
+            },
+            {
+              "valeur": "intermediaire",
+              "label": "Intermédiaire — je développe des projets complets"
+            },
+            {
+              "valeur": "avance",
+              "label": "Avancé(e) — je maîtrise plusieurs langages et paradigmes"
+            },
+            {
+              "valeur": "expert",
+              "label": "Expert(e) — je peux travailler sur des systèmes complexes et architecturer des solutions"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Compétences code — déterminant pour les métiers tech"
+        },
+        {
+          "id": "Q060",
+          "texte": "Quel est votre niveau d'anglais ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "aucun",
+              "label": "Aucune compétence en anglais"
+            },
+            {
+              "valeur": "debutant",
+              "label": "Débutant (A1/A2) — quelques mots et phrases de base"
+            },
+            {
+              "valeur": "intermediaire",
+              "label": "Intermédiaire (B1/B2) — je comprends et m'exprime avec des erreurs"
+            },
+            {
+              "valeur": "avance",
+              "label": "Avancé (C1) — je lis, écris et parle avec fluidité"
+            },
+            {
+              "valeur": "bilingue",
+              "label": "Bilingue / Natif (C2) — l'anglais est une langue de confort total"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Niveau anglais — filtre les métiers internationaux et ouvre des marchés premium"
+        },
+        {
+          "id": "Q061",
+          "texte": "Avez-vous des compétences en gestion de projet ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "aucune",
+              "label": "Aucune expérience en gestion de projet"
+            },
+            {
+              "valeur": "basique",
+              "label": "Basique — j'ai coordonné de petits projets ou groupes"
+            },
+            {
+              "valeur": "intermediaire",
+              "label": "Intermédiaire — j'ai mené des projets avec équipe et délais"
+            },
+            {
+              "valeur": "avance",
+              "label": "Avancé(e) — je gère des projets complexes avec plusieurs parties prenantes"
+            },
+            {
+              "valeur": "expert",
+              "label": "Expert(e) — PMP/Prince2 ou expérience PMO/Programme Director"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Gestion de projet — essentielle pour Chef de projet, Manager, Entrepreneur"
+        },
+        {
+          "id": "Q062",
+          "texte": "Avez-vous des compétences commerciales (vente, négociation, prospection) ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "aucune",
+              "label": "Aucune — la vente n'est pas du tout mon domaine"
+            },
+            {
+              "valeur": "basique",
+              "label": "Basique — j'ai déjà vendu quelque chose ou négocié dans un contexte simple"
+            },
+            {
+              "valeur": "intermediaire",
+              "label": "Intermédiaire — j'ai une expérience de vente réelle avec des clients"
+            },
+            {
+              "valeur": "avance",
+              "label": "Avancé(e) — je suis ou ai été commercial(e) avec des résultats mesurables"
+            },
+            {
+              "valeur": "expert",
+              "label": "Expert(e) — j'ai géré des grands comptes ou managé une équipe commerciale"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Compétences commerciales — déterminantes pour entrepreneur et métiers B2B"
+        },
+        {
+          "id": "Q063",
+          "texte": "Avez-vous des compétences créatives (design, art, rédaction créative, musique) ?",
+          "type": "scale",
+          "pole_gauche": "Aucune — je suis entièrement non-créatif(ve) de façon technique",
+          "pole_droit": "Très fort — je crée régulièrement et avec un niveau de qualité professionnel",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Compétences créatives — essentielles pour les métiers du design, art, communication"
+        },
+        {
+          "id": "Q064",
+          "texte": "Maîtrisez-vous des compétences manuelles ou techniques particulières ?",
+          "type": "multi_choice",
+          "max_choices": 6,
+          "options": [
+            {
+              "valeur": "menuiserie_bois",
+              "label": "Menuiserie / Travail du bois"
+            },
+            {
+              "valeur": "electricite",
+              "label": "Électricité / Électronique"
+            },
+            {
+              "valeur": "mecanique",
+              "label": "Mécanique automobile ou industrielle"
+            },
+            {
+              "valeur": "plomberie",
+              "label": "Plomberie / CVC (chauffage, ventilation, clim)"
+            },
+            {
+              "valeur": "maconnerie",
+              "label": "Maçonnerie / Construction"
+            },
+            {
+              "valeur": "couture_textile",
+              "label": "Couture / Textile / Modélisme"
+            },
+            {
+              "valeur": "cuisine_pro",
+              "label": "Cuisine professionnelle"
+            },
+            {
+              "valeur": "impression_3d",
+              "label": "Impression 3D / Fabrication numérique"
+            },
+            {
+              "valeur": "agriculture_tech",
+              "label": "Techniques agricoles"
+            },
+            {
+              "valeur": "soudure_metallurgie",
+              "label": "Soudure / Métallurgie"
+            },
+            {
+              "valeur": "aucune",
+              "label": "Aucune compétence manuelle particulière"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Compétences manuelles — déterminantes pour les métiers techniques et artisanaux"
+        },
+        {
+          "id": "Q065",
+          "texte": "Quel est votre niveau de maîtrise des outils numériques professionnels courants ?",
+          "type": "multi_choice",
+          "max_choices": 10,
+          "options": [
+            {
+              "valeur": "office_base",
+              "label": "Suite Office (Word, Excel, PowerPoint) — niveau basique"
+            },
+            {
+              "valeur": "excel_avance",
+              "label": "Excel avancé (formules, tableaux croisés dynamiques, VBA)"
+            },
+            {
+              "valeur": "google_workspace",
+              "label": "Google Workspace (Docs, Sheets, Slides)"
+            },
+            {
+              "valeur": "design_graphique",
+              "label": "Design graphique (Canva, Figma, Photoshop, Illustrator)"
+            },
+            {
+              "valeur": "crm_salesforce",
+              "label": "CRM (Salesforce, HubSpot, Pipedrive…)"
+            },
+            {
+              "valeur": "outils_gestion_projet",
+              "label": "Outils de gestion de projet (Trello, Asana, Notion, Jira)"
+            },
+            {
+              "valeur": "comptabilite_logiciels",
+              "label": "Logiciels de comptabilité (Sage, QuickBooks…)"
+            },
+            {
+              "valeur": "cad_conception",
+              "label": "CAD / Conception assistée par ordinateur (AutoCAD, SolidWorks…)"
+            },
+            {
+              "valeur": "ia_outils",
+              "label": "Outils IA (ChatGPT, Claude, MidJourney, Perplexity)"
+            },
+            {
+              "valeur": "reseaux_sociaux_pro",
+              "label": "Réseaux sociaux professionnels et outils de scheduling"
+            },
+            {
+              "valeur": "analyse_donnees",
+              "label": "Analyse de données (Power BI, Tableau, Google Analytics)"
+            },
+            {
+              "valeur": "aucun_specifique",
+              "label": "Aucun outil numérique professionnel spécifique"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Outils numériques — confirme le niveau de digital literacy et les recommandations sectorielles"
+        },
+        {
+          "id": "Q066",
+          "texte": "Avez-vous déjà eu une expérience entrepreneuriale (même informelle ou petite) ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "jamais",
+              "label": "Non — aucune expérience entrepreneuriale"
+            },
+            {
+              "valeur": "tentative_echouee",
+              "label": "Oui — j'ai essayé mais ça n'a pas abouti"
+            },
+            {
+              "valeur": "petit_business",
+              "label": "Oui — petit business ou activité secondaire informelle"
+            },
+            {
+              "valeur": "business_actif",
+              "label": "Oui — j'ai un business actif en ce moment"
+            },
+            {
+              "valeur": "entrepreneur_serie",
+              "label": "Oui — j'ai lancé plusieurs projets (entrepreneur en série)"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Expérience entrepreneuriale — renforce fortement le potentiel entrepreneurial"
+        },
+        {
+          "id": "Q067",
+          "texte": "Quel est votre accomplissement professionnel ou académique dont vous êtes le/la plus fier/fière ?",
+          "type": "open_text",
+          "longueur_max": 400,
+          "placeholder": "Ex: J'ai créé une application mobile qui a attiré 1000 utilisateurs en 3 mois / J'ai été major de promotion / J'ai décroché un client de 10M FCFA en solo…",
+          "obligatoire": false,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Accomplissement majeur — révèle les compétences en action et les domaines de peak performance"
+        },
+        {
+          "id": "Q068",
+          "texte": "Quelle est la compétence que vous souhaitez le plus développer dans les 12 prochains mois ?",
+          "type": "open_text",
+          "longueur_max": 300,
+          "placeholder": "Ex: La maîtrise de l'anglais / Les compétences en IA / La prise de parole en public / Le leadership d'équipe…",
+          "obligatoire": false,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Compétence à développer — oriente les recommandations d'activités et de formations"
+        },
+        {
+          "id": "Q069",
+          "texte": "Par rapport à vos pairs du même âge et niveau d'études, vous vous estimez…",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "top5",
+              "label": "Dans les 5% les plus compétents de mon groupe"
+            },
+            {
+              "valeur": "top20",
+              "label": "Dans les 20% supérieurs"
+            },
+            {
+              "valeur": "dans_la_moyenne",
+              "label": "Dans la moyenne"
+            },
+            {
+              "valeur": "en_dessous",
+              "label": "En dessous de la moyenne sur certains aspects importants"
+            },
+            {
+              "valeur": "tres_en_dessous",
+              "label": "Significativement en dessous — j'ai beaucoup à rattraper"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Auto-estimation relative — corrige le scoring si sous/sur-estimation flagrante"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "nom": "Objectifs & Horizon Temporel",
+      "description": "Définir ce que l'utilisateur veut accomplir, dans quel délai et avec quels moyens disponibles.",
+      "icone": "🎯",
+      "ordre": 7,
+      "questions": [
+        {
+          "id": "Q070",
+          "texte": "Sur quel horizon temporel souhaitez-vous voir vos premières recommandations se concrétiser ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "3_mois",
+              "label": "Dans les 3 prochains mois — j'ai besoin de résultats rapides"
+            },
+            {
+              "valeur": "6_mois",
+              "label": "D'ici 6 mois — je peux faire quelques formations courtes"
+            },
+            {
+              "valeur": "1_an",
+              "label": "Dans 1 an — je suis prêt(e) à investir dans une formation sérieuse"
+            },
+            {
+              "valeur": "2_3_ans",
+              "label": "Dans 2 à 3 ans — je construis sur le long terme"
+            },
+            {
+              "valeur": "5_ans_plus",
+              "label": "Dans 5 ans ou plus — je prépare une transformation profonde"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Horizon temporel — calibre la feuille de route et les délais de formation proposés"
+        },
+        {
+          "id": "Q071",
+          "texte": "Quelle est votre vision de vous-même dans 5 ans ?",
+          "type": "open_text",
+          "longueur_max": 500,
+          "placeholder": "Décrivez librement où vous vous voyez dans 5 ans : poste, secteur, style de vie, revenus, impact, pays…",
+          "obligatoire": false,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Vision 5 ans — extraction des mots-clés pour aligner les recommandations"
+        },
+        {
+          "id": "Q072",
+          "texte": "Qu'est-ce qui vous bloque actuellement dans votre évolution professionnelle ? (choisissez tous ceux qui s'appliquent)",
+          "type": "multi_choice",
+          "max_choices": 6,
+          "options": [
+            {
+              "valeur": "manque_diplome",
+              "label": "Manque de diplômes ou certifications"
+            },
+            {
+              "valeur": "manque_experience",
+              "label": "Manque d'expérience professionnelle"
+            },
+            {
+              "valeur": "manque_financement",
+              "label": "Manque de financement pour se former"
+            },
+            {
+              "valeur": "manque_reseau",
+              "label": "Absence de réseau professionnel"
+            },
+            {
+              "valeur": "manque_clarté",
+              "label": "Je ne sais pas encore ce que je veux faire"
+            },
+            {
+              "valeur": "confiance_soi",
+              "label": "Manque de confiance en mes capacités"
+            },
+            {
+              "valeur": "context_familial",
+              "label": "Contraintes familiales ou sociales"
+            },
+            {
+              "valeur": "marche_faible",
+              "label": "Marché de l'emploi faible dans mon secteur ou pays"
+            },
+            {
+              "valeur": "langue",
+              "label": "Barrière de la langue (anglais ou autre)"
+            },
+            {
+              "valeur": "peur_risque",
+              "label": "Peur du changement ou du risque"
+            },
+            {
+              "valeur": "sante",
+              "label": "Problème de santé ou situation personnelle difficile"
+            },
+            {
+              "valeur": "aucun_blocage",
+              "label": "Je ne me sens pas bloqué(e) — je manque juste d'orientation"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Blocages identifiés — oriente les recommandations d'accompagnement et de leviers d'action"
+        },
+        {
+          "id": "Q073",
+          "texte": "Combien de temps par semaine pouvez-vous dédier à une formation ou à un apprentissage ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "moins_2h",
+              "label": "Moins de 2 heures par semaine"
+            },
+            {
+              "valeur": "2_5h",
+              "label": "2 à 5 heures par semaine"
+            },
+            {
+              "valeur": "5_10h",
+              "label": "5 à 10 heures par semaine"
+            },
+            {
+              "valeur": "10_20h",
+              "label": "10 à 20 heures par semaine"
+            },
+            {
+              "valeur": "temps_plein",
+              "label": "Je suis disponible à temps plein pour me former"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Disponibilité formation — détermine la vitesse de progression recommandée"
+        },
+        {
+          "id": "Q074",
+          "texte": "Quel budget pouvez-vous allouer à votre formation ou développement professionnel cette année ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "0",
+              "label": "Zéro — je dois tout faire gratuitement"
+            },
+            {
+              "valeur": "moins_100k",
+              "label": "Moins de 100 000 FCFA (formations en ligne basiques)"
+            },
+            {
+              "valeur": "100_300k",
+              "label": "100 000 – 300 000 FCFA (quelques cours certifiants)"
+            },
+            {
+              "valeur": "300k_1m",
+              "label": "300 000 – 1 000 000 FCFA (bootcamp ou formation intensive)"
+            },
+            {
+              "valeur": "1m_3m",
+              "label": "1 000 000 – 3 000 000 FCFA (master, école spécialisée)"
+            },
+            {
+              "valeur": "3m_plus",
+              "label": "Plus de 3 000 000 FCFA (études longues, MBA, reconversion totale)"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Budget formation — filtre les options de formation selon les moyens disponibles"
+        },
+        {
+          "id": "Q075",
+          "texte": "À quel niveau de clarté êtes-vous actuellement sur votre projet professionnel ?",
+          "type": "scale",
+          "pole_gauche": "Aucune clarté — je suis complètement perdu(e)",
+          "pole_droit": "Très clair(e) — je sais exactement ce que je veux, j'ai besoin de validation et d'outils",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Niveau de clarté — calibre la profondeur d'exploration nécessaire"
+        },
+        {
+          "id": "Q076",
+          "texte": "Avez-vous déjà des métiers en tête que vous considérez sérieusement ?",
+          "type": "open_text",
+          "longueur_max": 300,
+          "placeholder": "Ex: Je pense à devenir développeur mobile ou data analyst, mais je ne suis pas sûr(e)…",
+          "obligatoire": false,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Métiers cibles déclarés — pris en compte dans la validation de la compatibilité"
+        },
+        {
+          "id": "Q077",
+          "texte": "Seriez-vous prêt(e) à faire une longue formation (2 à 5 ans) si elle garantissait l'accès à un métier très bien payé et épanouissant ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "oui_absolument",
+              "label": "Oui absolument — je suis prêt(e) à tout investir"
+            },
+            {
+              "valeur": "oui_conditions",
+              "label": "Oui, à condition d'avoir des preuves concrètes de débouchés"
+            },
+            {
+              "valeur": "prefere_court",
+              "label": "Je préfère des formations courtes (moins de 1 an) et des résultats rapides"
+            },
+            {
+              "valeur": "impossible",
+              "label": "Impossible — mes contraintes de vie ne me permettent pas de longues formations"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Appétit pour la formation longue — détermine les types de parcours recommandés"
+        },
+        {
+          "id": "Q078",
+          "texte": "Comment souhaiteriez-vous vous identifier professionnellement dans 5 ans ?",
+          "type": "open_text",
+          "longueur_max": 200,
+          "placeholder": "Ex: 'Je suis médecin spécialiste' / 'Je suis fondateur d'une startup tech' / 'Je suis professeur reconnu'…",
+          "obligatoire": false,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Identité professionnelle souhaitée — signal fort du métier ou du secteur cible"
+        },
+        {
+          "id": "Q079",
+          "texte": "Quel est votre principal besoin en ce moment ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "trouver_voie",
+              "label": "Trouver ma voie — je ne sais pas encore ce que je veux faire"
+            },
+            {
+              "valeur": "valider_choix",
+              "label": "Valider mon choix — j'ai une idée mais j'ai besoin de confirmation"
+            },
+            {
+              "valeur": "plan_action",
+              "label": "Un plan d'action — je sais ce que je veux, j'ai besoin de savoir comment y arriver"
+            },
+            {
+              "valeur": "formation_concrete",
+              "label": "Des formations concrètes — j'ai besoin d'apprendre des compétences spécifiques"
+            },
+            {
+              "valeur": "reconversion",
+              "label": "M'aider dans une reconversion — je veux changer de secteur"
+            },
+            {
+              "valeur": "accelerer",
+              "label": "Accélérer — j'ai déjà une carrière mais je veux aller plus loin"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Besoin principal — détermine le type de livrable prioritaire à générer"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "nom": "Style de Travail & Collaboration",
+      "description": "Comprendre comment l'utilisateur travaille, collabore, prend des décisions et se positionne dans une dynamique d'équipe.",
+      "icone": "🤝",
+      "ordre": 8,
+      "questions": [
+        {
+          "id": "Q080",
+          "texte": "Quand vous recevez une mission complexe, quelle est votre première réaction ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "plonge_direct",
+              "label": "Je commence immédiatement — l'action m'aide à clarifier"
+            },
+            {
+              "valeur": "planifie_dabord",
+              "label": "Je planifie entièrement avant de commencer"
+            },
+            {
+              "valeur": "cherche_aide",
+              "label": "Je cherche d'abord quelqu'un qui a déjà fait ça"
+            },
+            {
+              "valeur": "decoupe_etapes",
+              "label": "Je décompose en petites étapes et j'avance progressivement"
+            },
+            {
+              "valeur": "recherche_info",
+              "label": "Je me documente sur le sujet avant tout"
+            },
+            {
+              "valeur": "challenge_mission",
+              "label": "Je questionne d'abord la pertinence de la mission elle-même"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Réflexe face à la complexité — révèle le style cognitif et d'exécution"
+        },
+        {
+          "id": "Q081",
+          "texte": "Quel type de feedback vous aide le plus à progresser ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "direct_brutal",
+              "label": "Feedback direct et sans filtre — je veux entendre la vérité sans sucre"
+            },
+            {
+              "valeur": "bienveillant_constructif",
+              "label": "Feedback bienveillant et constructif — forme + fond"
+            },
+            {
+              "valeur": "chiffres_mesures",
+              "label": "Feedback basé sur des données et chiffres objectifs"
+            },
+            {
+              "valeur": "par_exemple",
+              "label": "Par l'exemple — montrez-moi comment faire mieux"
+            },
+            {
+              "valeur": "feedback_pairs",
+              "label": "Feedback de mes pairs, pas de mes supérieurs hiérarchiques"
+            },
+            {
+              "valeur": "pas_besoin",
+              "label": "J'ai peu besoin de feedback extérieur — je suis mon propre juge"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Style de feedback — informe sur la culture managériale compatible"
+        },
+        {
+          "id": "Q082",
+          "texte": "Quelle taille d'équipe préférez-vous dans votre travail quotidien ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "seul",
+              "label": "Je travaille mieux seul(e)"
+            },
+            {
+              "valeur": "duo_trio",
+              "label": "En binôme ou trio — intimité et fluidité"
+            },
+            {
+              "valeur": "petite_equipe",
+              "label": "Petite équipe (5-10 personnes) — connivence et impact visible"
+            },
+            {
+              "valeur": "equipe_moyenne",
+              "label": "Équipe moyenne (10-30) — diversité sans bureaucratie"
+            },
+            {
+              "valeur": "grande_organisation",
+              "label": "Grande organisation — ressources et structure"
+            },
+            {
+              "valeur": "indifferent",
+              "label": "La taille ne m'importe pas — je m'adapte à tout contexte"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Taille d'équipe préférée — filtre les recommandations startup vs grand groupe"
+        },
+        {
+          "id": "Q083",
+          "texte": "Comment gérez-vous les délais et les deadlines ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "anticipe_toujours",
+              "label": "Je remets toujours en avance — je déteste le stress de la dernière minute"
+            },
+            {
+              "valeur": "dans_les_temps",
+              "label": "Je respecte les délais sans anticiper ni retarder"
+            },
+            {
+              "valeur": "procrastine_mais_livre",
+              "label": "Je procrastine mais je me mobilise toujours au bon moment"
+            },
+            {
+              "valeur": "sous_pression_meilleur",
+              "label": "Je performe mieux sous pression — la deadline me galvanise"
+            },
+            {
+              "valeur": "deadline_probleme",
+              "label": "Les deadlines sont souvent une source de stress et de retard pour moi"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Rapport aux deadlines — filtre les métiers à haute pression temporelle"
+        },
+        {
+          "id": "Q084",
+          "texte": "Comment définiriez-vous le 'bon manager' selon vous ?",
+          "type": "multi_choice",
+          "max_choices": 3,
+          "options": [
+            {
+              "valeur": "laisse_autonome",
+              "label": "Celui qui me laisse travailler librement et me fait confiance"
+            },
+            {
+              "valeur": "accompagne",
+              "label": "Celui qui m'accompagne et me fait grandir"
+            },
+            {
+              "valeur": "protege",
+              "label": "Celui qui me protège et porte ma voix vers le haut"
+            },
+            {
+              "valeur": "donne_sens",
+              "label": "Celui qui donne du sens et partage sa vision"
+            },
+            {
+              "valeur": "reconnaît",
+              "label": "Celui qui reconnaît mon travail et mes efforts"
+            },
+            {
+              "valeur": "exigeant",
+              "label": "Celui qui est exigeant et m'aide à me dépasser"
+            },
+            {
+              "valeur": "clair_direct",
+              "label": "Celui qui est clair, direct et honnête"
+            },
+            {
+              "valeur": "humain",
+              "label": "Celui qui prend soin de l'équipe sur le plan humain"
+            },
+            {
+              "valeur": "efficace",
+              "label": "Celui qui est centré sur les résultats et l'efficacité"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Profil de manager idéal — renseigne sur la culture d'entreprise compatible"
+        },
+        {
+          "id": "Q085",
+          "texte": "Quel rôle joueriez-vous naturellement dans une équipe projet ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "chef_projet",
+              "label": "Chef de projet — coordonner, planifier, décider"
+            },
+            {
+              "valeur": "creatif",
+              "label": "Le créatif — générer les idées et les concepts"
+            },
+            {
+              "valeur": "executant_qualite",
+              "label": "L'exécutant de qualité — faire, implémenter, livrer"
+            },
+            {
+              "valeur": "analyste",
+              "label": "L'analyste — questionner, vérifier, valider la rigueur"
+            },
+            {
+              "valeur": "communicant",
+              "label": "Le communicant — présenter, convaincre, représenter"
+            },
+            {
+              "valeur": "facilitateur",
+              "label": "Le facilitateur — fluidifier les échanges, résoudre les blocages humains"
+            },
+            {
+              "valeur": "expert_technique",
+              "label": "L'expert technique — apporter la compétence pointue"
+            },
+            {
+              "valeur": "stratege",
+              "label": "Le stratège — définir la direction et les priorités"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Rôle en équipe (Belbin) — précise la position préférentielle dans un collectif de travail"
+        },
+        {
+          "id": "Q086",
+          "texte": "Face à un conflit avec un collègue ou un partenaire, vous…",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "aborde_direct",
+              "label": "J'aborde directement le problème — la transparence est essentielle"
+            },
+            {
+              "valeur": "cherche_mediateur",
+              "label": "Je cherche un médiateur ou un tiers pour faciliter la discussion"
+            },
+            {
+              "valeur": "evite_un_temps",
+              "label": "J'évite le sujet temporairement puis j'aborde quand les esprits se calment"
+            },
+            {
+              "valeur": "reflechis_solo",
+              "label": "Je réfléchis seul(e) à la meilleure façon d'aborder avant de parler"
+            },
+            {
+              "valeur": "ignores",
+              "label": "Je préfère l'ignorer si ça ne bloque pas le travail — les conflits se résolvent seuls"
+            },
+            {
+              "valeur": "escalade",
+              "label": "J'escalade vers ma hiérarchie si le conflit persiste"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Gestion des conflits — informe sur la compatibilité avec différentes cultures d'équipe"
+        },
+        {
+          "id": "Q087",
+          "texte": "Êtes-vous à l'aise pour mener plusieurs projets ou tâches en parallèle ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Non — je suis beaucoup plus efficace sur une seule chose à la fois",
+          "pole_droit": "Oui — je jongle naturellement avec plusieurs sujets simultanément",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Multitâche vs monotâche — déterminant pour entrepreneur (multitâche) vs spécialiste (monotâche)"
+        },
+        {
+          "id": "Q088",
+          "texte": "Quand préférez-vous travailler ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "matin_tot",
+              "label": "Tôt le matin (5h-9h) — je suis au pic le matin"
+            },
+            {
+              "valeur": "journee_classique",
+              "label": "Journée classique (9h-18h) — je suis un profil diurne standard"
+            },
+            {
+              "valeur": "fin_journee",
+              "label": "Fin de journée (16h-22h) — je monte en puissance l'après-midi"
+            },
+            {
+              "valeur": "soiree_nuit",
+              "label": "Soirée / nuit (22h-3h) — je suis un profil noctambule"
+            },
+            {
+              "valeur": "variable",
+              "label": "Je n'ai pas de moment de pic — je travaille quand c'est nécessaire"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Chronotype — informe sur la compatibilité avec des horaires atypiques (médecin de garde, trader)"
+        },
+        {
+          "id": "Q089",
+          "texte": "Quelle formulation décrit le mieux votre approche des décisions importantes ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "data_driven",
+              "label": "Je collecte des données et des faits avant de décider"
+            },
+            {
+              "valeur": "conseil_expertise",
+              "label": "Je consulte des experts ou des personnes de confiance"
+            },
+            {
+              "valeur": "pros_cons",
+              "label": "Je fais une liste d'avantages / inconvénients"
+            },
+            {
+              "valeur": "intuition",
+              "label": "Je fais confiance à mon intuition — mon instinct est souvent bon"
+            },
+            {
+              "valeur": "valeurs_alignement",
+              "label": "Je choisis ce qui est aligné avec mes valeurs, même si c'est moins rationnel"
+            },
+            {
+              "valeur": "delegue",
+              "label": "Je délègue la décision à quelqu'un en qui j'ai confiance"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "style_travail",
+          "impact_scoring": "Style de décision — distingue les profils analytiques des profils intuitifs"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "nom": "Scénarios de Carrière & Préférences Sectorielles",
+      "description": "Explorer les préférences sectorielles, les archétypes de carrière et la réaction de l'utilisateur face à des scenarios concrets de vie professionnelle.",
+      "icone": "🗺️",
+      "ordre": 9,
+      "questions": [
+        {
+          "id": "Q090",
+          "texte": "Préférez-vous être un expert ultra-spécialisé dans un domaine précis ou un généraliste polyvalent ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Ultra-spécialiste — maîtriser une chose mieux que quiconque",
+          "pole_droit": "Généraliste — être utile dans de nombreux domaines",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Spécialiste vs généraliste — oriente vers les métiers d'expertise ou de management généraliste"
+        },
+        {
+          "id": "Q091",
+          "texte": "Public ou privé ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "prive_definitif",
+              "label": "Privé uniquement — plus d'opportunités, meilleure rémunération"
+            },
+            {
+              "valeur": "prive_prefere",
+              "label": "Plutôt privé, mais je suis ouvert(e) au public selon les opportunités"
+            },
+            {
+              "valeur": "indifferent",
+              "label": "Les deux me conviennent selon le poste et les conditions"
+            },
+            {
+              "valeur": "public_prefere",
+              "label": "Plutôt public — stabilité, mission de service et avantages sociaux"
+            },
+            {
+              "valeur": "public_definitif",
+              "label": "Public uniquement — je veux servir l'État ou des institutions"
+            },
+            {
+              "valeur": "ni_lun_ni_lautre",
+              "label": "Ni l'un ni l'autre — je veux être indépendant(e) ou entrepreneur(e)"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Secteur public/privé — filtre direct sur les types d'organisations recommandées"
+        },
+        {
+          "id": "Q092",
+          "texte": "Si vous aviez envie de vous lancer comme entrepreneur(e), qu'est-ce qui vous en empêcherait le plus ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "peur_echec",
+              "label": "La peur d'échouer et de perdre ce que j'ai"
+            },
+            {
+              "valeur": "manque_argent",
+              "label": "Le manque de capital de départ"
+            },
+            {
+              "valeur": "manque_idee",
+              "label": "Je n'ai pas d'idée de business claire et viable"
+            },
+            {
+              "valeur": "manque_competences",
+              "label": "Je n'ai pas les compétences pour gérer une entreprise"
+            },
+            {
+              "valeur": "charges_familiales",
+              "label": "Mes responsabilités familiales ne me le permettent pas"
+            },
+            {
+              "valeur": "preference_securite",
+              "label": "Je préfère simplement la sécurité d'un emploi salarié"
+            },
+            {
+              "valeur": "pas_de_frein",
+              "label": "Rien — je suis prêt(e) ou j'ai déjà lancé quelque chose"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Frein à l'entrepreneuriat — révèle si le profil est entrepreneur bloqué ou non-entrepreneur par choix"
+        },
+        {
+          "id": "Q093",
+          "texte": "Quel archétype de carrière vous correspond le mieux ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "artisan_expert",
+              "label": "🧰 L'Artisan Expert — je veux maîtriser mon art à la perfection"
+            },
+            {
+              "valeur": "batisseur",
+              "label": "🏗️ Le Bâtisseur — je veux créer des organisations et des systèmes"
+            },
+            {
+              "valeur": "serviteur_noble",
+              "label": "🤲 Le Serviteur Noble — je veux aider, soigner, enseigner"
+            },
+            {
+              "valeur": "explorateur",
+              "label": "🧭 L'Explorateur — je veux découvrir, tester, apprendre sans cesse"
+            },
+            {
+              "valeur": "stratege_vision",
+              "label": "🔭 Le Stratège — je veux avoir une vision et influencer les grandes décisions"
+            },
+            {
+              "valeur": "createur_expression",
+              "label": "🎨 Le Créateur — je veux exprimer, imaginer, innover"
+            },
+            {
+              "valeur": "guerrier_performance",
+              "label": "⚔️ Le Guerrier de la Performance — je veux gagner, surpasser, exceller"
+            },
+            {
+              "valeur": "gardien_stabilite",
+              "label": "🛡️ Le Gardien — je veux protéger, préserver, assurer la continuité"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Archétype de carrière — détermine le type de trajectoire et de relation au travail"
+        },
+        {
+          "id": "Q094",
+          "texte": "Si vous aviez accès à une bourse pour vous former à n'importe quoi pendant 1 an, dans quel domaine vous formeriez-vous ?",
+          "type": "open_text",
+          "longueur_max": 300,
+          "placeholder": "Écrivez sans filtres votre réponse idéale…",
+          "obligatoire": false,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Formation idéale sans contrainte — révèle les intérêts purs non distordus par le contexte"
+        },
+        {
+          "id": "Q095",
+          "texte": "Classez ces secteurs selon votre intérêt personnel (Top 3) :",
+          "type": "rank_top3",
+          "options": [
+            {
+              "valeur": "tech_numerique",
+              "label": "Technologie & Numérique (Dev, IA, Cybersécurité, SaaS)"
+            },
+            {
+              "valeur": "sante",
+              "label": "Santé & Médecine (Médecin, Infirmier, Pharmacien)"
+            },
+            {
+              "valeur": "finance",
+              "label": "Finance & Économie (Banque, Investissement, Audit)"
+            },
+            {
+              "valeur": "droit_justice",
+              "label": "Droit & Justice (Avocat, Notaire, Magistrat)"
+            },
+            {
+              "valeur": "education",
+              "label": "Éducation & Formation (Enseignant, Coach, Formateur)"
+            },
+            {
+              "valeur": "business_marketing",
+              "label": "Business & Marketing (Entrepreneur, Commercial, Marketeur)"
+            },
+            {
+              "valeur": "art_culture",
+              "label": "Art & Culture (Créatif, Designer, Artiste, Média)"
+            },
+            {
+              "valeur": "construction_archi",
+              "label": "Construction & Architecture (Ingénieur, Architecte)"
+            },
+            {
+              "valeur": "industrie_ingenierie",
+              "label": "Industrie & Ingénierie (Mécanique, Génie civil, Énergie)"
+            },
+            {
+              "valeur": "social_humanitaire",
+              "label": "Social & Humanitaire (ONG, Travail social, Psychologie)"
+            },
+            {
+              "valeur": "agriculture_alimentation",
+              "label": "Agriculture & Alimentation (Agronom, Chef, Diét.)"
+            },
+            {
+              "valeur": "securite_defense",
+              "label": "Sécurité & Défense (Armée, Police, Renseignement)"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Top 3 secteurs — pondération sectorielle principale"
+        },
+        {
+          "id": "Q096",
+          "texte": "Préférez-vous travailler sur des problèmes concrets et visibles ou sur des problèmes abstraits et conceptuels ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Problèmes très concrets — ce que je fais doit être visible et tangible",
+          "pole_droit": "Problèmes abstraits — j'aime les idées, les concepts, la théorie",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Concret vs abstrait — distingue les ingénieurs de terrain des stratèges théoriques"
+        },
+        {
+          "id": "Q097",
+          "texte": "Comment vous remettez-vous d'un échec professionnel important ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "analyse_et_rebond",
+              "label": "J'analyse froidement, je tire les leçons et je rebondis dans le mois"
+            },
+            {
+              "valeur": "besoin_temps",
+              "label": "J'ai besoin de quelques mois pour digérer avant de reprendre"
+            },
+            {
+              "valeur": "cherche_soutien",
+              "label": "Je parle à des proches ou un mentor pour retrouver de l'énergie"
+            },
+            {
+              "valeur": "change_strategie",
+              "label": "Je remets tout en question et je change de stratégie"
+            },
+            {
+              "valeur": "l_echec_motive",
+              "label": "L'échec me motive — il nourrit mon désir de réussir"
+            },
+            {
+              "valeur": "difficile_long",
+              "label": "J'ai beaucoup de mal à rebondir après un échec important"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Résilience face à l'échec — déterminant pour les profils à ambitions élevées"
+        },
+        {
+          "id": "Q098",
+          "texte": "Si un enfant de 7 ans vous demandait ce que vous faites comme travail, que voudriez-vous lui répondre ?",
+          "type": "open_text",
+          "longueur_max": 200,
+          "placeholder": "Ex: 'Je construis des maisons pour que les familles aient un endroit confortable' / 'J'aide les gens qui sont malades à guérir'…",
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Question projective — révèle l'identité professionnelle souhaitée avec simplicité et sincérité"
+        },
+        {
+          "id": "Q099",
+          "texte": "Y a-t-il des conditions de travail que vous trouvez absolument intolérables ?",
+          "type": "multi_choice",
+          "max_choices": 5,
+          "options": [
+            {
+              "valeur": "manque_respect",
+              "label": "Manque de respect ou mépris de la hiérarchie"
+            },
+            {
+              "valeur": "absence_evolution",
+              "label": "Absence totale de perspectives d'évolution"
+            },
+            {
+              "valeur": "taches_inutiles",
+              "label": "Tâches sans sens ou inutiles"
+            },
+            {
+              "valeur": "salaire_injuste",
+              "label": "Rémunération très inférieure à ma valeur"
+            },
+            {
+              "valeur": "atmosphere_toxique",
+              "label": "Ambiance de travail toxique ou hostile"
+            },
+            {
+              "valeur": "micro_management",
+              "label": "Micro-management permanent"
+            },
+            {
+              "valeur": "instabilite_totale",
+              "label": "Instabilité totale et insécurité de l'emploi"
+            },
+            {
+              "valeur": "pas_feedback",
+              "label": "Absence de feedback ou de reconnaissance"
+            },
+            {
+              "valeur": "surcharge_chronique",
+              "label": "Surcharge de travail chronique non reconnue"
+            },
+            {
+              "valeur": "isolation",
+              "label": "Isolement total et absence de lien humain"
+            },
+            {
+              "valeur": "valeurs_contraires",
+              "label": "Devoir agir contre mes valeurs éthiques"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Intolérance professionnelle — facteurs d'exclusion dans la sélection d'environnements"
+        },
+        {
+          "id": "Q100",
+          "texte": "Comment réagissez-vous quand tout va mal et que vous devez prendre des décisions critiques sous pression ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "sangfroid_total",
+              "label": "Je garde un sang-froid total — la pression me clarifie l'esprit"
+            },
+            {
+              "valeur": "efficace_mais_stresse",
+              "label": "Je suis efficace mais je ressens fortement le stress"
+            },
+            {
+              "valeur": "cherche_aide",
+              "label": "Je cherche rapidement du soutien ou un second avis"
+            },
+            {
+              "valeur": "paralysie_partielle",
+              "label": "Je peux avoir des moments de paralysie avant de réagir"
+            },
+            {
+              "valeur": "evite_situations",
+              "label": "Je fais tout pour éviter de me retrouver dans ces situations"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Gestion de crise — essentiel pour les métiers à haute pression (chirurgien, pilote, trader)"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "nom": "Intelligence Émotionnelle & Sociale",
+      "description": "Évaluer la conscience de soi, l'empathie, les compétences sociales et la gestion des émotions dans un contexte professionnel.",
+      "icone": "❤️‍🔥",
+      "ordre": 10,
+      "questions": [
+        {
+          "id": "Q101",
+          "texte": "À quel point êtes-vous capable de détecter les émotions et les états intérieurs des autres sans qu'ils vous les disent ?",
+          "type": "scale",
+          "pole_gauche": "Peu — j'ai souvent du mal à lire les émotions des autres",
+          "pole_droit": "Très bien — je perçois naturellement et avec finesse les états émotionnels",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Empathie cognitive — essentielle pour médecin, psychologue, manager, commercial, thérapeute"
+        },
+        {
+          "id": "Q102",
+          "texte": "À quelle fréquence analysez-vous vos propres émotions et comportements ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "constamment",
+              "label": "Constamment — l'introspection est une pratique quotidienne pour moi"
+            },
+            {
+              "valeur": "souvent",
+              "label": "Souvent — j'y pense régulièrement, surtout après des événements importants"
+            },
+            {
+              "valeur": "parfois",
+              "label": "Parfois — surtout quand quelque chose ne va pas"
+            },
+            {
+              "valeur": "rarement",
+              "label": "Rarement — je préfère agir plutôt que réfléchir sur moi"
+            },
+            {
+              "valeur": "jamais",
+              "label": "Jamais — l'introspection n'est pas dans ma nature"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Conscience de soi (self-awareness) — indicateur d'intelligence émotionnelle"
+        },
+        {
+          "id": "Q103",
+          "texte": "Êtes-vous à l'aise pour demander de l'aide quand vous en avez besoin ?",
+          "type": "scale",
+          "pole_gauche": "Non — je préfère me débrouiller seul(e), demander de l'aide me semble une faiblesse",
+          "pole_droit": "Oui — demander de l'aide est un signe d'intelligence et d'efficacité",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Rapport à la vulnérabilité — informe sur la compatibilité avec des cultures de collaboration"
+        },
+        {
+          "id": "Q104",
+          "texte": "Quel est votre appétit pour l'apprentissage continu tout au long de votre vie ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "addict_apprentissage",
+              "label": "Très élevé — j'apprends en permanence, je ne peux pas m'en empêcher"
+            },
+            {
+              "valeur": "aime_apprendre",
+              "label": "Élevé — j'aime apprendre et je le fais régulièrement"
+            },
+            {
+              "valeur": "selon_besoin",
+              "label": "Moyen — j'apprends quand c'est nécessaire pour mon travail"
+            },
+            {
+              "valeur": "effort",
+              "label": "Faible — l'apprentissage est un effort que je ne fais que si obligé"
+            },
+            {
+              "valeur": "peu_interet",
+              "label": "Très faible — j'ai peu d'intérêt pour les formations ou les nouvelles connaissances"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Appétit d'apprentissage — crucial pour les environnements évolutifs et les reconversions"
+        },
+        {
+          "id": "Q105",
+          "texte": "Votre regard sur le monde est-il plutôt…",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "local_afrique",
+              "label": "Local / Africain — mes ambitions sont centrées sur l'Afrique et ma région"
+            },
+            {
+              "valeur": "diaspora_monde",
+              "label": "International — je me projette naturellement sur la scène mondiale"
+            },
+            {
+              "valeur": "glocal",
+              "label": "Glocal — je veux avoir un impact international en partant d'ici"
+            },
+            {
+              "valeur": "je_verrai",
+              "label": "Je verrai selon les opportunités — je ne suis pas fixé(e) géographiquement"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Orientation géopolitique — oriente les recommandations locales vs internationales"
+        },
+        {
+          "id": "Q106",
+          "texte": "Quelle est selon vous votre plus grande force différenciante — ce que vous faites mieux que 95% des gens ?",
+          "type": "open_text",
+          "longueur_max": 300,
+          "placeholder": "Ex: Je suis exceptionnel(le) pour expliquer des choses complexes simplement / Je trouve des solutions créatives à des problèmes impossibles / Je me connecte immédiatement à n'importe qui…",
+          "obligatoire": false,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Force différenciante déclarée — renforce le scoring des métiers alignés avec cette force"
+        },
+        {
+          "id": "Q107",
+          "texte": "Comment les autres vous perçoivent-ils généralement ? (choisissez les 3 qui reviennent le plus souvent)",
+          "type": "multi_choice",
+          "max_choices": 3,
+          "options": [
+            {
+              "valeur": "intelligent",
+              "label": "Intelligent(e) / Brillant(e)"
+            },
+            {
+              "valeur": "creatif",
+              "label": "Créatif(ve) / Original(e)"
+            },
+            {
+              "valeur": "organise",
+              "label": "Organisé(e) / Rigoureux(se)"
+            },
+            {
+              "valeur": "empathique",
+              "label": "Empathique / À l'écoute"
+            },
+            {
+              "valeur": "leader",
+              "label": "Leader / Influent(e)"
+            },
+            {
+              "valeur": "drole_sociable",
+              "label": "Drôle / Sociable / Chaleureux(se)"
+            },
+            {
+              "valeur": "fiable",
+              "label": "Fiable / De confiance"
+            },
+            {
+              "valeur": "direct",
+              "label": "Direct(e) / Franc(he)"
+            },
+            {
+              "valeur": "ambitieux",
+              "label": "Ambitieux(se) / Déterminé(e)"
+            },
+            {
+              "valeur": "calme_stable",
+              "label": "Calme / Stable / Posé(e)"
+            },
+            {
+              "valeur": "passionnee",
+              "label": "Passionné(e) / Engagé(e)"
+            },
+            {
+              "valeur": "curieux",
+              "label": "Curieux(se) / Ouvert(e) d'esprit"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Perception sociale — confirme ou nuance le profil Big Five auto-déclaré"
+        },
+        {
+          "id": "Q108",
+          "texte": "Comment vivez-vous l'incertitude dans votre vie professionnelle ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "aime_incertitude",
+              "label": "Je l'adore — l'incertitude est synonyme d'opportunités et d'aventure"
+            },
+            {
+              "valeur": "accepte",
+              "label": "Je l'accepte — c'est une réalité du monde actuel que je gère bien"
+            },
+            {
+              "valeur": "tolere_avec_effort",
+              "label": "Je la tolère avec effort — je cherche des repères pour la gérer"
+            },
+            {
+              "valeur": "difficile",
+              "label": "J'ai du mal — l'incertitude m'anxiété et me paralyse parfois"
+            },
+            {
+              "valeur": "fuis",
+              "label": "Je la fuis — je construis ma vie pour minimiser l'incertitude au maximum"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Tolérance à l'incertitude — déterminant pour l'entrepreneuriat vs emploi stable"
+        },
+        {
+          "id": "Q109",
+          "texte": "Avez-vous des aptitudes pédagogiques ? Aimez-vous expliquer et transmettre ?",
+          "type": "scale",
+          "pole_gauche": "Non — j'ai peu de patience pour enseigner ou expliquer",
+          "pole_droit": "Oui — j'adore transmettre et j'ai naturellement le don d'expliquer",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Aptitude pédagogique — essentielle pour enseignant, formateur, manager, médecin"
+        },
+        {
+          "id": "Q110",
+          "texte": "Quel est votre rapport à la hiérarchie et à l'autorité ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "respecte_naturellement",
+              "label": "Je respecte naturellement l'autorité et les structures hiérarchiques"
+            },
+            {
+              "valeur": "accepte_si_competent",
+              "label": "J'accepte l'autorité si la personne est compétente et juste"
+            },
+            {
+              "valeur": "questionne_systematiquement",
+              "label": "Je questionne systématiquement les autorités — personne n'a de droit naturel sur moi"
+            },
+            {
+              "valeur": "fuit_hierarchie",
+              "label": "Je fuis les structures hiérarchiques — j'ai besoin d'autonomie totale"
+            },
+            {
+              "valeur": "prefere_etre_chef",
+              "label": "Je préfère être le chef plutôt que de dépendre d'un supérieur"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Rapport à la hiérarchie — filtre les environnements de travail compatibles"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "nom": "Scénarios Projectifs & Archétypes Profonds",
+      "description": "Questions projectives, scénarios de vie et exploration des archétypes profonds pour dépasser les réponses de surface.",
+      "icone": "🔮",
+      "ordre": 11,
+      "questions": [
+        {
+          "id": "Q111",
+          "texte": "Pensez-vous davantage avec la logique ou l'intuition ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Pure logique — je ne décide que sur des faits et des données",
+          "pole_droit": "Pure intuition — je fais confiance à mon ressenti et mon instinct",
+          "echelle": 7,
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Logique vs intuition — différencie les profils analytiques des profils créatifs/relationnels"
+        },
+        {
+          "id": "Q112",
+          "texte": "Y a-t-il des sujets ou domaines qui vous obsèdent — que vous étudiez spontanément, des heures sans vous en rendre compte ?",
+          "type": "open_text",
+          "longueur_max": 400,
+          "placeholder": "Ex: Je passe des heures à regarder des documentaires sur les neurosciences / Je lis tout ce qui touche à l'histoire des empires africains / J'obsède sur les business models des startups…",
+          "obligatoire": false,
+          "dimension_analysee": "interets",
+          "impact_scoring": "Sujets d'obsession — signal fort des domaines d'excellence potentielle"
+        },
+        {
+          "id": "Q113",
+          "texte": "Êtes-vous à l'aise avec la solitude dans votre travail ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "tres_a_laise",
+              "label": "Oui, j'ai besoin de solitude pour être vraiment productif(ve)"
+            },
+            {
+              "valeur": "a_laise",
+              "label": "Je suis à l'aise seul(e) mais j'apprécie aussi le contact"
+            },
+            {
+              "valeur": "neutre",
+              "label": "Je m'adapte selon les phases de travail"
+            },
+            {
+              "valeur": "prefer_contact",
+              "label": "Je préfère être entouré(e) — la solitude prolongée me pèse"
+            },
+            {
+              "valeur": "ne_supporte_pas",
+              "label": "Je ne supporte pas travailler seul(e) trop longtemps"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Besoin de contact — différencie les profils solitaires (chercheur) des profils collaboratifs (commercial)"
+        },
+        {
+          "id": "Q114",
+          "texte": "Si vous deviez vous décrire en un type de personnalité (MBTI, Ennéagramme, autre), lequel retenez-vous ?",
+          "type": "open_text",
+          "longueur_max": 200,
+          "placeholder": "Ex: Je suis INTJ selon le MBTI / Je suis un 3 selon l'Ennéagramme / Je ne connais pas ces tests…",
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Type déclaré — confirme les profils Big Five et RIASEC identifiés"
+        },
+        {
+          "id": "Q115",
+          "texte": "Comment définiriez-vous personnellement le succès pour vous dans 10 ans ?",
+          "type": "open_text",
+          "longueur_max": 500,
+          "placeholder": "Répondez librement, sans vous censurer…",
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Définition personnelle du succès — extraction des indicateurs de valeur et de priorités de vie"
+        },
+        {
+          "id": "Q116",
+          "texte": "Quelle est votre plus grande faiblesse professionnelle actuelle ?",
+          "type": "open_text",
+          "longueur_max": 300,
+          "placeholder": "Ex: Je manque de confiance en moi dans les situations de négociation / Je suis perfectionniste au point de ne jamais finir / Je procrastine sur les tâches importantes…",
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Faiblesse déclarée — identifie les zones de risque dans certains métiers"
+        },
+        {
+          "id": "Q117",
+          "texte": "Imaginez que vous ayez 50 ans et que vous regardez votre parcours. De quoi auriez-vous le plus peur de vous dire 'J'aurais dû essayer' ?",
+          "type": "open_text",
+          "longueur_max": 400,
+          "placeholder": "Ex: J'aurais dû créer ma propre entreprise / J'aurais dû partir à l'étranger / J'aurais dû suivre ma passion pour la médecine…",
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Regret anticipé — révèle les aspirations les plus profondes et les chemins non empruntés"
+        },
+        {
+          "id": "Q118",
+          "texte": "Votre manière d'apprendre est-elle plutôt…",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "structuree_progressive",
+              "label": "Structurée et progressive — j'apprends du général au particulier, étape par étape"
+            },
+            {
+              "valeur": "intuitive_globale",
+              "label": "Intuitive et globale — je vois d'abord la vue d'ensemble puis je plonge dans les détails"
+            },
+            {
+              "valeur": "par_problemes",
+              "label": "Par problèmes — j'apprends uniquement en résolvant des problèmes réels"
+            },
+            {
+              "valeur": "par_imitation",
+              "label": "Par imitation — j'observe un expert et je reproduis"
+            },
+            {
+              "valeur": "par_experimentation",
+              "label": "Par expérimentation — j'essaie, j'échoue et j'ajuste"
+            },
+            {
+              "valeur": "serendipite",
+              "label": "Par sérendipité — je suis mes curiosités sans plan précis et je connecte les points ensuite"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Méthode d'apprentissage — aligne les formations recommandées avec le style cognitif"
+        },
+        {
+          "id": "Q119",
+          "texte": "Avez-vous déjà vécu une expérience de leadership formelle ou informelle (diriger une équipe, un projet, un groupe) ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "oui_professionnel",
+              "label": "Oui, dans un cadre professionnel (chef d'équipe, responsable…)"
+            },
+            {
+              "valeur": "oui_associatif",
+              "label": "Oui, dans un cadre associatif ou étudiant (président BDE, capitaine d'équipe…)"
+            },
+            {
+              "valeur": "oui_informel",
+              "label": "Oui, de façon informelle (je prenais naturellement le lead dans les groupes)"
+            },
+            {
+              "valeur": "non_mais_voulu",
+              "label": "Non, mais je souhaite développer cette compétence"
+            },
+            {
+              "valeur": "non_pas_interesse",
+              "label": "Non, et le leadership ne m'intéresse pas particulièrement"
+            }
+          ],
+          "obligatoire": true,
+          "dimension_analysee": "competences",
+          "impact_scoring": "Expérience leadership — détermine le niveau de recommandation pour les postes managériaux"
+        },
+        {
+          "id": "Q120",
+          "texte": "Une dernière chose que vous souhaitez nous dire sur vous, votre parcours ou vos aspirations :",
+          "type": "open_text",
+          "longueur_max": 600,
+          "placeholder": "Dites-nous tout ce que vous n'avez pas pu exprimer dans les questions précédentes…",
+          "obligatoire": false,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Informations libres — enrichit l'analyse avec des éléments non captés par les questions fermées"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "nom": "Questions Flash — Test de Réactions Instantanées",
+      "description": "Série de questions courtes à réponse rapide pour capturer les réactions instinctives et valider ou nuancer les profils identifiés dans les modules précédents.",
+      "icone": "⚡",
+      "ordre": 12,
+      "questions": [
+        {
+          "id": "Q121",
+          "texte": "Argent ou sens ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Sens — je travaillerais gratuitement si j'adorais ce que je fais",
+          "pole_droit": "Argent — je ferai n'importe quoi si c'est bien payé",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Flash test valeurs — complète et affine le profil valeurs"
+        },
+        {
+          "id": "Q122",
+          "texte": "Seul(e) ou en équipe ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Seul(e) — je performe mieux sans dépendre des autres",
+          "pole_droit": "En équipe — je ne m'épanouis que dans le collectif",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Flash test collaboration"
+        },
+        {
+          "id": "Q123",
+          "texte": "Stabilité ou liberté ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Stabilité totale — je veux prévoir et ne pas surprises",
+          "pole_droit": "Liberté totale — je veux choisir chaque jour comment je travaille",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Flash test sécurité vs autonomie"
+        },
+        {
+          "id": "Q124",
+          "texte": "Créer ou exécuter ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Exécuter — j'excelle dans la mise en œuvre et l'optimisation",
+          "pole_droit": "Créer — j'ai besoin de concevoir et d'innover",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Flash test créativité vs exécution"
+        },
+        {
+          "id": "Q125",
+          "texte": "Leading ou following ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Follower — j'excelle dans le soutien et l'exécution des décisions des autres",
+          "pole_droit": "Leader — j'ai besoin d'être au front, de décider et d'influencer",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Flash test leadership"
+        },
+        {
+          "id": "Q126",
+          "texte": "Aujourd'hui ou demain ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Aujourd'hui — je veux des résultats immédiats",
+          "pole_droit": "Demain — j'investis maintenant pour un futur meilleur",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Flash test orientation temporelle"
+        },
+        {
+          "id": "Q127",
+          "texte": "Local ou international ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Local — je veux construire ici, ancré(e) dans ma communauté",
+          "pole_droit": "International — je me vois sur la scène mondiale",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "objectifs",
+          "impact_scoring": "Flash test ambitions géographiques"
+        },
+        {
+          "id": "Q128",
+          "texte": "Tête ou mains ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Mains — je préfère travailler concrètement, physiquement",
+          "pole_droit": "Tête — je préfère réfléchir, analyser, concevoir",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "aptitudes_cognitives",
+          "impact_scoring": "Flash test manuel vs intellectuel"
+        },
+        {
+          "id": "Q129",
+          "texte": "Risque ou sécurité ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Sécurité absolue — je protège ce que j'ai avant tout",
+          "pole_droit": "Risque assumé — pas de grand gain sans grand risque",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Flash test aversion au risque"
+        },
+        {
+          "id": "Q130",
+          "texte": "Impact social ou réussite personnelle ?",
+          "type": "scale_bipolar",
+          "pole_gauche": "Impact social — ma réussite se mesure à l'aide que j'apporte",
+          "pole_droit": "Réussite personnelle — je veux exceller pour moi d'abord",
+          "echelle": 5,
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Flash test altruisme vs individualisme"
+        },
+        {
+          "id": "Q131",
+          "texte": "Quel mot vous décrit le mieux en ce moment ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "ambitieux",
+              "label": "Ambitieux(se)"
+            },
+            {
+              "valeur": "perdu",
+              "label": "Perdu(e)"
+            },
+            {
+              "valeur": "determine",
+              "label": "Déterminé(e)"
+            },
+            {
+              "valeur": "curieux",
+              "label": "Curieux(se)"
+            },
+            {
+              "valeur": "fatigue",
+              "label": "Fatigué(e)"
+            },
+            {
+              "valeur": "confiant",
+              "label": "Confiant(e)"
+            },
+            {
+              "valeur": "pret",
+              "label": "Prêt(e)"
+            },
+            {
+              "valeur": "bloque",
+              "label": "Bloqué(e)"
+            },
+            {
+              "valeur": "enthousiaste",
+              "label": "Enthousiaste"
+            },
+            {
+              "valeur": "realiste",
+              "label": "Réaliste"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "État émotionnel actuel — calibre le ton et l'urgence des recommandations"
+        },
+        {
+          "id": "Q132",
+          "texte": "Qui vous a le plus inspiré(e) professionnellement ? (une personne réelle, fictive ou de votre entourage)",
+          "type": "open_text",
+          "longueur_max": 200,
+          "placeholder": "Ex: Elon Musk / Mon père qui est médecin / Aliko Dangote / Un professeur que j'ai eu…",
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Modèle inspirant — révèle l'archétype de réussite valorisé"
+        },
+        {
+          "id": "Q133",
+          "texte": "Si vous deviez choisir une seule phrase pour décrire votre ambition de vie, laquelle choisiriez-vous ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "etre_meilleur",
+              "label": "Être le/la meilleur(e) dans ce que je fais — l'excellence avant tout"
+            },
+            {
+              "valeur": "changer_monde",
+              "label": "Changer le monde à mon échelle — laisser une trace positive"
+            },
+            {
+              "valeur": "vivre_bien",
+              "label": "Vivre bien, être libre et heureux(se) — la qualité de vie est ma priorité"
+            },
+            {
+              "valeur": "enrichir_famille",
+              "label": "Assurer la prospérité de ma famille et la sécurité de mes proches"
+            },
+            {
+              "valeur": "creer_quelque_chose",
+              "label": "Créer quelque chose qui n'existait pas et qui durera après moi"
+            },
+            {
+              "valeur": "connaître",
+              "label": "Comprendre le monde — apprendre et explorer sans jamais m'arrêter"
+            },
+            {
+              "valeur": "servir",
+              "label": "Servir les autres avec excellence — ma vie est un don aux autres"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "valeurs",
+          "impact_scoring": "Ambition de vie — signal fort sur l'archétype de carrière et les valeurs dominantes"
+        },
+        {
+          "id": "Q134",
+          "texte": "Quel pourcentage de votre potentiel pensez-vous exploiter actuellement ?",
+          "type": "single_choice",
+          "options": [
+            {
+              "valeur": "10-20",
+              "label": "10-20% — je suis très loin de mon potentiel"
+            },
+            {
+              "valeur": "20-40",
+              "label": "20-40% — je commence à peine à me déployer"
+            },
+            {
+              "valeur": "40-60",
+              "label": "40-60% — je suis dans la moyenne, il reste beaucoup à explorer"
+            },
+            {
+              "valeur": "60-80",
+              "label": "60-80% — je performe bien mais j'ai encore de la marge"
+            },
+            {
+              "valeur": "80-100",
+              "label": "80-100% — je suis à mon niveau maximum ou proche"
+            }
+          ],
+          "obligatoire": false,
+          "dimension_analysee": "personnalite",
+          "impact_scoring": "Auto-évaluation du potentiel — calibre le niveau d'ambition des recommandations"
+        },
+        {
+          "id": "Q135",
+          "texte": "Avez-vous quelque chose d'essentiel à nous dire sur vous que les questions n'ont pas abordé ?",
+          "type": "open_text",
+          "longueur_max": 600,
+          "placeholder": "Utilisez cet espace librement pour nous partager tout ce qui vous semble important pour votre orientation…",
+          "obligatoire": false,
+          "dimension_analysee": "contexte_vie",
+          "impact_scoring": "Informations finales libres — enrichit le profil global"
+        }
+      ]
+    }
+  ]
+}

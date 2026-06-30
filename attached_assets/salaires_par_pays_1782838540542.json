@@ -1,0 +1,1846 @@
+{
+  "metadata": {
+    "name": "CareerDNA AI — Base Salariale Mondiale par Pays",
+    "version": "1.0.0",
+    "description": "Données salariales réelles par métier et par pays. Salaires exprimés dans la devise locale et en EUR équivalent. Source : moyennes du marché 2024-2025.",
+    "note": "Les salaires sont exprimés en brut annuel sauf mention contraire. 'mensuel_brut' est précisé quand pertinent selon le pays.",
+    "pays_couverts": 18,
+    "metiers_couverts": 30,
+    "last_updated": "2025-06",
+    "devises": {
+      "EUR": "Euro",
+      "XOF": "Franc CFA (UEMOA)",
+      "USD": "Dollar américain",
+      "GBP": "Livre sterling",
+      "CAD": "Dollar canadien",
+      "CHF": "Franc suisse",
+      "MAD": "Dirham marocain",
+      "DZD": "Dinar algérien",
+      "TND": "Dinar tunisien",
+      "NGN": "Naira nigérian",
+      "GHS": "Cedi ghanéen",
+      "ZAR": "Rand sud-africain",
+      "CMR": "Franc CFA BEAC (Cameroun)",
+      "SEN": "Franc CFA (Sénégal)",
+      "BRL": "Réal brésilien",
+      "AED": "Dirham des EAU",
+      "SGD": "Dollar de Singapour",
+      "MXN": "Peso mexicain"
+    }
+  },
+  "salaires": {
+    "France": {
+      "devise": "EUR",
+      "unite": "mensuel brut (€)",
+      "note": "Salaires exprimés en € brut mensuel. CDI, hors primes et avantages.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 2500,
+          "moyen": 3700,
+          "eleve": 6500,
+          "senior_xp": 8000,
+          "unite": "€/mois brut"
+        },
+        "UX/UI Designer": {
+          "minimum": 2200,
+          "moyen": 3300,
+          "eleve": 5500,
+          "senior_xp": 7000,
+          "unite": "€/mois brut"
+        },
+        "Data Analyst": {
+          "minimum": 2400,
+          "moyen": 3500,
+          "eleve": 5500,
+          "senior_xp": 7500,
+          "unite": "€/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 3000,
+          "moyen": 4500,
+          "eleve": 7000,
+          "senior_xp": 9000,
+          "unite": "€/mois brut"
+        },
+        "Ingénieur DevOps / Cloud": {
+          "minimum": 2800,
+          "moyen": 4200,
+          "eleve": 6800,
+          "senior_xp": 9000,
+          "unite": "€/mois brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 3500,
+          "moyen": 5500,
+          "eleve": 9000,
+          "senior_xp": 12000,
+          "unite": "€/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 3800,
+          "moyen": 6500,
+          "eleve": 10000,
+          "senior_xp": 12000,
+          "unite": "€/mois brut (libéral : revenus nets)"
+        },
+        "Infirmier(ère)": {
+          "minimum": 1900,
+          "moyen": 2600,
+          "eleve": 3800,
+          "senior_xp": 4500,
+          "unite": "€/mois brut"
+        },
+        "Pharmacien": {
+          "minimum": 3200,
+          "moyen": 5000,
+          "eleve": 7500,
+          "senior_xp": 9000,
+          "unite": "€/mois brut"
+        },
+        "Comptable": {
+          "minimum": 1900,
+          "moyen": 2800,
+          "eleve": 4500,
+          "senior_xp": 6000,
+          "unite": "€/mois brut"
+        },
+        "Expert-Comptable": {
+          "minimum": 3500,
+          "moyen": 5500,
+          "eleve": 9000,
+          "senior_xp": 15000,
+          "unite": "€/mois brut"
+        },
+        "Analyste Financier": {
+          "minimum": 3000,
+          "moyen": 4500,
+          "eleve": 8000,
+          "senior_xp": 12000,
+          "unite": "€/mois brut"
+        },
+        "Avocat": {
+          "minimum": 2200,
+          "moyen": 4000,
+          "eleve": 9000,
+          "senior_xp": 20000,
+          "unite": "€/mois brut (libéral : très variable)"
+        },
+        "Architecte": {
+          "minimum": 2200,
+          "moyen": 3500,
+          "eleve": 6000,
+          "senior_xp": 8000,
+          "unite": "€/mois brut"
+        },
+        "Électricien": {
+          "minimum": 1700,
+          "moyen": 2400,
+          "eleve": 3800,
+          "senior_xp": 5000,
+          "unite": "€/mois brut"
+        },
+        "Menuisier": {
+          "minimum": 1600,
+          "moyen": 2200,
+          "eleve": 3500,
+          "senior_xp": 4500,
+          "unite": "€/mois brut"
+        },
+        "Pâtissier": {
+          "minimum": 1600,
+          "moyen": 2200,
+          "eleve": 4000,
+          "senior_xp": 8000,
+          "unite": "€/mois brut (étoilé peut dépasser)"
+        },
+        "Cuisinier / Chef de Cuisine": {
+          "minimum": 1700,
+          "moyen": 2500,
+          "eleve": 5000,
+          "senior_xp": 12000,
+          "unite": "€/mois brut"
+        },
+        "Responsable Marketing Digital": {
+          "minimum": 2500,
+          "moyen": 3800,
+          "eleve": 6500,
+          "senior_xp": 9000,
+          "unite": "€/mois brut"
+        },
+        "Product Manager": {
+          "minimum": 3000,
+          "moyen": 5000,
+          "eleve": 8000,
+          "senior_xp": 12000,
+          "unite": "€/mois brut"
+        },
+        "Ingénieur Mécanique": {
+          "minimum": 2500,
+          "moyen": 3800,
+          "eleve": 6000,
+          "senior_xp": 8000,
+          "unite": "€/mois brut"
+        },
+        "Kinésithérapeute": {
+          "minimum": 2000,
+          "moyen": 4000,
+          "eleve": 6500,
+          "senior_xp": 8000,
+          "unite": "€/mois brut (libéral : revenus nets)"
+        },
+        "Psychologue Clinicien": {
+          "minimum": 1800,
+          "moyen": 2800,
+          "eleve": 4500,
+          "senior_xp": 6000,
+          "unite": "€/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 1800,
+          "moyen": 2600,
+          "eleve": 3800,
+          "senior_xp": 4500,
+          "unite": "€/mois brut"
+        },
+        "Conseiller Immobilier": {
+          "minimum": 1500,
+          "moyen": 3000,
+          "eleve": 6000,
+          "senior_xp": 10000,
+          "unite": "€/mois brut (variable + commissions)"
+        },
+        "Chef de Projet": {
+          "minimum": 2500,
+          "moyen": 4000,
+          "eleve": 6500,
+          "senior_xp": 9000,
+          "unite": "€/mois brut"
+        },
+        "Community Manager": {
+          "minimum": 1800,
+          "moyen": 2500,
+          "eleve": 4000,
+          "senior_xp": 5500,
+          "unite": "€/mois brut"
+        },
+        "Cybersécurité - Analyste SOC": {
+          "minimum": 2800,
+          "moyen": 4200,
+          "eleve": 7000,
+          "senior_xp": 10000,
+          "unite": "€/mois brut"
+        },
+        "Ingénieur Énergies Renouvelables": {
+          "minimum": 2800,
+          "moyen": 4000,
+          "eleve": 6500,
+          "senior_xp": 8500,
+          "unite": "€/mois brut"
+        },
+        "Pilote de Ligne": {
+          "minimum": 4000,
+          "moyen": 7000,
+          "eleve": 12000,
+          "senior_xp": 18000,
+          "unite": "€/mois brut"
+        }
+      }
+    },
+    "Côte d'Ivoire": {
+      "devise": "XOF",
+      "unite": "mensuel net (FCFA)",
+      "note": "Salaires en FCFA net mensuel. Abidjan et zones économiques. Marché formel + secteur privé structuré.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 250000,
+          "moyen": 500000,
+          "eleve": 1200000,
+          "senior_xp": 2000000,
+          "unite": "FCFA/mois net"
+        },
+        "UX/UI Designer": {
+          "minimum": 180000,
+          "moyen": 400000,
+          "eleve": 900000,
+          "senior_xp": 1500000,
+          "unite": "FCFA/mois net"
+        },
+        "Data Analyst": {
+          "minimum": 250000,
+          "moyen": 500000,
+          "eleve": 1000000,
+          "senior_xp": 1800000,
+          "unite": "FCFA/mois net"
+        },
+        "Data Scientist": {
+          "minimum": 350000,
+          "moyen": 700000,
+          "eleve": 1500000,
+          "senior_xp": 2500000,
+          "unite": "FCFA/mois net"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 500000,
+          "moyen": 1000000,
+          "eleve": 2500000,
+          "senior_xp": 4000000,
+          "unite": "FCFA/mois net"
+        },
+        "Médecin Généraliste": {
+          "minimum": 400000,
+          "moyen": 800000,
+          "eleve": 1800000,
+          "senior_xp": 3000000,
+          "unite": "FCFA/mois net"
+        },
+        "Infirmier(ère)": {
+          "minimum": 150000,
+          "moyen": 250000,
+          "eleve": 500000,
+          "senior_xp": 800000,
+          "unite": "FCFA/mois net"
+        },
+        "Pharmacien": {
+          "minimum": 350000,
+          "moyen": 600000,
+          "eleve": 1200000,
+          "senior_xp": 2000000,
+          "unite": "FCFA/mois net"
+        },
+        "Comptable": {
+          "minimum": 150000,
+          "moyen": 300000,
+          "eleve": 700000,
+          "senior_xp": 1200000,
+          "unite": "FCFA/mois net"
+        },
+        "Expert-Comptable": {
+          "minimum": 400000,
+          "moyen": 800000,
+          "eleve": 2000000,
+          "senior_xp": 4000000,
+          "unite": "FCFA/mois net"
+        },
+        "Avocat": {
+          "minimum": 200000,
+          "moyen": 500000,
+          "eleve": 1500000,
+          "senior_xp": 4000000,
+          "unite": "FCFA/mois net (libéral très variable)"
+        },
+        "Architecte": {
+          "minimum": 250000,
+          "moyen": 500000,
+          "eleve": 1200000,
+          "senior_xp": 2500000,
+          "unite": "FCFA/mois net"
+        },
+        "Électricien": {
+          "minimum": 100000,
+          "moyen": 200000,
+          "eleve": 450000,
+          "senior_xp": 700000,
+          "unite": "FCFA/mois net"
+        },
+        "Menuisier": {
+          "minimum": 80000,
+          "moyen": 180000,
+          "eleve": 400000,
+          "senior_xp": 700000,
+          "unite": "FCFA/mois net"
+        },
+        "Pâtissier": {
+          "minimum": 100000,
+          "moyen": 200000,
+          "eleve": 500000,
+          "senior_xp": 1000000,
+          "unite": "FCFA/mois net"
+        },
+        "Cuisinier / Chef de Cuisine": {
+          "minimum": 120000,
+          "moyen": 250000,
+          "eleve": 600000,
+          "senior_xp": 1500000,
+          "unite": "FCFA/mois net"
+        },
+        "Responsable Marketing Digital": {
+          "minimum": 200000,
+          "moyen": 450000,
+          "eleve": 1000000,
+          "senior_xp": 2000000,
+          "unite": "FCFA/mois net"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 120000,
+          "moyen": 220000,
+          "eleve": 400000,
+          "senior_xp": 600000,
+          "unite": "FCFA/mois net"
+        },
+        "Ingénieur Génie Civil": {
+          "minimum": 300000,
+          "moyen": 600000,
+          "eleve": 1500000,
+          "senior_xp": 3000000,
+          "unite": "FCFA/mois net"
+        },
+        "Chef de Projet": {
+          "minimum": 250000,
+          "moyen": 500000,
+          "eleve": 1200000,
+          "senior_xp": 2500000,
+          "unite": "FCFA/mois net"
+        },
+        "Community Manager": {
+          "minimum": 100000,
+          "moyen": 200000,
+          "eleve": 500000,
+          "senior_xp": 900000,
+          "unite": "FCFA/mois net"
+        },
+        "Conseiller Immobilier": {
+          "minimum": 100000,
+          "moyen": 300000,
+          "eleve": 800000,
+          "senior_xp": 2000000,
+          "unite": "FCFA/mois net (+ commissions)"
+        },
+        "Maçon": {
+          "minimum": 80000,
+          "moyen": 150000,
+          "eleve": 350000,
+          "senior_xp": 600000,
+          "unite": "FCFA/mois net"
+        },
+        "Logisticien / Supply Chain": {
+          "minimum": 200000,
+          "moyen": 400000,
+          "eleve": 900000,
+          "senior_xp": 1500000,
+          "unite": "FCFA/mois net"
+        },
+        "Kinésithérapeute": {
+          "minimum": 200000,
+          "moyen": 400000,
+          "eleve": 900000,
+          "senior_xp": 1500000,
+          "unite": "FCFA/mois net"
+        },
+        "Responsable RH": {
+          "minimum": 200000,
+          "moyen": 400000,
+          "eleve": 900000,
+          "senior_xp": 1800000,
+          "unite": "FCFA/mois net"
+        },
+        "Ingénieur Mécanique": {
+          "minimum": 250000,
+          "moyen": 500000,
+          "eleve": 1200000,
+          "senior_xp": 2000000,
+          "unite": "FCFA/mois net"
+        },
+        "Psychologue": {
+          "minimum": 150000,
+          "moyen": 300000,
+          "eleve": 700000,
+          "senior_xp": 1200000,
+          "unite": "FCFA/mois net"
+        },
+        "Diététicien-Nutritionniste": {
+          "minimum": 150000,
+          "moyen": 300000,
+          "eleve": 600000,
+          "senior_xp": 1000000,
+          "unite": "FCFA/mois net"
+        },
+        "Journaliste": {
+          "minimum": 120000,
+          "moyen": 250000,
+          "eleve": 600000,
+          "senior_xp": 1200000,
+          "unite": "FCFA/mois net"
+        }
+      }
+    },
+    "Sénégal": {
+      "devise": "XOF",
+      "unite": "mensuel net (FCFA)",
+      "note": "Salaires en FCFA net mensuel. Dakar principalement. Économie en forte croissance.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 200000,
+          "moyen": 450000,
+          "eleve": 1000000,
+          "senior_xp": 1800000,
+          "unite": "FCFA/mois net"
+        },
+        "Data Analyst": {
+          "minimum": 200000,
+          "moyen": 400000,
+          "eleve": 900000,
+          "senior_xp": 1600000,
+          "unite": "FCFA/mois net"
+        },
+        "Médecin Généraliste": {
+          "minimum": 350000,
+          "moyen": 700000,
+          "eleve": 1500000,
+          "senior_xp": 2500000,
+          "unite": "FCFA/mois net"
+        },
+        "Infirmier(ère)": {
+          "minimum": 120000,
+          "moyen": 220000,
+          "eleve": 450000,
+          "senior_xp": 700000,
+          "unite": "FCFA/mois net"
+        },
+        "Comptable": {
+          "minimum": 130000,
+          "moyen": 280000,
+          "eleve": 650000,
+          "senior_xp": 1100000,
+          "unite": "FCFA/mois net"
+        },
+        "Avocat": {
+          "minimum": 180000,
+          "moyen": 450000,
+          "eleve": 1200000,
+          "senior_xp": 3000000,
+          "unite": "FCFA/mois net"
+        },
+        "Architecte": {
+          "minimum": 200000,
+          "moyen": 450000,
+          "eleve": 1000000,
+          "senior_xp": 2000000,
+          "unite": "FCFA/mois net"
+        },
+        "Électricien": {
+          "minimum": 80000,
+          "moyen": 180000,
+          "eleve": 400000,
+          "senior_xp": 650000,
+          "unite": "FCFA/mois net"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 100000,
+          "moyen": 200000,
+          "eleve": 380000,
+          "senior_xp": 550000,
+          "unite": "FCFA/mois net"
+        },
+        "Responsable Marketing Digital": {
+          "minimum": 180000,
+          "moyen": 380000,
+          "eleve": 900000,
+          "senior_xp": 1800000,
+          "unite": "FCFA/mois net"
+        }
+      }
+    },
+    "Cameroun": {
+      "devise": "XAF",
+      "unite": "mensuel net (FCFA)",
+      "note": "Salaires en Franc CFA BEAC net mensuel. Douala et Yaoundé principalement.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 150000,
+          "moyen": 350000,
+          "eleve": 800000,
+          "senior_xp": 1500000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Data Analyst": {
+          "minimum": 150000,
+          "moyen": 320000,
+          "eleve": 750000,
+          "senior_xp": 1400000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Médecin Généraliste": {
+          "minimum": 300000,
+          "moyen": 600000,
+          "eleve": 1400000,
+          "senior_xp": 2500000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Infirmier(ère)": {
+          "minimum": 100000,
+          "moyen": 200000,
+          "eleve": 400000,
+          "senior_xp": 650000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Comptable": {
+          "minimum": 100000,
+          "moyen": 250000,
+          "eleve": 600000,
+          "senior_xp": 1000000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Avocat": {
+          "minimum": 150000,
+          "moyen": 400000,
+          "eleve": 1000000,
+          "senior_xp": 3000000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Architecte": {
+          "minimum": 180000,
+          "moyen": 400000,
+          "eleve": 900000,
+          "senior_xp": 1800000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Électricien": {
+          "minimum": 70000,
+          "moyen": 150000,
+          "eleve": 350000,
+          "senior_xp": 600000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 80000,
+          "moyen": 180000,
+          "eleve": 350000,
+          "senior_xp": 500000,
+          "unite": "FCFA BEAC/mois net"
+        },
+        "Ingénieur Mécanique": {
+          "minimum": 200000,
+          "moyen": 450000,
+          "eleve": 1000000,
+          "senior_xp": 1800000,
+          "unite": "FCFA BEAC/mois net"
+        }
+      }
+    },
+    "Maroc": {
+      "devise": "MAD",
+      "unite": "mensuel brut (MAD)",
+      "note": "Salaires en Dirham marocain brut mensuel. Casablanca, Rabat, Marrakech.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 7000,
+          "moyen": 13000,
+          "eleve": 25000,
+          "senior_xp": 40000,
+          "unite": "MAD/mois brut"
+        },
+        "UX/UI Designer": {
+          "minimum": 6000,
+          "moyen": 11000,
+          "eleve": 22000,
+          "senior_xp": 35000,
+          "unite": "MAD/mois brut"
+        },
+        "Data Analyst": {
+          "minimum": 7000,
+          "moyen": 13000,
+          "eleve": 25000,
+          "senior_xp": 40000,
+          "unite": "MAD/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 10000,
+          "moyen": 18000,
+          "eleve": 35000,
+          "senior_xp": 55000,
+          "unite": "MAD/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 12000,
+          "moyen": 22000,
+          "eleve": 45000,
+          "senior_xp": 70000,
+          "unite": "MAD/mois brut"
+        },
+        "Infirmier(ère)": {
+          "minimum": 5000,
+          "moyen": 8500,
+          "eleve": 14000,
+          "senior_xp": 20000,
+          "unite": "MAD/mois brut"
+        },
+        "Comptable": {
+          "minimum": 5000,
+          "moyen": 9000,
+          "eleve": 18000,
+          "senior_xp": 30000,
+          "unite": "MAD/mois brut"
+        },
+        "Avocat": {
+          "minimum": 6000,
+          "moyen": 15000,
+          "eleve": 40000,
+          "senior_xp": 100000,
+          "unite": "MAD/mois brut"
+        },
+        "Architecte": {
+          "minimum": 7000,
+          "moyen": 13000,
+          "eleve": 28000,
+          "senior_xp": 45000,
+          "unite": "MAD/mois brut"
+        },
+        "Électricien": {
+          "minimum": 3500,
+          "moyen": 6500,
+          "eleve": 12000,
+          "senior_xp": 18000,
+          "unite": "MAD/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 4500,
+          "moyen": 7500,
+          "eleve": 13000,
+          "senior_xp": 18000,
+          "unite": "MAD/mois brut"
+        },
+        "Responsable Marketing Digital": {
+          "minimum": 7000,
+          "moyen": 13000,
+          "eleve": 26000,
+          "senior_xp": 42000,
+          "unite": "MAD/mois brut"
+        },
+        "Ingénieur Génie Civil": {
+          "minimum": 8000,
+          "moyen": 15000,
+          "eleve": 30000,
+          "senior_xp": 50000,
+          "unite": "MAD/mois brut"
+        },
+        "Chef de Projet": {
+          "minimum": 8000,
+          "moyen": 15000,
+          "eleve": 28000,
+          "senior_xp": 45000,
+          "unite": "MAD/mois brut"
+        },
+        "Pharmacien": {
+          "minimum": 10000,
+          "moyen": 18000,
+          "eleve": 35000,
+          "senior_xp": 55000,
+          "unite": "MAD/mois brut"
+        }
+      }
+    },
+    "Tunisie": {
+      "devise": "TND",
+      "unite": "mensuel brut (TND)",
+      "note": "Salaires en Dinar tunisien brut mensuel. Tunis et centres économiques.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 1500,
+          "moyen": 2800,
+          "eleve": 5500,
+          "senior_xp": 9000,
+          "unite": "TND/mois brut"
+        },
+        "Data Analyst": {
+          "minimum": 1500,
+          "moyen": 2800,
+          "eleve": 5500,
+          "senior_xp": 9000,
+          "unite": "TND/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 2000,
+          "moyen": 3800,
+          "eleve": 8000,
+          "senior_xp": 14000,
+          "unite": "TND/mois brut"
+        },
+        "Comptable": {
+          "minimum": 900,
+          "moyen": 1800,
+          "eleve": 4000,
+          "senior_xp": 7000,
+          "unite": "TND/mois brut"
+        },
+        "Avocat": {
+          "minimum": 1200,
+          "moyen": 2500,
+          "eleve": 7000,
+          "senior_xp": 15000,
+          "unite": "TND/mois brut"
+        },
+        "Architecte": {
+          "minimum": 1200,
+          "moyen": 2500,
+          "eleve": 5500,
+          "senior_xp": 9000,
+          "unite": "TND/mois brut"
+        },
+        "Électricien": {
+          "minimum": 700,
+          "moyen": 1300,
+          "eleve": 2800,
+          "senior_xp": 4500,
+          "unite": "TND/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 800,
+          "moyen": 1500,
+          "eleve": 2800,
+          "senior_xp": 4000,
+          "unite": "TND/mois brut"
+        },
+        "Responsable Marketing Digital": {
+          "minimum": 1200,
+          "moyen": 2500,
+          "eleve": 5000,
+          "senior_xp": 8000,
+          "unite": "TND/mois brut"
+        },
+        "Ingénieur Mécanique": {
+          "minimum": 1400,
+          "moyen": 2800,
+          "eleve": 6000,
+          "senior_xp": 10000,
+          "unite": "TND/mois brut"
+        }
+      }
+    },
+    "Algérie": {
+      "devise": "DZD",
+      "unite": "mensuel brut (DZD)",
+      "note": "Salaires en Dinar algérien brut mensuel. Alger et grands centres urbains.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 60000,
+          "moyen": 120000,
+          "eleve": 250000,
+          "senior_xp": 400000,
+          "unite": "DZD/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 80000,
+          "moyen": 180000,
+          "eleve": 400000,
+          "senior_xp": 700000,
+          "unite": "DZD/mois brut"
+        },
+        "Comptable": {
+          "minimum": 40000,
+          "moyen": 80000,
+          "eleve": 180000,
+          "senior_xp": 300000,
+          "unite": "DZD/mois brut"
+        },
+        "Avocat": {
+          "minimum": 50000,
+          "moyen": 120000,
+          "eleve": 350000,
+          "senior_xp": 800000,
+          "unite": "DZD/mois brut"
+        },
+        "Architecte": {
+          "minimum": 60000,
+          "moyen": 130000,
+          "eleve": 300000,
+          "senior_xp": 550000,
+          "unite": "DZD/mois brut"
+        },
+        "Électricien": {
+          "minimum": 35000,
+          "moyen": 65000,
+          "eleve": 130000,
+          "senior_xp": 220000,
+          "unite": "DZD/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 40000,
+          "moyen": 75000,
+          "eleve": 140000,
+          "senior_xp": 200000,
+          "unite": "DZD/mois brut"
+        },
+        "Ingénieur Mécanique": {
+          "minimum": 60000,
+          "moyen": 130000,
+          "eleve": 280000,
+          "senior_xp": 480000,
+          "unite": "DZD/mois brut"
+        },
+        "Responsable Marketing Digital": {
+          "minimum": 55000,
+          "moyen": 110000,
+          "eleve": 240000,
+          "senior_xp": 420000,
+          "unite": "DZD/mois brut"
+        },
+        "Pharmacien": {
+          "minimum": 70000,
+          "moyen": 150000,
+          "eleve": 350000,
+          "senior_xp": 600000,
+          "unite": "DZD/mois brut"
+        }
+      }
+    },
+    "Nigeria": {
+      "devise": "NGN",
+      "unite": "mensuel brut (NGN)",
+      "note": "Salaires en Naira nigérian brut mensuel. Lagos, Abuja. 1 USD ≈ 1600 NGN (2025).",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 400000,
+          "moyen": 900000,
+          "eleve": 2500000,
+          "senior_xp": 5000000,
+          "unite": "NGN/mois brut"
+        },
+        "Data Analyst": {
+          "minimum": 350000,
+          "moyen": 800000,
+          "eleve": 2000000,
+          "senior_xp": 4000000,
+          "unite": "NGN/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 500000,
+          "moyen": 1200000,
+          "eleve": 3500000,
+          "senior_xp": 7000000,
+          "unite": "NGN/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 350000,
+          "moyen": 800000,
+          "eleve": 2500000,
+          "senior_xp": 5000000,
+          "unite": "NGN/mois brut"
+        },
+        "Comptable": {
+          "minimum": 200000,
+          "moyen": 500000,
+          "eleve": 1500000,
+          "senior_xp": 3000000,
+          "unite": "NGN/mois brut"
+        },
+        "Avocat": {
+          "minimum": 250000,
+          "moyen": 700000,
+          "eleve": 3000000,
+          "senior_xp": 8000000,
+          "unite": "NGN/mois brut"
+        },
+        "Architecte": {
+          "minimum": 300000,
+          "moyen": 700000,
+          "eleve": 2000000,
+          "senior_xp": 4000000,
+          "unite": "NGN/mois brut"
+        },
+        "Électricien": {
+          "minimum": 80000,
+          "moyen": 200000,
+          "eleve": 500000,
+          "senior_xp": 900000,
+          "unite": "NGN/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 80000,
+          "moyen": 200000,
+          "eleve": 500000,
+          "senior_xp": 900000,
+          "unite": "NGN/mois brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 800000,
+          "moyen": 2000000,
+          "eleve": 6000000,
+          "senior_xp": 12000000,
+          "unite": "NGN/mois brut"
+        }
+      }
+    },
+    "Ghana": {
+      "devise": "GHS",
+      "unite": "mensuel brut (GHS)",
+      "note": "Salaires en Cedi ghanéen brut mensuel. Accra principalement. 1 USD ≈ 15 GHS (2025).",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 3000,
+          "moyen": 7000,
+          "eleve": 18000,
+          "senior_xp": 35000,
+          "unite": "GHS/mois brut"
+        },
+        "Data Analyst": {
+          "minimum": 2800,
+          "moyen": 6500,
+          "eleve": 16000,
+          "senior_xp": 30000,
+          "unite": "GHS/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 4000,
+          "moyen": 9000,
+          "eleve": 22000,
+          "senior_xp": 40000,
+          "unite": "GHS/mois brut"
+        },
+        "Comptable": {
+          "minimum": 2000,
+          "moyen": 4500,
+          "eleve": 11000,
+          "senior_xp": 20000,
+          "unite": "GHS/mois brut"
+        },
+        "Avocat": {
+          "minimum": 2500,
+          "moyen": 6000,
+          "eleve": 20000,
+          "senior_xp": 50000,
+          "unite": "GHS/mois brut"
+        },
+        "Électricien": {
+          "minimum": 1000,
+          "moyen": 2200,
+          "eleve": 5000,
+          "senior_xp": 9000,
+          "unite": "GHS/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 1000,
+          "moyen": 2200,
+          "eleve": 5000,
+          "senior_xp": 8500,
+          "unite": "GHS/mois brut"
+        },
+        "Architecte": {
+          "minimum": 3000,
+          "moyen": 7000,
+          "eleve": 17000,
+          "senior_xp": 30000,
+          "unite": "GHS/mois brut"
+        },
+        "Pharmacien": {
+          "minimum": 3500,
+          "moyen": 8000,
+          "eleve": 20000,
+          "senior_xp": 35000,
+          "unite": "GHS/mois brut"
+        },
+        "Ingénieur Génie Civil": {
+          "minimum": 3500,
+          "moyen": 8000,
+          "eleve": 20000,
+          "senior_xp": 38000,
+          "unite": "GHS/mois brut"
+        }
+      }
+    },
+    "Afrique du Sud": {
+      "devise": "ZAR",
+      "unite": "mensuel brut (ZAR)",
+      "note": "Salaires en Rand sud-africain brut mensuel. Johannesburg, Cape Town, Durban.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 20000,
+          "moyen": 45000,
+          "eleve": 90000,
+          "senior_xp": 160000,
+          "unite": "ZAR/mois brut"
+        },
+        "Data Analyst": {
+          "minimum": 18000,
+          "moyen": 40000,
+          "eleve": 80000,
+          "senior_xp": 140000,
+          "unite": "ZAR/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 25000,
+          "moyen": 60000,
+          "eleve": 120000,
+          "senior_xp": 200000,
+          "unite": "ZAR/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 30000,
+          "moyen": 70000,
+          "eleve": 150000,
+          "senior_xp": 260000,
+          "unite": "ZAR/mois brut"
+        },
+        "Infirmier(ère)": {
+          "minimum": 12000,
+          "moyen": 25000,
+          "eleve": 50000,
+          "senior_xp": 80000,
+          "unite": "ZAR/mois brut"
+        },
+        "Comptable": {
+          "minimum": 15000,
+          "moyen": 35000,
+          "eleve": 75000,
+          "senior_xp": 130000,
+          "unite": "ZAR/mois brut"
+        },
+        "Avocat": {
+          "minimum": 20000,
+          "moyen": 50000,
+          "eleve": 130000,
+          "senior_xp": 280000,
+          "unite": "ZAR/mois brut"
+        },
+        "Architecte": {
+          "minimum": 20000,
+          "moyen": 45000,
+          "eleve": 95000,
+          "senior_xp": 170000,
+          "unite": "ZAR/mois brut"
+        },
+        "Électricien": {
+          "minimum": 8000,
+          "moyen": 18000,
+          "eleve": 40000,
+          "senior_xp": 70000,
+          "unite": "ZAR/mois brut"
+        },
+        "Ingénieur Mécanique": {
+          "minimum": 25000,
+          "moyen": 55000,
+          "eleve": 110000,
+          "senior_xp": 190000,
+          "unite": "ZAR/mois brut"
+        }
+      }
+    },
+    "Canada": {
+      "devise": "CAD",
+      "unite": "annuel brut (CAD)",
+      "note": "Salaires en Dollar canadien brut annuel. Toronto, Montréal, Vancouver.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 65000,
+          "moyen": 95000,
+          "eleve": 145000,
+          "senior_xp": 200000,
+          "unite": "CAD/an brut"
+        },
+        "UX/UI Designer": {
+          "minimum": 60000,
+          "moyen": 85000,
+          "eleve": 130000,
+          "senior_xp": 175000,
+          "unite": "CAD/an brut"
+        },
+        "Data Scientist": {
+          "minimum": 80000,
+          "moyen": 115000,
+          "eleve": 175000,
+          "senior_xp": 240000,
+          "unite": "CAD/an brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 200000,
+          "moyen": 280000,
+          "eleve": 380000,
+          "senior_xp": 500000,
+          "unite": "CAD/an brut"
+        },
+        "Infirmier(ère)": {
+          "minimum": 60000,
+          "moyen": 80000,
+          "eleve": 110000,
+          "senior_xp": 140000,
+          "unite": "CAD/an brut"
+        },
+        "Comptable": {
+          "minimum": 50000,
+          "moyen": 75000,
+          "eleve": 120000,
+          "senior_xp": 170000,
+          "unite": "CAD/an brut"
+        },
+        "Avocat": {
+          "minimum": 70000,
+          "moyen": 130000,
+          "eleve": 280000,
+          "senior_xp": 500000,
+          "unite": "CAD/an brut"
+        },
+        "Architecte": {
+          "minimum": 60000,
+          "moyen": 90000,
+          "eleve": 140000,
+          "senior_xp": 190000,
+          "unite": "CAD/an brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 110000,
+          "moyen": 160000,
+          "eleve": 240000,
+          "senior_xp": 350000,
+          "unite": "CAD/an brut"
+        },
+        "Pilote de Ligne": {
+          "minimum": 80000,
+          "moyen": 160000,
+          "eleve": 280000,
+          "senior_xp": 400000,
+          "unite": "CAD/an brut"
+        }
+      }
+    },
+    "Belgique": {
+      "devise": "EUR",
+      "unite": "mensuel brut (EUR)",
+      "note": "Salaires en Euro brut mensuel. Bruxelles, Anvers, Liège.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 2800,
+          "moyen": 4200,
+          "eleve": 6800,
+          "senior_xp": 9500,
+          "unite": "€/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 3500,
+          "moyen": 5200,
+          "eleve": 8500,
+          "senior_xp": 12000,
+          "unite": "€/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 4000,
+          "moyen": 7500,
+          "eleve": 12000,
+          "senior_xp": 15000,
+          "unite": "€/mois brut"
+        },
+        "Comptable": {
+          "minimum": 2200,
+          "moyen": 3500,
+          "eleve": 5500,
+          "senior_xp": 8000,
+          "unite": "€/mois brut"
+        },
+        "Avocat": {
+          "minimum": 2500,
+          "moyen": 5000,
+          "eleve": 10000,
+          "senior_xp": 20000,
+          "unite": "€/mois brut"
+        },
+        "Électricien": {
+          "minimum": 2000,
+          "moyen": 3000,
+          "eleve": 4800,
+          "senior_xp": 6500,
+          "unite": "€/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 2300,
+          "moyen": 3200,
+          "eleve": 4500,
+          "senior_xp": 6000,
+          "unite": "€/mois brut"
+        },
+        "Architecte": {
+          "minimum": 2500,
+          "moyen": 4000,
+          "eleve": 6500,
+          "senior_xp": 9000,
+          "unite": "€/mois brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 4000,
+          "moyen": 6500,
+          "eleve": 10000,
+          "senior_xp": 14000,
+          "unite": "€/mois brut"
+        },
+        "Product Manager": {
+          "minimum": 3500,
+          "moyen": 5500,
+          "eleve": 9000,
+          "senior_xp": 13000,
+          "unite": "€/mois brut"
+        }
+      }
+    },
+    "Suisse": {
+      "devise": "CHF",
+      "unite": "mensuel brut (CHF)",
+      "note": "Salaires en Franc suisse brut mensuel. Genève, Zurich, Berne. Coût de la vie très élevé.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 6000,
+          "moyen": 9000,
+          "eleve": 13000,
+          "senior_xp": 18000,
+          "unite": "CHF/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 8000,
+          "moyen": 12000,
+          "eleve": 18000,
+          "senior_xp": 25000,
+          "unite": "CHF/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 10000,
+          "moyen": 16000,
+          "eleve": 25000,
+          "senior_xp": 35000,
+          "unite": "CHF/mois brut"
+        },
+        "Infirmier(ère)": {
+          "minimum": 5500,
+          "moyen": 7500,
+          "eleve": 10500,
+          "senior_xp": 14000,
+          "unite": "CHF/mois brut"
+        },
+        "Comptable": {
+          "minimum": 5500,
+          "moyen": 8000,
+          "eleve": 13000,
+          "senior_xp": 18000,
+          "unite": "CHF/mois brut"
+        },
+        "Avocat": {
+          "minimum": 7000,
+          "moyen": 12000,
+          "eleve": 22000,
+          "senior_xp": 40000,
+          "unite": "CHF/mois brut"
+        },
+        "Architecte": {
+          "minimum": 6000,
+          "moyen": 9500,
+          "eleve": 15000,
+          "senior_xp": 22000,
+          "unite": "CHF/mois brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 9000,
+          "moyen": 14000,
+          "eleve": 22000,
+          "senior_xp": 35000,
+          "unite": "CHF/mois brut"
+        },
+        "Pilote de Ligne": {
+          "minimum": 10000,
+          "moyen": 18000,
+          "eleve": 28000,
+          "senior_xp": 40000,
+          "unite": "CHF/mois brut"
+        },
+        "Pharmacien": {
+          "minimum": 7000,
+          "moyen": 10500,
+          "eleve": 15000,
+          "senior_xp": 20000,
+          "unite": "CHF/mois brut"
+        }
+      }
+    },
+    "Royaume-Uni": {
+      "devise": "GBP",
+      "unite": "annuel brut (GBP)",
+      "note": "Salaires en Livre sterling brut annuel. Londres, Manchester, Birmingham.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 40000,
+          "moyen": 65000,
+          "eleve": 100000,
+          "senior_xp": 150000,
+          "unite": "GBP/an brut"
+        },
+        "Data Analyst": {
+          "minimum": 35000,
+          "moyen": 55000,
+          "eleve": 85000,
+          "senior_xp": 130000,
+          "unite": "GBP/an brut"
+        },
+        "Data Scientist": {
+          "minimum": 50000,
+          "moyen": 75000,
+          "eleve": 120000,
+          "senior_xp": 180000,
+          "unite": "GBP/an brut"
+        },
+        "Médecin Généraliste (GP)": {
+          "minimum": 67000,
+          "moyen": 103000,
+          "eleve": 140000,
+          "senior_xp": 190000,
+          "unite": "GBP/an brut"
+        },
+        "Infirmier(ère)": {
+          "minimum": 27000,
+          "moyen": 38000,
+          "eleve": 55000,
+          "senior_xp": 75000,
+          "unite": "GBP/an brut"
+        },
+        "Comptable": {
+          "minimum": 30000,
+          "moyen": 52000,
+          "eleve": 90000,
+          "senior_xp": 140000,
+          "unite": "GBP/an brut"
+        },
+        "Avocat (Solicitor)": {
+          "minimum": 40000,
+          "moyen": 80000,
+          "eleve": 180000,
+          "senior_xp": 400000,
+          "unite": "GBP/an brut"
+        },
+        "Architecte": {
+          "minimum": 35000,
+          "moyen": 55000,
+          "eleve": 85000,
+          "senior_xp": 130000,
+          "unite": "GBP/an brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 65000,
+          "moyen": 100000,
+          "eleve": 160000,
+          "senior_xp": 250000,
+          "unite": "GBP/an brut"
+        },
+        "Product Manager": {
+          "minimum": 55000,
+          "moyen": 85000,
+          "eleve": 130000,
+          "senior_xp": 200000,
+          "unite": "GBP/an brut"
+        }
+      }
+    },
+    "États-Unis": {
+      "devise": "USD",
+      "unite": "annuel brut (USD)",
+      "note": "Salaires en Dollar américain brut annuel. Varient fortement selon les États (SF/NYC > autres villes).",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 70000,
+          "moyen": 120000,
+          "eleve": 200000,
+          "senior_xp": 350000,
+          "unite": "USD/an brut"
+        },
+        "UX/UI Designer": {
+          "minimum": 65000,
+          "moyen": 105000,
+          "eleve": 175000,
+          "senior_xp": 280000,
+          "unite": "USD/an brut"
+        },
+        "Data Analyst": {
+          "minimum": 60000,
+          "moyen": 95000,
+          "eleve": 150000,
+          "senior_xp": 220000,
+          "unite": "USD/an brut"
+        },
+        "Data Scientist": {
+          "minimum": 90000,
+          "moyen": 145000,
+          "eleve": 230000,
+          "senior_xp": 400000,
+          "unite": "USD/an brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 130000,
+          "moyen": 210000,
+          "eleve": 380000,
+          "senior_xp": 700000,
+          "unite": "USD/an brut (stock inclus dans top tier)"
+        },
+        "Médecin Généraliste": {
+          "minimum": 200000,
+          "moyen": 280000,
+          "eleve": 380000,
+          "senior_xp": 500000,
+          "unite": "USD/an brut"
+        },
+        "Infirmier(ère) — RN": {
+          "minimum": 65000,
+          "moyen": 85000,
+          "eleve": 130000,
+          "senior_xp": 170000,
+          "unite": "USD/an brut"
+        },
+        "Avocat": {
+          "minimum": 80000,
+          "moyen": 160000,
+          "eleve": 400000,
+          "senior_xp": 1000000,
+          "unite": "USD/an brut (Big Law : 200k+ dès débutant)"
+        },
+        "Comptable (CPA)": {
+          "minimum": 55000,
+          "moyen": 90000,
+          "eleve": 150000,
+          "senior_xp": 250000,
+          "unite": "USD/an brut"
+        },
+        "Product Manager": {
+          "minimum": 100000,
+          "moyen": 165000,
+          "eleve": 280000,
+          "senior_xp": 500000,
+          "unite": "USD/an brut"
+        },
+        "Cybersécurité - Analyste SOC": {
+          "minimum": 75000,
+          "moyen": 120000,
+          "eleve": 190000,
+          "senior_xp": 280000,
+          "unite": "USD/an brut"
+        },
+        "Chef de Cuisine": {
+          "minimum": 45000,
+          "moyen": 75000,
+          "eleve": 120000,
+          "senior_xp": 200000,
+          "unite": "USD/an brut"
+        },
+        "Architecte": {
+          "minimum": 60000,
+          "moyen": 95000,
+          "eleve": 150000,
+          "senior_xp": 220000,
+          "unite": "USD/an brut"
+        },
+        "Pilote de Ligne": {
+          "minimum": 90000,
+          "moyen": 200000,
+          "eleve": 350000,
+          "senior_xp": 500000,
+          "unite": "USD/an brut"
+        },
+        "Kinésithérapeute (PT)": {
+          "minimum": 65000,
+          "moyen": 95000,
+          "eleve": 140000,
+          "senior_xp": 190000,
+          "unite": "USD/an brut"
+        }
+      }
+    },
+    "Émirats Arabes Unis": {
+      "devise": "AED",
+      "unite": "mensuel net (AED)",
+      "note": "Salaires en Dirham des EAU net mensuel (pas d'impôt sur le revenu). Dubaï, Abu Dhabi.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 8000,
+          "moyen": 18000,
+          "eleve": 35000,
+          "senior_xp": 60000,
+          "unite": "AED/mois net"
+        },
+        "Data Scientist": {
+          "minimum": 15000,
+          "moyen": 28000,
+          "eleve": 50000,
+          "senior_xp": 80000,
+          "unite": "AED/mois net"
+        },
+        "Médecin Généraliste": {
+          "minimum": 20000,
+          "moyen": 38000,
+          "eleve": 65000,
+          "senior_xp": 100000,
+          "unite": "AED/mois net"
+        },
+        "Infirmier(ère)": {
+          "minimum": 8000,
+          "moyen": 14000,
+          "eleve": 22000,
+          "senior_xp": 32000,
+          "unite": "AED/mois net"
+        },
+        "Comptable": {
+          "minimum": 6000,
+          "moyen": 12000,
+          "eleve": 25000,
+          "senior_xp": 45000,
+          "unite": "AED/mois net"
+        },
+        "Avocat": {
+          "minimum": 12000,
+          "moyen": 25000,
+          "eleve": 60000,
+          "senior_xp": 150000,
+          "unite": "AED/mois net"
+        },
+        "Architecte": {
+          "minimum": 10000,
+          "moyen": 20000,
+          "eleve": 40000,
+          "senior_xp": 70000,
+          "unite": "AED/mois net"
+        },
+        "Chef de Cuisine": {
+          "minimum": 5000,
+          "moyen": 12000,
+          "eleve": 30000,
+          "senior_xp": 60000,
+          "unite": "AED/mois net"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 20000,
+          "moyen": 40000,
+          "eleve": 75000,
+          "senior_xp": 130000,
+          "unite": "AED/mois net"
+        },
+        "Pilote de Ligne": {
+          "minimum": 35000,
+          "moyen": 60000,
+          "eleve": 95000,
+          "senior_xp": 140000,
+          "unite": "AED/mois net (+ logement souvent fourni)"
+        }
+      }
+    },
+    "Singapour": {
+      "devise": "SGD",
+      "unite": "mensuel brut (SGD)",
+      "note": "Salaires en Dollar de Singapour brut mensuel. Hub technologique et financier asiatique.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 4000,
+          "moyen": 7500,
+          "eleve": 13000,
+          "senior_xp": 22000,
+          "unite": "SGD/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 6000,
+          "moyen": 10000,
+          "eleve": 18000,
+          "senior_xp": 30000,
+          "unite": "SGD/mois brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 8000,
+          "moyen": 14000,
+          "eleve": 25000,
+          "senior_xp": 45000,
+          "unite": "SGD/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 7000,
+          "moyen": 13000,
+          "eleve": 25000,
+          "senior_xp": 40000,
+          "unite": "SGD/mois brut"
+        },
+        "Comptable": {
+          "minimum": 3500,
+          "moyen": 6000,
+          "eleve": 11000,
+          "senior_xp": 18000,
+          "unite": "SGD/mois brut"
+        },
+        "Avocat": {
+          "minimum": 5000,
+          "moyen": 10000,
+          "eleve": 22000,
+          "senior_xp": 50000,
+          "unite": "SGD/mois brut"
+        },
+        "Architecte": {
+          "minimum": 4000,
+          "moyen": 7500,
+          "eleve": 14000,
+          "senior_xp": 22000,
+          "unite": "SGD/mois brut"
+        },
+        "Product Manager": {
+          "minimum": 6000,
+          "moyen": 11000,
+          "eleve": 20000,
+          "senior_xp": 35000,
+          "unite": "SGD/mois brut"
+        },
+        "Cybersécurité - Analyste SOC": {
+          "minimum": 5500,
+          "moyen": 9000,
+          "eleve": 16000,
+          "senior_xp": 28000,
+          "unite": "SGD/mois brut"
+        },
+        "Pilote de Ligne": {
+          "minimum": 8000,
+          "moyen": 15000,
+          "eleve": 25000,
+          "senior_xp": 40000,
+          "unite": "SGD/mois brut"
+        }
+      }
+    },
+    "Brésil": {
+      "devise": "BRL",
+      "unite": "mensuel brut (BRL)",
+      "note": "Salaires en Réal brésilien brut mensuel. São Paulo, Rio de Janeiro, Brasília.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 5000,
+          "moyen": 10000,
+          "eleve": 20000,
+          "senior_xp": 35000,
+          "unite": "BRL/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 7000,
+          "moyen": 14000,
+          "eleve": 28000,
+          "senior_xp": 50000,
+          "unite": "BRL/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 8000,
+          "moyen": 18000,
+          "eleve": 40000,
+          "senior_xp": 70000,
+          "unite": "BRL/mois brut"
+        },
+        "Comptable": {
+          "minimum": 3000,
+          "moyen": 6500,
+          "eleve": 15000,
+          "senior_xp": 30000,
+          "unite": "BRL/mois brut"
+        },
+        "Avocat": {
+          "minimum": 4000,
+          "moyen": 10000,
+          "eleve": 30000,
+          "senior_xp": 80000,
+          "unite": "BRL/mois brut"
+        },
+        "Architecte": {
+          "minimum": 4000,
+          "moyen": 9000,
+          "eleve": 20000,
+          "senior_xp": 38000,
+          "unite": "BRL/mois brut"
+        },
+        "Électricien": {
+          "minimum": 2000,
+          "moyen": 4000,
+          "eleve": 9000,
+          "senior_xp": 16000,
+          "unite": "BRL/mois brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 12000,
+          "moyen": 22000,
+          "eleve": 45000,
+          "senior_xp": 90000,
+          "unite": "BRL/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 2500,
+          "moyen": 5000,
+          "eleve": 10000,
+          "senior_xp": 16000,
+          "unite": "BRL/mois brut"
+        },
+        "Chef de Cuisine": {
+          "minimum": 3000,
+          "moyen": 7000,
+          "eleve": 18000,
+          "senior_xp": 40000,
+          "unite": "BRL/mois brut"
+        }
+      }
+    },
+    "Mexique": {
+      "devise": "MXN",
+      "unite": "mensuel brut (MXN)",
+      "note": "Salaires en Peso mexicain brut mensuel. Mexico, Guadalajara, Monterrey.",
+      "metiers": {
+        "Développeur Web Full-Stack": {
+          "minimum": 15000,
+          "moyen": 35000,
+          "eleve": 70000,
+          "senior_xp": 130000,
+          "unite": "MXN/mois brut"
+        },
+        "Data Scientist": {
+          "minimum": 25000,
+          "moyen": 55000,
+          "eleve": 110000,
+          "senior_xp": 200000,
+          "unite": "MXN/mois brut"
+        },
+        "Médecin Généraliste": {
+          "minimum": 20000,
+          "moyen": 45000,
+          "eleve": 100000,
+          "senior_xp": 180000,
+          "unite": "MXN/mois brut"
+        },
+        "Comptable": {
+          "minimum": 10000,
+          "moyen": 22000,
+          "eleve": 50000,
+          "senior_xp": 90000,
+          "unite": "MXN/mois brut"
+        },
+        "Avocat": {
+          "minimum": 12000,
+          "moyen": 30000,
+          "eleve": 80000,
+          "senior_xp": 200000,
+          "unite": "MXN/mois brut"
+        },
+        "Architecte": {
+          "minimum": 12000,
+          "moyen": 28000,
+          "eleve": 60000,
+          "senior_xp": 110000,
+          "unite": "MXN/mois brut"
+        },
+        "Électricien": {
+          "minimum": 6000,
+          "moyen": 14000,
+          "eleve": 30000,
+          "senior_xp": 55000,
+          "unite": "MXN/mois brut"
+        },
+        "Ingénieur en Intelligence Artificielle": {
+          "minimum": 40000,
+          "moyen": 80000,
+          "eleve": 160000,
+          "senior_xp": 300000,
+          "unite": "MXN/mois brut"
+        },
+        "Chef de Cuisine": {
+          "minimum": 8000,
+          "moyen": 20000,
+          "eleve": 50000,
+          "senior_xp": 100000,
+          "unite": "MXN/mois brut"
+        },
+        "Enseignant du Secondaire": {
+          "minimum": 8000,
+          "moyen": 16000,
+          "eleve": 30000,
+          "senior_xp": 50000,
+          "unite": "MXN/mois brut"
+        }
+      }
+    }
+  }
+}

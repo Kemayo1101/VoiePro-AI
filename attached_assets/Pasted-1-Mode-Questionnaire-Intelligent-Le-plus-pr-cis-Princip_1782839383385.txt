@@ -1,0 +1,326 @@
+1. Mode Questionnaire Intelligent
+⭐⭐⭐⭐⭐ Le plus précis
+Principe
+
+L'utilisateur répond à un questionnaire interactif dont les questions évoluent selon ses réponses.
+
+Contrairement à un questionnaire classique où tout le monde répond aux mêmes questions, VoiePro utilise un moteur d'arbre de décision.
+
+Chaque réponse influence :
+
+les prochaines questions ;
+les scores attribués ;
+les métiers proposés ;
+les formations recommandées ;
+les activités suggérées.
+
+L'objectif est de construire progressivement un profil très détaillé.
+
+Déroulement
+Étape 1
+
+Informations de base
+
+Nom
+Âge
+Sexe (facultatif)
+Nationalité
+Pays actuel
+Niveau d'étude
+Étape 2
+
+Personnalité
+
+Exemples :
+
+Préfères-tu travailler seul ou en équipe ?
+
+Aimes-tu diriger un groupe ?
+
+Prends-tu facilement des initiatives ?
+
+Étape 3
+
+Centres d'intérêt
+
+Exemples :
+
+Informatique
+Sport
+Cuisine
+Santé
+Commerce
+Dessin
+Étape 4
+
+Compétences
+
+Exemples :
+
+Communication
+Créativité
+Analyse
+Vente
+Organisation
+Étape 5
+
+Objectifs
+
+Exemples :
+
+Gagner beaucoup d'argent
+Voyager
+Aider les autres
+Créer une entreprise
+Avoir un emploi stable
+Étape 6
+
+Préférences
+
+Exemples :
+
+Bureau
+Terrain
+Télétravail
+Adaptation intelligente
+
+Si une personne répond :
+
+"J'adore programmer."
+
+Le moteur évite ensuite les questions sur :
+
+pâtisserie
+coiffure
+agriculture
+
+Il approfondit plutôt :
+
+développement logiciel
+cybersécurité
+intelligence artificielle
+data science
+
+Si une personne répond :
+
+"J'aime travailler avec des enfants."
+
+Le moteur développe :
+
+enseignement
+psychologie
+médecine
+animation
+Avantages
+
+Très grande précision.
+
+Profil complet.
+
+Meilleur matching.
+
+Inconvénient
+
+Prend environ :
+
+10 à 15 minutes.
+
+2. Mode Description Libre
+⭐⭐⭐⭐⭐ Le plus rapide
+Principe
+
+Au lieu de répondre à des dizaines de questions, l'utilisateur décrit simplement son profil dans une grande zone de texte.
+
+Exemple
+
+Je m'appelle Sarah.
+
+J'ai 21 ans.
+
+Je suis ivoirienne.
+
+Je suis en licence de gestion.
+
+Depuis toute petite j'aime organiser des événements.
+
+Je suis très sociable.
+
+J'aime convaincre les gens.
+
+J'aime parler en public.
+
+Je rêve de créer mon entreprise.
+
+Je suis très créative.
+
+Je parle français et anglais.
+
+Je déteste rester toute la journée derrière un ordinateur.
+
+Le moteur analyse automatiquement le texte.
+
+Il détecte :
+
+personnalité ;
+compétences ;
+centres d'intérêt ;
+expériences ;
+objectifs ;
+contraintes.
+
+Puis il calcule les scores exactement comme le questionnaire.
+
+Ce qu'analyse le moteur
+
+Exemple
+
+Le texte contient :
+
+"J'adore convaincre."
+
+↓
+
+Communication
+
+↓
+
+Commerce
+
+↓
+
+Leadership
+
+↓
+
+Marketing
+
+↓
+
+Entrepreneuriat
+
+Le texte contient :
+
+"Je préfère travailler dehors."
+
+↓
+
+Terrain
+
+↓
+
+Agriculture
+
+↓
+
+BTP
+
+↓
+
+Logistique
+
+Le texte contient :
+
+"Je suis très calme."
+
+↓
+
+Patience
+
+↓
+
+Analyse
+
+↓
+
+Recherche
+
+↓
+
+Qualité
+
+Avantages
+
+Ultra rapide.
+
+Moins de frustration.
+
+Convient aux utilisateurs pressés.
+
+Inconvénient
+
+La précision dépend de la qualité du texte fourni.
+
+Si l'utilisateur écrit seulement :
+
+J'aime le sport.
+
+Le moteur dispose de très peu d'informations.
+
+3. Mode Hybride
+⭐⭐⭐⭐⭐ Le plus intelligent
+
+Personnellement, je pense que ce sera le meilleur mode de VoiePro.
+
+Fonctionnement
+
+L'utilisateur écrit librement.
+
+Le moteur analyse le texte.
+
+Puis vérifie :
+
+Quelles informations sont absentes ?
+
+Exemple
+
+Texte :
+
+Je suis étudiant.
+
+J'aime les ordinateurs.
+
+Je suis créatif.
+
+Le moteur remarque qu'il manque :
+
+Objectif financier
+Préférence travail seul/équipe
+Niveau d'études précis
+Mobilité géographique
+Appétence pour le management
+
+Au lieu de poser 50 questions…
+
+Il pose uniquement 5 à 10 questions ciblées.
+
+Exemple
+
+Question 1
+
+Souhaites-tu devenir salarié ou entrepreneur ?
+
+Question 2
+
+Quel salaire aimerais-tu atteindre ?
+
+Question 3
+
+Préfères-tu créer ou analyser ?
+
+Question 4
+
+Aimes-tu résoudre des problèmes complexes ?
+
+Question 5
+
+Es-tu prêt à suivre de longues études ?
+
+Puis le moteur complète automatiquement le profil.
+
+Avantages
+
+Rapide.
+
+Très précis.
+
+L'utilisateur ne répond qu'aux questions réellement utiles.

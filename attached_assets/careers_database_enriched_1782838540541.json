@@ -1,0 +1,4311 @@
+{
+  "metadata": {
+    "name": "CareerDNA AI — Base Mondiale des Métiers",
+    "version": "1.0.0",
+    "description": "Base de données complète des métiers pour l'analyse de parcours professionnel",
+    "total_careers": 120,
+    "sectors": 12,
+    "last_updated": "2025-06",
+    "enrichissement": "Tendances marché + statistiques employabilité Afrique Ouest 2024-2025",
+    "sources": [
+      "World Economic Forum — Future of Jobs Report 2023-2025",
+      "Bureau International du Travail (BIT) — Statistiques Afrique 2023",
+      "LinkedIn Economic Graph Africa 2024",
+      "AfDB — African Economic Outlook 2024",
+      "Données marchés emploi CI (Emploi.ci, Jobberman, LinkedIn CI)"
+    ],
+    "version_enrichie": "2.0.0"
+  },
+  "careers": [
+    {
+      "id": "C001",
+      "metier": "Développeur Web Full-Stack",
+      "secteur": "Technologie & Numérique",
+      "description": "Conçoit, développe et maintient des applications web côté client (frontend) et serveur (backend). Il assure l'architecture technique, l'intégration des bases de données et la performance des applications.",
+      "competences_requises": [
+        "HTML / CSS / JavaScript",
+        "Frameworks frontend (React, Vue, Angular)",
+        "Langages backend (Node.js, Python, PHP)",
+        "Bases de données SQL/NoSQL",
+        "Git & CI/CD",
+        "API REST / GraphQL",
+        "Sécurité web",
+        "Cloud (AWS, GCP, Azure)"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+5",
+      "formations_recommandees": [
+        "BTS SIO option SLAM",
+        "Licence Pro Développement Web",
+        "Bachelor / Master Informatique",
+        "École d'ingénieur (EPITECH, 42, INSA…)",
+        "Bootcamp intensif (Le Wagon, OpenClassrooms)"
+      ],
+      "popularite": 95,
+      "debouches": [
+        "Freelance",
+        "ESN/SSII",
+        "Startup",
+        "Grande entreprise"
+      ],
+      "taux_emploi": 97,
+      "evolution_carriere": [
+        "Lead Dev",
+        "Architecte logiciel",
+        "CTO",
+        "Entrepreneur tech"
+      ],
+      "soft_skills": [
+        "Résolution de problèmes",
+        "Autonomie",
+        "Travail en équipe",
+        "Curiosité technologique"
+      ],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "En forte croissance",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+26%",
+        "rang_wef_jobs_of_the_future": 4,
+        "menace_automatisation": "Modérée — no-code monte mais ne remplace pas",
+        "score_tendance": 87
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Très demandé",
+        "croissance_locale_2023_2025": "+48%",
+        "postes_actifs_ci_2024": "~2 500",
+        "gap_offre_demande": "Demande 4x l'offre de qualité",
+        "recruteurs_cles": [
+          "Startups fintech",
+          "Banques digitales",
+          "Agences web",
+          "Telcos"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "250 000 – 450 000",
+        "confirme_3_5ans": "500 000 – 900 000",
+        "senior_5ans_plus": "1 000 000 – 2 500 000",
+        "freelance_remote_usd": "2 000 – 6 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "89%",
+        "delai_1er_emploi_mois": 2.5,
+        "taux_remote": "68%",
+        "taux_freelance_viable": "75%",
+        "evolution_salaire_5ans": "+65%"
+      },
+      "certifications_cles": [
+        "Meta Front-End Developer Certificate",
+        "AWS Cloud Practitioner",
+        "React Developer Certification"
+      ],
+      "alertes_marche": [
+        "📱 Intégration Wave/MTN MoMo = compétence rare très valorisée localement",
+        "🤖 GitHub Copilot maîtrisé = différenciateur 2024",
+        "🌐 Remote EU/US accessible aux bons profils depuis Abidjan"
+      ]
+    },
+    {
+      "id": "C002",
+      "metier": "UX/UI Designer",
+      "secteur": "Technologie & Numérique",
+      "description": "Conçoit des interfaces numériques centrées sur l'utilisateur. Il réalise la recherche utilisateur, les wireframes, prototypes et maquettes visuelles afin d'optimiser l'expérience et la satisfaction des utilisateurs finaux.",
+      "competences_requises": [
+        "Figma / Adobe XD / Sketch",
+        "Design thinking",
+        "Recherche utilisateur (interviews, tests)",
+        "Prototypage et wireframing",
+        "Psychologie cognitive",
+        "HTML/CSS de base",
+        "Accessibilité numérique (WCAG)",
+        "Motion design (bonus)"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Bachelor Design Graphique",
+        "Master UXUI / Interaction Design",
+        "École de design (ESAG, Gobelins, HETIC)",
+        "Formation certifiante Google UX Design"
+      ],
+      "popularite": 88,
+      "debouches": [
+        "Agence digitale",
+        "Startup",
+        "Grande entreprise",
+        "Freelance"
+      ],
+      "taux_emploi": 90,
+      "evolution_carriere": [
+        "Lead Designer",
+        "Product Designer",
+        "Design Manager",
+        "CDO"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Créativité",
+        "Communication visuelle",
+        "Curiosité"
+      ],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "En forte croissance",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+22%",
+        "rang_wef_jobs_of_the_future": 8,
+        "menace_automatisation": "Modérée — IA génère des maquettes, humain valide",
+        "score_tendance": 83
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent et demandé",
+        "croissance_locale_2023_2025": "+55%",
+        "postes_actifs_ci_2024": "~400",
+        "gap_offre_demande": "Quasi-inexistant localement — très sous-représenté",
+        "recruteurs_cles": [
+          "Agences digitales",
+          "Startups",
+          "Télécoms",
+          "E-commerce"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "200 000 – 400 000",
+        "confirme_3_5ans": "450 000 – 900 000",
+        "senior_5ans_plus": "900 000 – 2 000 000",
+        "freelance_remote_usd": "1 500 – 5 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "88%",
+        "delai_1er_emploi_mois": 3,
+        "taux_remote": "70%",
+        "taux_freelance_viable": "72%",
+        "evolution_salaire_5ans": "+60%"
+      },
+      "certifications_cles": [
+        "Google UX Design Certificate",
+        "Figma Professional Certification",
+        "Interaction Design Foundation"
+      ],
+      "alertes_marche": [
+        "🎨 Figma maîtrisé = standard absolu — aucun recruteur n'accepte autre chose",
+        "📱 Design mobile-first critique pour marché africain",
+        "🤖 IA design (Midjourney, Framer AI) à maîtriser dès maintenant"
+      ]
+    },
+    {
+      "id": "C003",
+      "metier": "Data Analyst",
+      "secteur": "Technologie & Numérique",
+      "description": "Collecte, nettoie, analyse et interprète des jeux de données pour aider les entreprises à prendre des décisions éclairées. Il produit des rapports, des tableaux de bord et des visualisations lisibles par les équipes métier.",
+      "competences_requises": [
+        "SQL avancé",
+        "Python (Pandas, NumPy)",
+        "Excel / Google Sheets avancé",
+        "Power BI / Tableau / Looker",
+        "Statistiques descriptives",
+        "ETL et datawarehousing",
+        "Storytelling data",
+        "Google Analytics / GA4"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Statistiques / Mathématiques",
+        "Master Data Science / BI",
+        "BUT Statistique & Informatique Décisionnelle",
+        "Certifications Google / Microsoft Power BI"
+      ],
+      "popularite": 90,
+      "debouches": [
+        "Finance",
+        "E-commerce",
+        "Santé",
+        "Marketing",
+        "Industrie"
+      ],
+      "taux_emploi": 94,
+      "evolution_carriere": [
+        "Data Scientist",
+        "Business Intelligence Manager",
+        "Chief Data Officer"
+      ],
+      "soft_skills": [
+        "Esprit analytique",
+        "Rigueur",
+        "Communication",
+        "Curiosité"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "En forte croissance",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+31%",
+        "rang_wef_jobs_of_the_future": 3,
+        "menace_automatisation": "Faible-Modérée — outils auto bas niveau, analyse reste humaine",
+        "score_tendance": 88
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Très émergent — forte accélération",
+        "croissance_locale_2023_2025": "+55%",
+        "postes_actifs_ci_2024": "~600",
+        "gap_offre_demande": "Demande 6x l'offre locale",
+        "recruteurs_cles": [
+          "Banques (SGCI, Ecobank)",
+          "Telcos (Orange, MTN)",
+          "Distribution",
+          "Cabinets conseil"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "300 000 – 500 000",
+        "confirme_3_5ans": "600 000 – 1 100 000",
+        "senior_5ans_plus": "1 200 000 – 2 800 000",
+        "freelance_remote_usd": "2 500 – 5 500/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "86%",
+        "delai_1er_emploi_mois": 3,
+        "taux_remote": "60%",
+        "taux_freelance_viable": "55%",
+        "evolution_salaire_5ans": "+70%"
+      },
+      "certifications_cles": [
+        "Microsoft Power BI Data Analyst (PL-300)",
+        "Google Data Analytics Certificate",
+        "Tableau Desktop Specialist"
+      ],
+      "alertes_marche": [
+        "📊 Power BI = quasi-garantie emploi grandes entreprises CI",
+        "🔄 SQL + Power BI en 3 mois = ROI emploi immédiat",
+        "💰 Profil BI en finance = le mieux payé du secteur data"
+      ]
+    },
+    {
+      "id": "C004",
+      "metier": "Data Scientist",
+      "secteur": "Technologie & Numérique",
+      "description": "Développe des modèles statistiques et d'apprentissage automatique pour extraire de la valeur de grandes quantités de données. Il anticipe des tendances et automatise des prises de décision via l'intelligence artificielle.",
+      "competences_requises": [
+        "Python / R avancé",
+        "Machine Learning (scikit-learn, TensorFlow, PyTorch)",
+        "Statistiques inférentielles",
+        "Big Data (Spark, Hadoop)",
+        "SQL / NoSQL",
+        "Feature engineering",
+        "MLOps",
+        "Visualisation avancée"
+      ],
+      "niveau_etudes": "Bac+5 (Master, Ingénieur, Doctorat)",
+      "formations_recommandees": [
+        "Master Data Science / IA",
+        "École d'ingénieur spécialité IA",
+        "Cursus universitaire (Mathématiques, Informatique)",
+        "Certifications Coursera, fast.ai, DeepLearning.AI"
+      ],
+      "popularite": 92,
+      "debouches": [
+        "Tech",
+        "Finance",
+        "Santé",
+        "Industrie",
+        "Recherche"
+      ],
+      "taux_emploi": 96,
+      "evolution_carriere": [
+        "Lead Data Scientist",
+        "ML Engineer",
+        "Chief AI Officer",
+        "Chercheur"
+      ],
+      "soft_skills": [
+        "Rigueur scientifique",
+        "Curiosité",
+        "Pédagogie",
+        "Esprit critique"
+      ],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "En très forte croissance",
+      "tendance_globale_detail": {
+        "statut": "🚀 Explosion mondiale",
+        "croissance_emplois_mondiale_2023_2025": "+38%",
+        "rang_wef_jobs_of_the_future": 2,
+        "menace_automatisation": "Très faible — créateurs de l'automatisation",
+        "score_tendance": 95
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🚀 Critique — marché quasi-vierge",
+        "croissance_locale_2023_2025": "+65%",
+        "postes_actifs_ci_2024": "~350",
+        "gap_offre_demande": "Demande 10x l'offre locale",
+        "recruteurs_cles": [
+          "Telcos",
+          "Banques digitales",
+          "Startups IA",
+          "Agences gouvernementales"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "600 000 – 1 000 000",
+        "confirme_3_5ans": "1 200 000 – 2 500 000",
+        "senior_5ans_plus": "2 500 000 – 6 000 000",
+        "freelance_remote_usd": "4 000 – 10 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "94%",
+        "delai_1er_emploi_mois": 1.5,
+        "taux_remote": "72%",
+        "taux_freelance_viable": "65%",
+        "evolution_salaire_5ans": "+90%"
+      },
+      "certifications_cles": [
+        "DeepLearning.AI TensorFlow Developer",
+        "AWS ML Specialty",
+        "Google Professional ML Engineer"
+      ],
+      "alertes_marche": [
+        "⚡ LLMs & Prompt Engineering incontournables en 2024",
+        "🌍 Remote US/EU depuis Abidjan = 5-10x salaire local",
+        "🔬 Zindi.africa — compétitions data africaines = visibilité internationale"
+      ]
+    },
+    {
+      "id": "C005",
+      "metier": "Ingénieur DevOps / Cloud",
+      "secteur": "Technologie & Numérique",
+      "description": "Assure le pont entre le développement et l'exploitation en automatisant les pipelines de déploiement, en gérant l'infrastructure cloud et en garantissant la fiabilité, la sécurité et la scalabilité des systèmes.",
+      "competences_requises": [
+        "Linux / Shell scripting",
+        "Docker / Kubernetes",
+        "CI/CD (GitHub Actions, GitLab CI, Jenkins)",
+        "Cloud (AWS, GCP, Azure)",
+        "Infrastructure as Code (Terraform, Ansible)",
+        "Monitoring (Prometheus, Grafana, Datadog)",
+        "Sécurité cloud",
+        "Réseaux TCP/IP"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Master Informatique",
+        "École d'ingénieur",
+        "Certifications AWS / GCP / Azure",
+        "Kubernetes CKA / CKAD"
+      ],
+      "popularite": 87,
+      "debouches": [
+        "ESN",
+        "Startup",
+        "Grande entreprise",
+        "Éditeur de logiciels"
+      ],
+      "taux_emploi": 96,
+      "evolution_carriere": [
+        "Architecte Cloud",
+        "Site Reliability Engineer",
+        "CTO",
+        "Consultant"
+      ],
+      "soft_skills": [
+        "Fiabilité",
+        "Réactivité",
+        "Pensée systémique",
+        "Autonomie"
+      ],
+      "type_travail": "Hybride / Télétravail fréquent",
+      "tendance": "En forte croissance",
+      "tendance_globale_detail": {
+        "statut": "🚀 En explosion",
+        "croissance_emplois_mondiale_2023_2025": "+28%",
+        "rang_wef_jobs_of_the_future": 6,
+        "menace_automatisation": "Faible — l'automatisation nécessite des DevOps pour la gérer",
+        "score_tendance": 89
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — très rare et premium",
+        "croissance_locale_2023_2025": "+60%",
+        "postes_actifs_ci_2024": "~200",
+        "gap_offre_demande": "Demande 12x l'offre locale formée",
+        "recruteurs_cles": [
+          "Startups tech",
+          "Telcos",
+          "Banques digitales",
+          "Multinationales IT"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "500 000 – 900 000",
+        "confirme_3_5ans": "1 000 000 – 2 000 000",
+        "senior_5ans_plus": "2 500 000 – 5 000 000",
+        "freelance_remote_usd": "4 000 – 9 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "93%",
+        "delai_1er_emploi_mois": 1.5,
+        "taux_remote": "78%",
+        "taux_freelance_viable": "68%",
+        "evolution_salaire_5ans": "+85%"
+      },
+      "certifications_cles": [
+        "AWS DevOps Engineer Professional",
+        "Certified Kubernetes Administrator (CKA)",
+        "Terraform Associate (HashiCorp)"
+      ],
+      "alertes_marche": [
+        "☁️ AWS/GCP maîtrisé = salaire 2x supérieur au dev classique",
+        "🔄 Kubernetes = compétence la plus recherchée CI/CD 2024",
+        "🌍 100% remote compatible — accès marchés monde entier"
+      ]
+    },
+    {
+      "id": "C006",
+      "metier": "Cybersécurité — Analyste SOC",
+      "secteur": "Technologie & Numérique",
+      "description": "Surveille en temps réel les systèmes d'information pour détecter, analyser et répondre aux incidents de sécurité. Travaille dans un Security Operations Center (SOC) et protège les actifs numériques de l'organisation.",
+      "competences_requises": [
+        "Réseaux et protocoles (TCP/IP, DNS, HTTP)",
+        "SIEM (Splunk, Microsoft Sentinel)",
+        "Analyse de logs et forensique",
+        "Threat intelligence",
+        "Pentesting notions",
+        "Normes ISO 27001 / NIST",
+        "Linux / Windows administration",
+        "Scripting Python / PowerShell"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "BTS SIO option SISR",
+        "Licence / Master Cybersécurité",
+        "Certifications CEH, OSCP, CISSP",
+        "École spécialisée (ESIEA, EPITA)"
+      ],
+      "popularite": 85,
+      "debouches": [
+        "Banques",
+        "Gouvernement",
+        "Défense",
+        "Éditeurs sécurité",
+        "ESN"
+      ],
+      "taux_emploi": 97,
+      "evolution_carriere": [
+        "Responsable SOC",
+        "RSSI",
+        "Pentester",
+        "Consultant cybersécurité"
+      ],
+      "soft_skills": [
+        "Vigilance",
+        "Réactivité",
+        "Discrétion",
+        "Esprit analytique"
+      ],
+      "type_travail": "Présentiel / Astreintes possibles",
+      "tendance": "En très forte croissance",
+      "tendance_globale_detail": {
+        "statut": "🚀 Pénurie mondiale critique",
+        "croissance_emplois_mondiale_2023_2025": "+35%",
+        "rang_wef_jobs_of_the_future": 7,
+        "menace_automatisation": "Très faible — attaquants évoluent, défense humaine essentielle",
+        "score_tendance": 95
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Marché quasi-vierge",
+        "croissance_locale_2023_2025": "+85%",
+        "postes_actifs_ci_2024": "~300 + nombreux non pourvus",
+        "gap_offre_demande": "Demande 20x l'offre locale",
+        "recruteurs_cles": [
+          "Banques/Fintech",
+          "Telcos",
+          "ARTCI",
+          "Cabinets conseil (Deloitte, KPMG)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "500 000 – 900 000",
+        "confirme_3_5ans": "1 000 000 – 2 000 000",
+        "senior_5ans_plus": "2 500 000 – 6 000 000",
+        "freelance_remote_usd": "4 000 – 10 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "97%",
+        "delai_1er_emploi_mois": 1,
+        "taux_remote": "65%",
+        "taux_freelance_viable": "60%",
+        "evolution_salaire_5ans": "+90%"
+      },
+      "certifications_cles": [
+        "CompTIA Security+",
+        "CEH (Certified Ethical Hacker)",
+        "Google Cybersecurity Certificate",
+        "CISSP (senior)"
+      ],
+      "alertes_marche": [
+        "🔒 Régulation cyber UEMOA = postes RSSI obligatoires en banques",
+        "💰 Bug bounty HackerOne = revenus complémentaires dès niveau intermédiaire",
+        "🌍 3,5M postes non pourvus mondialement — talent africain très demandé"
+      ]
+    },
+    {
+      "id": "C007",
+      "metier": "Médecin Généraliste",
+      "secteur": "Santé & Médecine",
+      "description": "Diagnostique et traite les maladies courantes, oriente les patients vers les spécialistes appropriés, assure le suivi des pathologies chroniques et joue un rôle de prévention dans la santé publique.",
+      "competences_requises": [
+        "Anatomie et physiologie humaine",
+        "Pharmacologie clinique",
+        "Examen clinique et diagnostic",
+        "Gestion des urgences",
+        "Communication médecin-patient",
+        "Informatique médicale (DMP, logiciels métier)",
+        "Médecine préventive",
+        "Législation de santé"
+      ],
+      "niveau_etudes": "Bac+9 à Bac+11 (Doctorat en Médecine)",
+      "formations_recommandees": [
+        "PASS / LAS (Parcours d'Accès aux Études de Santé)",
+        "DFGSM + DFASM (6 ans)",
+        "DES Médecine Générale (3 ans d'internat)",
+        "DPC (Développement Professionnel Continu)"
+      ],
+      "popularite": 92,
+      "debouches": [
+        "Cabinet libéral",
+        "Hôpital public",
+        "Clinique privée",
+        "Médecin salarié",
+        "Humanitaire"
+      ],
+      "taux_emploi": 99,
+      "evolution_carriere": [
+        "Spécialiste",
+        "Médecin coordonnateur",
+        "Directeur médical",
+        "Chercheur"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Rigueur",
+        "Écoute",
+        "Résilience",
+        "Prise de décision"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "Stable avec pénurie de médecins",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable avec légère croissance",
+        "croissance_emplois_mondiale_2023_2025": "+7%",
+        "rang_wef_jobs_of_the_future": 22,
+        "menace_automatisation": "Faible — IA = outil d'aide, pas remplacement",
+        "score_tendance": 80
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie critique",
+        "croissance_locale_2023_2025": "+15%",
+        "postes_actifs_ci_2024": "~1 200 non pourvus",
+        "gap_offre_demande": "1 médecin/10 000 hab. (norme OMS: 1/1000)",
+        "recruteurs_cles": [
+          "Ministère Santé CI",
+          "CHU Cocody/Treichville",
+          "Cliniques privées",
+          "ONG santé"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "400 000 – 700 000",
+        "confirme_3_5ans": "800 000 – 1 500 000",
+        "senior_5ans_plus": "1 500 000 – 3 500 000",
+        "liberal": "2 000 000 – 8 000 000"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "99%",
+        "delai_1er_emploi_mois": 0.5,
+        "taux_liberal_possible": "85%",
+        "evolution_salaire_5ans": "+45%"
+      },
+      "certifications_cles": [
+        "ACLS (Advanced Cardiac Life Support)",
+        "ATLS (Advanced Trauma Life Support)",
+        "DIU Médecine Tropicale"
+      ],
+      "alertes_marche": [
+        "🌍 Télémédecine CI = explosion — opportunité médecins digitaux",
+        "💰 Médecine libérale en forte croissance villes secondaires",
+        "🤖 IA diagnostique (radiology AI) = compétence différenciante future"
+      ]
+    },
+    {
+      "id": "C008",
+      "metier": "Infirmier(ère) Diplômé(e) d'État",
+      "secteur": "Santé & Médecine",
+      "description": "Assure les soins infirmiers, surveille l'état de santé des patients, administre les traitements prescrits et accompagne les patients et leurs familles tout au long du parcours de soins.",
+      "competences_requises": [
+        "Soins infirmiers et techniques médicales",
+        "Pharmacologie et administration médicamenteuse",
+        "Surveillance clinique",
+        "Soins palliatifs",
+        "Gestion du dossier patient",
+        "Urgences et réanimation",
+        "Hygiène et prévention des infections",
+        "Communication et éducation thérapeutique"
+      ],
+      "niveau_etudes": "Bac+3 (Diplôme d'État Infirmier)",
+      "formations_recommandees": [
+        "IFSI (Institut de Formation en Soins Infirmiers) — 3 ans",
+        "Spécialisations : IADE, IBODE, Puéricultrice",
+        "Master Sciences Infirmières (pratique avancée)"
+      ],
+      "popularite": 88,
+      "debouches": [
+        "Hôpital",
+        "Clinique",
+        "EHPAD",
+        "Cabinet libéral",
+        "Humanitaire",
+        "Industrie pharma"
+      ],
+      "taux_emploi": 99,
+      "evolution_carriere": [
+        "Cadre de santé",
+        "Infirmier pratique avancée",
+        "Directeur des soins",
+        "Formateur IFSI"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Gestion du stress",
+        "Rigueur",
+        "Travail en équipe"
+      ],
+      "type_travail": "Présentiel / Horaires décalés",
+      "tendance": "En forte demande",
+      "tendance_globale_detail": {
+        "statut": "🚀 Pénurie mondiale critique",
+        "croissance_emplois_mondiale_2023_2025": "+15%",
+        "rang_wef_jobs_of_the_future": 10,
+        "menace_automatisation": "Très faible — soin humain non automatisable",
+        "score_tendance": 88
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie critique",
+        "croissance_locale_2023_2025": "+22%",
+        "postes_actifs_ci_2024": "~3 500 non pourvus",
+        "gap_offre_demande": "1 infirmier/5000 hab. (norme: 1/300)",
+        "recruteurs_cles": [
+          "CHU publics",
+          "Cliniques privées",
+          "MSF",
+          "Croix-Rouge"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "200 000 – 350 000",
+        "confirme_3_5ans": "400 000 – 700 000",
+        "senior_specialise": "700 000 – 1 500 000",
+        "diaspora_france_eur": "2 000 – 3 500/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "98%",
+        "delai_1er_emploi_mois": 0.5,
+        "taux_emigration_diaspora": "35%",
+        "evolution_salaire_5ans": "+40%"
+      },
+      "certifications_cles": [
+        "Diplôme d'État Infirmier CI (DEI) via INFAS",
+        "CEFAC",
+        "Équivalence France/Belgique/Canada"
+      ],
+      "alertes_marche": [
+        "🌍 Recrutement massif infirmiers africains par France, Belgique, Canada",
+        "💉 Spécialisation réanimation/urgences = +50-80% vs généraliste",
+        "📱 Téléconsultation infirmière en essor zones rurales"
+      ]
+    },
+    {
+      "id": "C009",
+      "metier": "Comptable / Expert-Comptable",
+      "secteur": "Finance & Comptabilité",
+      "description": "Enregistre les opérations comptables, établit les états financiers (bilan, compte de résultat), conseille les entreprises en matière fiscale et gère les relations avec l'administration fiscale.",
+      "competences_requises": [
+        "Comptabilité générale et analytique",
+        "Droit fiscal et social",
+        "Logiciels comptables (Sage, Cegid, QuickBooks)",
+        "Normes IFRS / PCG",
+        "Gestion de la paie",
+        "Audit et contrôle interne",
+        "TVA et déclarations fiscales",
+        "Excel avancé"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+8 (pour expert-comptable : DEC)",
+      "formations_recommandees": [
+        "BTS Comptabilité et Gestion",
+        "DCG (Diplôme de Comptabilité et Gestion) — Bac+3",
+        "DSCG — Bac+5",
+        "DEC (Diplôme d'Expertise Comptable) — Bac+8"
+      ],
+      "popularite": 85,
+      "debouches": [
+        "Cabinet d'expertise comptable",
+        "PME/ETI",
+        "Grande entreprise",
+        "Administration publique"
+      ],
+      "taux_emploi": 94,
+      "evolution_carriere": [
+        "Chef comptable",
+        "DAF",
+        "Expert-comptable associé",
+        "Commissaire aux comptes"
+      ],
+      "soft_skills": [
+        "Rigueur",
+        "Discrétion",
+        "Organisation",
+        "Sens du détail"
+      ],
+      "type_travail": "Présentiel / Télétravail partiel",
+      "tendance": "Stable avec transformation numérique",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — résistant aux crises",
+        "croissance_emplois_mondiale_2023_2025": "+6%",
+        "rang_wef_jobs_of_the_future": 42,
+        "menace_automatisation": "Modérée — saisie automatisée, expertise reste humaine",
+        "score_tendance": 76
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie chronique",
+        "croissance_locale_2023_2025": "+28%",
+        "postes_actifs_ci_2024": "~900",
+        "gap_offre_demande": "Déficit ~3 500 experts-comptables en CI (ONECCA)",
+        "recruteurs_cles": [
+          "Big Four (Deloitte, PwC, EY, KPMG)",
+          "Cabinets locaux",
+          "Grandes entreprises",
+          "BCEAO"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "300 000 – 550 000",
+        "confirme_3_5ans": "700 000 – 1 300 000",
+        "expert_comptable": "1 500 000 – 4 000 000",
+        "associe_cabinet": "3 000 000 – 12 000 000"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "91%",
+        "delai_1er_emploi_mois": 2,
+        "taux_liberal_possible": "80%",
+        "evolution_salaire_5ans": "+60%"
+      },
+      "certifications_cles": [
+        "ACCA (Chartered Certified Accountants)",
+        "DSCG + Stage ONECCA",
+        "CPA (Certified Public Accountant)"
+      ],
+      "alertes_marche": [
+        "🏆 ACCA = passeport Big Four Afrique anglophone + CI",
+        "📊 Transition SYSCOHADA → IFRS crée forte demande requalification",
+        "🤖 Automatisation saisie — focus sur conseil et analyse"
+      ]
+    },
+    {
+      "id": "C010",
+      "metier": "Analyste Financier",
+      "secteur": "Finance & Comptabilité",
+      "description": "Évalue la santé financière d'entreprises, analyse les marchés et les investissements, produit des rapports de recommandation pour les décisions d'investissement ou la stratégie financière d'une organisation.",
+      "competences_requises": [
+        "Analyse financière (ratios, flux de trésorerie)",
+        "Modélisation financière (DCF, LBO)",
+        "Bloomberg / Refinitiv",
+        "Excel / VBA financier",
+        "Normes comptables (IFRS, GAAP)",
+        "Marchés financiers",
+        "Python pour la finance",
+        "Communication de synthèse"
+      ],
+      "niveau_etudes": "Bac+5 (Master Finance, École de commerce)",
+      "formations_recommandees": [
+        "Master Finance / Gestion de portefeuille",
+        "Grande école de commerce (HEC, ESSEC, ESCP)",
+        "CFA (Chartered Financial Analyst)",
+        "Master 2 Finance d'Entreprise"
+      ],
+      "popularite": 82,
+      "debouches": [
+        "Banque d'investissement",
+        "Fonds d'investissement",
+        "Assurance",
+        "Cabinet conseil",
+        "Entreprise"
+      ],
+      "taux_emploi": 91,
+      "evolution_carriere": [
+        "Senior Analyst",
+        "Portfolio Manager",
+        "CFO",
+        "Directeur Financier"
+      ],
+      "soft_skills": [
+        "Rigueur",
+        "Esprit analytique",
+        "Communication",
+        "Résistance au stress"
+      ],
+      "type_travail": "Présentiel / Horaires étendus",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable avec niches en croissance",
+        "croissance_emplois_mondiale_2023_2025": "+5%",
+        "rang_wef_jobs_of_the_future": 45,
+        "menace_automatisation": "Modérée — trading algo monte, analyse fondamentale reste",
+        "score_tendance": 68
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — BRVM en croissance",
+        "croissance_locale_2023_2025": "+30%",
+        "postes_actifs_ci_2024": "~200 formels + marché OTC",
+        "gap_offre_demande": "Rare mais très bien rémunéré",
+        "recruteurs_cles": [
+          "BRVM SGI (Sogevaleurs, Atlantique Finance)",
+          "BCEAO",
+          "Banques d'investissement"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_analyste": "500 000 – 900 000",
+        "confirme_3_5ans": "1 000 000 – 2 500 000",
+        "senior_directeur": "3 000 000 – 8 000 000"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "78%",
+        "delai_1er_emploi_mois": 6,
+        "evolution_salaire_5ans": "+65%"
+      },
+      "certifications_cles": [
+        "CFA (Chartered Financial Analyst) — gold standard",
+        "FRM (Financial Risk Manager)",
+        "CIWM Afrique"
+      ],
+      "alertes_marche": [
+        "📈 BRVM capitalisation +25% en 2024 — marché attractif",
+        "₿ Crypto/actifs numériques UEMOA = niche émergente BCEAO",
+        "📊 Finance quantitative = seul segment résistant à l'automatisation"
+      ]
+    },
+    {
+      "id": "C011",
+      "metier": "Avocat",
+      "secteur": "Droit & Justice",
+      "description": "Conseille et représente ses clients (particuliers, entreprises, collectivités) devant les juridictions. Rédige des actes juridiques, négocie des accords et défend les intérêts de ses mandants dans tout type de litige.",
+      "competences_requises": [
+        "Droit civil, pénal, commercial, social",
+        "Procédure judiciaire et civile",
+        "Rédaction juridique",
+        "Plaidoirie et argumentation orale",
+        "Recherche juridique",
+        "Négociation",
+        "Droit international (si spécialisation)",
+        "Anglais juridique"
+      ],
+      "niveau_etudes": "Bac+7 minimum (Master 1 Droit + CRFPA + EFB)",
+      "formations_recommandees": [
+        "Licence / Master Droit",
+        "Examen du CRFPA (Certificat d'Aptitude à la Profession d'Avocat)",
+        "École de Formation du Barreau (EFB) — 18 mois",
+        "Spécialisations : droit des affaires, pénal, fiscal, social"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "Cabinet d'avocats",
+        "Direction juridique d'entreprise",
+        "Barreau libéral",
+        "Juridictions internationales"
+      ],
+      "taux_emploi": 88,
+      "evolution_carriere": [
+        "Associé de cabinet",
+        "Juge",
+        "Juriste d'entreprise",
+        "Médiateur"
+      ],
+      "soft_skills": [
+        "Argumentation",
+        "Écoute",
+        "Résistance au stress",
+        "Éthique professionnelle"
+      ],
+      "type_travail": "Présentiel / Horaires variables",
+      "tendance": "Stable avec essor du droit du numérique",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — niches tech en forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 35,
+        "menace_automatisation": "Modérée — Legal AI automatise recherche et rédaction basique",
+        "score_tendance": 73
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — boom économique CI",
+        "croissance_locale_2023_2025": "+22%",
+        "postes_actifs_ci_2024": "~500 + marché advisory",
+        "gap_offre_demande": "Fort manque en droit affaires OHADA, fiscalité, M&A",
+        "recruteurs_cles": [
+          "KPMG Law, PwC Legal",
+          "Cabinets CI (GTA, SCPA Assi)",
+          "Directions juridiques",
+          "Banques"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "350 000 – 600 000",
+        "confirme_3_5ans": "700 000 – 1 500 000",
+        "senior_5ans_plus": "1 500 000 – 4 000 000",
+        "associe": "3 000 000 – 10 000 000+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "72%",
+        "delai_1er_emploi_mois": 6,
+        "taux_liberal_possible": "70%",
+        "evolution_salaire_5ans": "+55%"
+      },
+      "certifications_cles": [
+        "Barreau Ordre Avocats CI",
+        "Certificat OHADA (ERSUMA)",
+        "CEPANI International Arbitration"
+      ],
+      "alertes_marche": [
+        "⚖️ Droit données personnelles = niche explosive avec digitalisation",
+        "🤖 Legal AI (Harvey, CaseText) — avocats qui l'ignorent seront distancés",
+        "🌍 OHADA = exercer dans 17 pays africains francophones"
+      ]
+    },
+    {
+      "id": "C012",
+      "metier": "Notaire",
+      "secteur": "Droit & Justice",
+      "description": "Officier ministériel chargé d'authentifier les actes juridiques (ventes immobilières, successions, mariages, testaments) et de conseiller ses clients sur leurs droits et obligations.",
+      "competences_requises": [
+        "Droit de la famille et des successions",
+        "Droit immobilier",
+        "Droit des sociétés",
+        "Fiscalité patrimoniale",
+        "Rédaction d'actes authentiques",
+        "Gestion d'étude notariale",
+        "Outils métier (GENAPI, Notariel)"
+      ],
+      "niveau_etudes": "Bac+8 (Diplôme Supérieur du Notariat)",
+      "formations_recommandees": [
+        "Master 1 Droit notarial",
+        "Master 2 Droit notarial + Diplôme Supérieur du Notariat",
+        "Notaire salarié puis associé"
+      ],
+      "popularite": 72,
+      "debouches": [
+        "Étude notariale libérale",
+        "Notaire salarié",
+        "Direction juridique"
+      ],
+      "taux_emploi": 95,
+      "evolution_carriere": [
+        "Notaire associé",
+        "Responsable d'étude",
+        "Spécialiste (immobilier, successions)"
+      ],
+      "soft_skills": [
+        "Rigueur",
+        "Discrétion",
+        "Sens du service",
+        "Neutralité"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — profil résilient",
+        "croissance_emplois_mondiale_2023_2025": "+3%",
+        "rang_wef_jobs_of_the_future": 60,
+        "menace_automatisation": "Faible — actes notariés nécessitent officier public humain",
+        "score_tendance": 68
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — boom immobilier CI",
+        "croissance_locale_2023_2025": "+18%",
+        "postes_actifs_ci_2024": "~150 études notariales",
+        "gap_offre_demande": "Profil rare et stable",
+        "recruteurs_cles": [
+          "Offices notariaux privés",
+          "Promoteurs immobiliers",
+          "Banques (actes crédits)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "clerc_notaire": "200 000 – 400 000",
+        "notaire_associe": "2 000 000 – 6 000 000",
+        "notaire_titulaire": "5 000 000 – 20 000 000+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "90%",
+        "delai_1er_emploi_mois": 3,
+        "evolution_salaire_5ans": "+40%"
+      },
+      "certifications_cles": [
+        "Master Droit Notarial + Stage 2 ans",
+        "Inscription Chambre des Notaires CI"
+      ],
+      "alertes_marche": [
+        "🏗️ Boom immobilier CI 300k logements = actes notariaux en hausse massive",
+        "💻 Notariat digital = transition en cours — études pionnières très demandées"
+      ]
+    },
+    {
+      "id": "C013",
+      "metier": "Enseignant du Secondaire",
+      "secteur": "Éducation & Formation",
+      "description": "Dispense des cours dans une ou plusieurs disciplines aux élèves de collège et lycée, assure leur progression pédagogique, les accompagne dans leur développement personnel et prépare les évaluations et examens.",
+      "competences_requises": [
+        "Maîtrise approfondie de la discipline enseignée",
+        "Pédagogie différenciée",
+        "Gestion de classe",
+        "Outils numériques éducatifs (ENT, tableau interactif)",
+        "Évaluation des apprentissages",
+        "Communication avec les familles",
+        "Travail en équipe pédagogique",
+        "Préparation de séquences"
+      ],
+      "niveau_etudes": "Bac+5 (Master MEEF) + CAPES",
+      "formations_recommandees": [
+        "Licence dans la discipline + Master MEEF",
+        "CAPES (Certificat d'Aptitude au Professorat de l'Enseignement du Second degré)",
+        "Agrégation (pour les très hauts niveaux)"
+      ],
+      "popularite": 78,
+      "debouches": [
+        "Collège",
+        "Lycée général",
+        "Lycée professionnel",
+        "Enseignement privé"
+      ],
+      "taux_emploi": 92,
+      "evolution_carriere": [
+        "Professeur principal",
+        "Formateur académique",
+        "Inspecteur pédagogique",
+        "Chef d'établissement"
+      ],
+      "soft_skills": [
+        "Pédagogie",
+        "Patience",
+        "Adaptabilité",
+        "Communication"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "Stable avec manque de professeurs dans certaines matières",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — forte demande émergente",
+        "croissance_emplois_mondiale_2023_2025": "+10%",
+        "rang_wef_jobs_of_the_future": 25,
+        "menace_automatisation": "Faible — relation pédagogique non automatisable",
+        "score_tendance": 72
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie massive",
+        "croissance_locale_2023_2025": "+18%",
+        "postes_actifs_ci_2024": "~8 000 non pourvus dans le public",
+        "gap_offre_demande": "CI manque 40 000 enseignants qualifiés (MENA)",
+        "recruteurs_cles": [
+          "Ministère Éducation CI",
+          "Universités UFHB",
+          "Écoles privées (PIGIER, ESUP)",
+          "ONG (Plan International)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "primaire_secondaire": "150 000 – 280 000",
+        "superieur_public": "400 000 – 800 000",
+        "prive_formation": "300 000 – 700 000",
+        "e_learning_createur": "500 000 – 3 000 000+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "82%",
+        "delai_1er_emploi_mois": 4,
+        "evolution_salaire_e_learning_5ans": "+200%"
+      },
+      "certifications_cles": [
+        "CAPES / Agrégation CI",
+        "Google Educator Level 1&2",
+        "Certificat Formateur AFPA"
+      ],
+      "alertes_marche": [
+        "💻 EdTech africaine 1 Md USD en 2025 — enseignants créateurs = boom",
+        "📱 Cours en langues locales = niche quasi-inexistante très demandée",
+        "🤖 Enseignants maîtrisant IA pédagogique = avantage décisif"
+      ]
+    },
+    {
+      "id": "C014",
+      "metier": "Formateur / Coach Professionnel",
+      "secteur": "Éducation & Formation",
+      "description": "Conçoit et anime des formations professionnelles pour adultes, accompagne le développement des compétences en entreprise ou en centre de formation. Le coach professionnel accompagne des individus dans leurs transitions de carrière.",
+      "competences_requises": [
+        "Ingénierie pédagogique",
+        "Techniques d'animation de groupe",
+        "Coaching (ICF ou RNCP)",
+        "Outils e-learning (Moodle, 360Learning)",
+        "Évaluation des compétences",
+        "Communication non violente",
+        "Connaissance des dispositifs de formation (CPF, OPCO)"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5 selon spécialité",
+      "formations_recommandees": [
+        "Licence professionnelle formation d'adultes",
+        "Master Sciences de l'éducation",
+        "Certification de coach professionnel (ICF PCC, RNCP)",
+        "Titre RNCP formateur professionnel"
+      ],
+      "popularite": 75,
+      "debouches": [
+        "Centre de formation",
+        "Grande entreprise",
+        "Cabinet de conseil RH",
+        "Freelance"
+      ],
+      "taux_emploi": 86,
+      "evolution_carriere": [
+        "Responsable formation",
+        "Directeur pédagogique",
+        "Consultant RH",
+        "Entrepreneur"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Écoute active",
+        "Dynamisme",
+        "Adaptabilité"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "En croissance",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance — coaching en essor",
+        "croissance_emplois_mondiale_2023_2025": "+20%",
+        "rang_wef_jobs_of_the_future": 18,
+        "menace_automatisation": "Très faible — relation coaching non reproductible par IA",
+        "score_tendance": 80
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Marché naissant à capter",
+        "croissance_locale_2023_2025": "+45%",
+        "postes_actifs_ci_2024": "~200 coachs certifiés actifs",
+        "gap_offre_demande": "Marché quasi-inexistant = first mover advantage",
+        "recruteurs_cles": [
+          "Entreprises bien-être au travail",
+          "Cabinets RH",
+          "En libéral (majorité)",
+          "Plateformes coaching en ligne"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_public": "250 000 – 400 000",
+        "confirme_coaching": "600 000 – 1 500 000",
+        "coach_liberal_expert": "2 000 000 – 6 000 000",
+        "en_ligne_usd": "2 000 – 6 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "74%",
+        "delai_1er_emploi_mois": 5,
+        "taux_liberal_possible": "90%",
+        "evolution_salaire_5ans": "+120% pour coachs certifiés"
+      },
+      "certifications_cles": [
+        "ICF ACC/PCC/MCC (International Coaching Federation)",
+        "Certification TCC (AFTCC)",
+        "MBSR Mindfulness"
+      ],
+      "alertes_marche": [
+        "📱 Coaching en ligne africain = marché naissant à capter immédiatement",
+        "🏢 Bien-être au travail = obligation légale émergente CI",
+        "🎯 Coaching carrière = niche en explosion avec jeunes professionnels africains"
+      ]
+    },
+    {
+      "id": "C015",
+      "metier": "Architecte",
+      "secteur": "Construction & Architecture",
+      "description": "Conçoit des bâtiments et des espaces en tenant compte des contraintes techniques, esthétiques, réglementaires et environnementales. Supervise les chantiers et coordonne les différents corps de métier.",
+      "competences_requises": [
+        "Conception architecturale et design",
+        "AutoCAD / Revit / SketchUp / BIM",
+        "Réglementations de construction (RT 2020, accessibilité)",
+        "Gestion de projet et chantier",
+        "Structure et génie civil notions",
+        "Développement durable / HQE",
+        "Dessin technique",
+        "Relation client et maîtrise d'ouvrage"
+      ],
+      "niveau_etudes": "Bac+6 (HMONP — Habilitation Maîtrise d'Oeuvre en Son Nom Propre)",
+      "formations_recommandees": [
+        "École Nationale Supérieure d'Architecture (ENSA) — 5 ans",
+        "Licence d'architecture + Master",
+        "HMONP obligatoire pour exercer",
+        "Spécialisation paysage, urbanisme, patrimoine"
+      ],
+      "popularite": 78,
+      "debouches": [
+        "Cabinet d'architecture",
+        "Promoteur immobilier",
+        "Collectivité territoriale",
+        "Bureau d'études"
+      ],
+      "taux_emploi": 85,
+      "evolution_carriere": [
+        "Architecte associé",
+        "Architecte urbaniste",
+        "Maître d'œuvre",
+        "Chef de projet BIM"
+      ],
+      "soft_skills": [
+        "Créativité",
+        "Organisation",
+        "Leadership",
+        "Sens esthétique"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "Stable avec essor de l'éco-construction",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — niches vertes en croissance",
+        "croissance_emplois_mondiale_2023_2025": "+5%",
+        "rang_wef_jobs_of_the_future": 48,
+        "menace_automatisation": "Modérée — BIM/IA architecturale change les outils mais pas le métier",
+        "score_tendance": 71
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte croissance — boom construction",
+        "croissance_locale_2023_2025": "+35%",
+        "postes_actifs_ci_2024": "~400 formels + marché libéral actif",
+        "gap_offre_demande": "Plan 50k logements/an CI — fort besoin",
+        "recruteurs_cles": [
+          "Promoteurs immobiliers (Élysis, SICOGI)",
+          "BNETD",
+          "Ministère Construction CI",
+          "Cabinets archi internationaux"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "300 000 – 500 000",
+        "confirme_3_5ans": "600 000 – 1 200 000",
+        "senior_liberal": "1 500 000 – 5 000 000",
+        "propre_cabinet": "5M – 50M+/projet"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "78%",
+        "delai_1er_emploi_mois": 5,
+        "taux_liberal_possible": "75%",
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "Ordre des Architectes CI (obligatoire)",
+        "Autodesk Revit Architecture",
+        "LEED Green Associate"
+      ],
+      "alertes_marche": [
+        "🏗️ Déficit 300k logements CI = marché énorme pour 20 ans",
+        "🌿 Architecture verte en forte demande investisseurs internationaux",
+        "💻 BIM obligatoire grands projets BNETD depuis 2023"
+      ]
+    },
+    {
+      "id": "C016",
+      "metier": "Électricien du Bâtiment",
+      "secteur": "Construction & Architecture",
+      "description": "Installe, entretient et répare les systèmes électriques dans les bâtiments résidentiels, commerciaux et industriels. Vérifie la conformité des installations aux normes de sécurité en vigueur.",
+      "competences_requises": [
+        "Lecture de plans électriques",
+        "Normes NF C 15-100 et NFC 18-510",
+        "Câblage et raccordement électrique",
+        "Domotique et systèmes connectés",
+        "Habilitations électriques (B1V, BR, BC)",
+        "Outillage électrique",
+        "Diagnostic de panne",
+        "Travail en hauteur"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Électricien",
+        "Bac Pro MELEC (Métiers de l'Électricité et de ses Environnements Connectés)",
+        "BTS Électrotechnique",
+        "Licence Pro Électricité"
+      ],
+      "popularite": 82,
+      "debouches": [
+        "Entreprise du BTP",
+        "Artisan indépendant",
+        "Industrie",
+        "Maintenance"
+      ],
+      "taux_emploi": 96,
+      "evolution_carriere": [
+        "Chef d'équipe",
+        "Chef de chantier",
+        "Artisan indépendant",
+        "Conducteur de travaux"
+      ],
+      "soft_skills": [
+        "Rigueur sécurité",
+        "Précision",
+        "Sens pratique",
+        "Autonomie"
+      ],
+      "type_travail": "Présentiel / Terrain",
+      "tendance": "En forte demande (rénovation énergétique)",
+      "tendance_globale_detail": {
+        "statut": "🔥 Forte demande — rénovation énergétique",
+        "croissance_emplois_mondiale_2023_2025": "+18%",
+        "rang_wef_jobs_of_the_future": 15,
+        "menace_automatisation": "Très faible — travail physique qualifié non automatisable",
+        "score_tendance": 84
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie structurelle",
+        "croissance_locale_2023_2025": "+35%",
+        "postes_actifs_ci_2024": "~2 000 postes non pourvus",
+        "gap_offre_demande": "Électriciens qualifiés très rares",
+        "recruteurs_cles": [
+          "Entreprises BTP",
+          "CI-Energies",
+          "Promoteurs immobiliers",
+          "Artisans indépendants"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "compagnon_0_3ans": "150 000 – 300 000",
+        "electricien_qualifie": "350 000 – 700 000",
+        "chef_equipe": "600 000 – 1 200 000",
+        "independant_liberal": "1 000 000 – 3 000 000+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "96%",
+        "delai_1er_emploi_mois": 1,
+        "taux_independant": "65%",
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "CAP Électricien (ou équivalent CI)",
+        "Habilitation électrique (NF C 18-510)",
+        "Certification photovoltaïque (EnR)"
+      ],
+      "alertes_marche": [
+        "⚡ Électricien solaire photovoltaïque = niche explosive en CI",
+        "🏗️ Boom construction CI = 10 ans de travail garanti",
+        "🛡️ Habilitation électrique + EnR = +40% salaire vs électricien classique"
+      ]
+    },
+    {
+      "id": "C017",
+      "metier": "Menuisier / Ébéniste",
+      "secteur": "Artisanat & Métiers Manuels",
+      "description": "Fabrique, installe et restaure des ouvrages en bois (meubles, parquets, escaliers, fenêtres, portes). L'ébéniste se spécialise dans la fabrication de meubles haut de gamme et la restauration d'antiques.",
+      "competences_requises": [
+        "Lecture de plans et cotes",
+        "Machines-outils (scie, fraiseuse, ponceuse)",
+        "Techniques d'assemblage (mortaise, tenon, dominos)",
+        "Traitements de surface (vernis, huile, laque)",
+        "Connaissance des essences de bois",
+        "Menuiserie aluminium et PVC (bonus)",
+        "Dessin industriel",
+        "Logiciels de conception (AutoCAD, Polyboard)"
+      ],
+      "niveau_etudes": "CAP à Bac Pro",
+      "formations_recommandees": [
+        "CAP Menuisier Fabricant / Installateur",
+        "Bac Pro Technicien Menuisier Agenceur",
+        "BTM Ébénisterie",
+        "Compagnons du Tour de France"
+      ],
+      "popularite": 70,
+      "debouches": [
+        "Entreprise artisanale",
+        "Industrie du meuble",
+        "Artisan indépendant",
+        "Restauration patrimoine"
+      ],
+      "taux_emploi": 92,
+      "evolution_carriere": [
+        "Chef d'atelier",
+        "Artisan indépendant",
+        "Restaurateur d'art",
+        "Designer mobilier"
+      ],
+      "soft_skills": [
+        "Précision",
+        "Créativité technique",
+        "Patience",
+        "Sens du détail"
+      ],
+      "type_travail": "Atelier / Chantier",
+      "tendance": "Stable avec intérêt croissant pour l'artisanat",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — regain d'intérêt artisanat de qualité",
+        "croissance_emplois_mondiale_2023_2025": "+4%",
+        "rang_wef_jobs_of_the_future": 55,
+        "menace_automatisation": "Faible pour l'artisanat premium — forte pour l'industriel",
+        "score_tendance": 65
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En valorisation — artisanat premium montant",
+        "croissance_locale_2023_2025": "+20%",
+        "postes_actifs_ci_2024": "Marché informel large — ~500 formels",
+        "gap_offre_demande": "Artisans menuisiers de qualité très rares",
+        "recruteurs_cles": [
+          "Promoteurs immobiliers luxe",
+          "Hôtels 5 étoiles",
+          "Particuliers aisés",
+          "Exportateurs artisanat africain"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "apprenti": "80 000 – 150 000",
+        "compagnon_qualifie": "200 000 – 450 000",
+        "chef_atelier": "400 000 – 900 000",
+        "propre_atelier": "1 000 000 – 4 000 000"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "88%",
+        "delai_1er_emploi_mois": 2,
+        "taux_propre_activite": "75%",
+        "evolution_salaire_5ans": "+45%"
+      },
+      "certifications_cles": [
+        "CAP Menuisier (ou équivalent CI)",
+        "Certificat Artisan FIPME CI",
+        "Formation Blender/3D pour conception"
+      ],
+      "alertes_marche": [
+        "🌍 Artisanat africain en bois exotique = marché export Europe/USA en boom",
+        "💻 Modélisation 3D (SketchUp) = différenciateur pour les artisans premium",
+        "🏠 Cuisine équipée et dressing sur-mesure = créneau luxe très demandé à Abidjan"
+      ]
+    },
+    {
+      "id": "C018",
+      "metier": "Pâtissier / Chef Pâtissier",
+      "secteur": "Alimentation & Restauration",
+      "description": "Crée et fabrique des pâtisseries, entremets, viennoiseries, chocolats et desserts de restaurant. Le chef pâtissier dirige une brigade, crée de nouvelles recettes et gère les coûts matière.",
+      "competences_requises": [
+        "Techniques de pâtisserie (pâtes, crèmes, mousses)",
+        "Chocolaterie et confiserie",
+        "Hygiène alimentaire (HACCP)",
+        "Décoration artistique (sucre, chocolat)",
+        "Gestion des coûts et des stocks",
+        "Organisation de poste",
+        "Viennoiserie et boulangerie",
+        "Pâtisserie végane / sans allergènes (tendance)"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Pâtissier",
+        "Brevet de Maîtrise Pâtissier",
+        "BTS Hôtellerie-Restauration option Cuisine",
+        "École Ferrandi, Le Cordon Bleu, Lenôtre"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "Pâtisserie artisanale",
+        "Hôtel-restaurant étoilé",
+        "Grande distribution",
+        "Traiteur",
+        "Création d'entreprise"
+      ],
+      "taux_emploi": 90,
+      "evolution_carriere": [
+        "Chef pâtissier",
+        "Responsable production",
+        "Artisan indépendant",
+        "Formateur CFA"
+      ],
+      "soft_skills": [
+        "Créativité",
+        "Précision",
+        "Résistance physique",
+        "Sens du goût et de l'esthétique"
+      ],
+      "type_travail": "Présentiel / Horaires décalés",
+      "tendance": "Stable avec forte valorisation des artisans",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — valorisation artisanat alimentaire",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 45,
+        "menace_automatisation": "Faible pour la haute pâtisserie — modérée pour l'industriel",
+        "score_tendance": 67
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — classe moyenne CI",
+        "croissance_locale_2023_2025": "+28%",
+        "postes_actifs_ci_2024": "~800 postes formels + marché informel",
+        "gap_offre_demande": "Pâtissiers formés à technique française très rares",
+        "recruteurs_cles": [
+          "Hôtels 4-5 étoiles (Sofitel, Pullman)",
+          "Pâtisseries artisanales premium",
+          "Traiteurs événementiels",
+          "Supermarchés (Carrefour CI)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "commis_patisserie": "100 000 – 200 000",
+        "patissier_qualifie": "250 000 – 500 000",
+        "chef_patissier_hotel": "700 000 – 1 500 000",
+        "propre_patisserie": "1 500 000 – 6 000 000"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "88%",
+        "delai_1er_emploi_mois": 2,
+        "taux_propre_activite_5ans": "60%",
+        "evolution_salaire_5ans": "+55%"
+      },
+      "certifications_cles": [
+        "CAP Pâtissier (France — reconnu)",
+        "Certificat HOTELI CI",
+        "HACCP Alimentaire"
+      ],
+      "alertes_marche": [
+        "🎂 Gâteaux personnalisés / pâtisserie africaine fusion = marché event très lucratif",
+        "📱 Instagram/TikTok pâtisserie = vitrine gratuite = commandes directes",
+        "🌿 Pâtisserie sans gluten/vegan = niche émergente dans les classes aisées CI"
+      ]
+    },
+    {
+      "id": "C019",
+      "metier": "Cuisinier / Chef de Cuisine",
+      "secteur": "Alimentation & Restauration",
+      "description": "Prépare et cuisine les repas dans un établissement de restauration. Le chef de cuisine crée les menus, gère la brigade, optimise les coûts food et maintient un haut niveau de qualité culinaire.",
+      "competences_requises": [
+        "Techniques culinaires de base et avancées",
+        "HACCP et hygiène alimentaire",
+        "Gestion des stocks et des commandes",
+        "Connaissance des accords mets-vins",
+        "Gestion d'équipe (brigade)",
+        "Connaissance des cuisines du monde",
+        "Créativité culinaire",
+        "Gestion du food cost"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Cuisine",
+        "Bac Pro Cuisine",
+        "BTS Hôtellerie-Restauration",
+        "Écoles de cuisine (Ferrandi, Bocuse, IMT)"
+      ],
+      "popularite": 82,
+      "debouches": [
+        "Restaurant gastronomique",
+        "Hôtel",
+        "Restauration collective",
+        "Traiteur",
+        "Industrie agroalimentaire"
+      ],
+      "taux_emploi": 91,
+      "evolution_carriere": [
+        "Chef de partie",
+        "Sous-chef",
+        "Chef de cuisine étoilé",
+        "Restaurateur indépendant"
+      ],
+      "soft_skills": [
+        "Créativité",
+        "Leadership",
+        "Résilience au stress",
+        "Sens du goût"
+      ],
+      "type_travail": "Présentiel / Horaires décalés",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — gastronomie africaine en montée",
+        "croissance_emplois_mondiale_2023_2025": "+12%",
+        "rang_wef_jobs_of_the_future": 40,
+        "menace_automatisation": "Faible pour haute gastronomie — modérée restauration rapide",
+        "score_tendance": 70
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — tourisme et classe moyenne",
+        "croissance_locale_2023_2025": "+35%",
+        "postes_actifs_ci_2024": "~2 000 formels + très large informel",
+        "gap_offre_demande": "Chefs formés aux techniques internationales très rares",
+        "recruteurs_cles": [
+          "Hôtels 4-5 étoiles CI",
+          "Restaurants gastronomiques",
+          "Traiteurs événementiels",
+          "Cloud kitchens"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "commis_cuisine": "100 000 – 200 000",
+        "chef_de_partie": "250 000 – 500 000",
+        "chef_hotel_5e": "1 000 000 – 2 500 000",
+        "propre_restaurant": "2M – 20M/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "85%",
+        "delai_1er_emploi_mois": 2,
+        "taux_propre_activite_5ans": "70%",
+        "evolution_salaire_5ans": "+65%"
+      },
+      "certifications_cles": [
+        "HACCP (obligatoire)",
+        "CAP Cuisine (France)",
+        "Diplôme Institut Paul Bocuse (premium)"
+      ],
+      "alertes_marche": [
+        "🍽️ Gastronomie africaine = tendance mondiale — chefs africains demandés à l'international",
+        "📱 Cloud kitchen (Glovo, Jumia Food) = low-cost haute marge",
+        "🎥 Chef YouTubeur/TikTokeur = nouveau business model très lucratif CI"
+      ]
+    },
+    {
+      "id": "C020",
+      "metier": "Ingénieur Mécanique",
+      "secteur": "Industrie & Ingénierie",
+      "description": "Conçoit, développe et améliore des systèmes mécaniques, des machines et des équipements industriels. Il optimise les performances, fiabilité et coûts de fabrication dans des secteurs comme l'automobile, l'aéronautique ou l'énergie.",
+      "competences_requises": [
+        "CAO/DAO (SolidWorks, CATIA, AutoCAD)",
+        "Calcul de structures (Éléments Finis)",
+        "Matériaux et procédés de fabrication",
+        "Thermodynamique et mécanique des fluides",
+        "Maintenance industrielle",
+        "Gestion de projet",
+        "Normes qualité (ISO 9001)",
+        "Simulation numérique (ANSYS, Abaqus)"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master)",
+      "formations_recommandees": [
+        "École d'ingénieur (INSA, Arts et Métiers, Polytech)",
+        "Master Génie Mécanique",
+        "DUT / BUT Génie Mécanique + poursuite d'études"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "Automobile",
+        "Aéronautique",
+        "Énergie",
+        "Défense",
+        "Industrie manufacturière"
+      ],
+      "taux_emploi": 93,
+      "evolution_carriere": [
+        "Ingénieur senior",
+        "Chef de projet",
+        "Directeur technique",
+        "Consultant industriel"
+      ],
+      "soft_skills": [
+        "Rigueur technique",
+        "Esprit d'analyse",
+        "Travail en équipe",
+        "Curiosité"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "Stable avec évolution vers l'industrie 4.0",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — mutation vers industrie 4.0",
+        "croissance_emplois_mondiale_2023_2025": "+7%",
+        "rang_wef_jobs_of_the_future": 33,
+        "menace_automatisation": "Modérée — robotique remplace certaines tâches, complexité reste humaine",
+        "score_tendance": 72
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — industrialisation CI",
+        "croissance_locale_2023_2025": "+25%",
+        "postes_actifs_ci_2024": "~800",
+        "gap_offre_demande": "Ingénieurs mécaniciens locaux insuffisants",
+        "recruteurs_cles": [
+          "Groupe SUCAF",
+          "Nestlé CI",
+          "Filiales industrielles françaises",
+          "BNETD",
+          "Port Autonome Abidjan"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "350 000 – 600 000",
+        "confirme_3_5ans": "700 000 – 1 400 000",
+        "senior_directeur": "1 500 000 – 4 000 000"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "90%",
+        "delai_1er_emploi_mois": 3,
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "PMP (Project Management Professional)",
+        "Autodesk Inventor Certification",
+        "Lean Six Sigma (Green Belt)"
+      ],
+      "alertes_marche": [
+        "🤖 Maintenance préventive IA (Industry 4.0) = compétence différenciante",
+        "⚙️ Ingénieur mécanique + Python automation = profil rare très recherché",
+        "🌍 Groupes industriels CEDEAO en forte demande d'ingénieurs CI"
+      ]
+    },
+    {
+      "id": "C021",
+      "metier": "Ingénieur en Génie Civil",
+      "secteur": "Construction & Architecture",
+      "description": "Conçoit et supervise la construction d'ouvrages de génie civil : ponts, tunnels, routes, barrages, bâtiments. Il assure la résistance structurelle, la conformité réglementaire et la gestion budgétaire des projets.",
+      "competences_requises": [
+        "Calcul de structures et béton armé",
+        "Logiciels BIM (Revit, Civil 3D)",
+        "Géotechnique",
+        "Hydraulique",
+        "Gestion de chantier et planification",
+        "Réglementations Eurocodes",
+        "Économie de la construction",
+        "Management d'équipes"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master)",
+      "formations_recommandees": [
+        "École d'ingénieur (ESTP, Ponts ParisTech, INSA)",
+        "Master Génie Civil / Structures",
+        "BUT Génie Civil + école ingénieur"
+      ],
+      "popularite": 76,
+      "debouches": [
+        "BTP",
+        "Bureaux d'études",
+        "Collectivités",
+        "Maîtrise d'ouvrage publique",
+        "International"
+      ],
+      "taux_emploi": 92,
+      "evolution_carriere": [
+        "Ingénieur chef de projet",
+        "Directeur technique",
+        "Directeur de travaux",
+        "Expert international"
+      ],
+      "soft_skills": [
+        "Organisation",
+        "Leadership",
+        "Résilience",
+        "Sens des responsabilités"
+      ],
+      "type_travail": "Hybride / Terrain",
+      "tendance": "Stable avec essor des infrastructures",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance économies émergentes",
+        "croissance_emplois_mondiale_2023_2025": "+9%",
+        "rang_wef_jobs_of_the_future": 30,
+        "menace_automatisation": "Faible — construction physique non automatisable à court terme",
+        "score_tendance": 80
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie critique",
+        "croissance_locale_2023_2025": "+40%",
+        "postes_actifs_ci_2024": "~1 500",
+        "gap_offre_demande": "1 ingénieur/50 000 hab. (10x sous standard ONU)",
+        "recruteurs_cles": [
+          "BNETD",
+          "Ageroute CI",
+          "Bouygues, Eiffage, Soroubat",
+          "CI-Energies"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "400 000 – 700 000",
+        "confirme_3_5ans": "800 000 – 1 600 000",
+        "senior_5ans_plus": "1 800 000 – 4 500 000",
+        "directeur_travaux": "3M – 8M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "95%",
+        "delai_1er_emploi_mois": 1,
+        "evolution_salaire_5ans": "+55%"
+      },
+      "certifications_cles": [
+        "PMP (Project Management Professional)",
+        "Autodesk Civil 3D Professional",
+        "BIM Manager Certification"
+      ],
+      "alertes_marche": [
+        "🛣️ PND CI 2021-2025 : 10 000 Mds FCFA investis infrastructures",
+        "🌍 Marché régional CEDEAO en forte demande d'ingénieurs CI",
+        "♻️ Ingénierie verte et EnR = niche en explosion"
+      ]
+    },
+    {
+      "id": "C022",
+      "metier": "Responsable Marketing Digital",
+      "secteur": "Marketing & Communication",
+      "description": "Définit et pilote la stratégie de présence en ligne d'une marque ou d'une entreprise : SEO, SEA, réseaux sociaux, email marketing, content marketing. Il analyse les performances et optimise le ROI des actions digitales.",
+      "competences_requises": [
+        "SEO / SEA (Google Ads, Meta Ads)",
+        "Email marketing (Mailchimp, Brevo)",
+        "Réseaux sociaux (gestion, stratégie)",
+        "Google Analytics 4 / Data Studio",
+        "Content marketing et copywriting",
+        "CRM (HubSpot, Salesforce)",
+        "Marketing automation",
+        "A/B testing"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Bachelor Marketing Digital",
+        "Master Marketing / Communication Digitale",
+        "Grande école de commerce",
+        "Certifications Google, Meta, HubSpot"
+      ],
+      "popularite": 88,
+      "debouches": [
+        "Startup",
+        "Agence digitale",
+        "Grande entreprise",
+        "E-commerce",
+        "Freelance"
+      ],
+      "taux_emploi": 90,
+      "evolution_carriere": [
+        "Head of Marketing",
+        "CMO",
+        "Directeur de la Communication",
+        "Entrepreneur"
+      ],
+      "soft_skills": [
+        "Créativité",
+        "Esprit analytique",
+        "Curiosité digitale",
+        "Communication"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "En forte croissance",
+      "tendance_globale_detail": {
+        "statut": "🚀 Forte croissance",
+        "croissance_emplois_mondiale_2023_2025": "+38%",
+        "rang_wef_jobs_of_the_future": 6,
+        "menace_automatisation": "Modérée — IA génère contenu, humain pilote la stratégie",
+        "score_tendance": 88
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte croissance — boom e-commerce",
+        "croissance_locale_2023_2025": "+52%",
+        "postes_actifs_ci_2024": "~1 800 (incluant freelances)",
+        "gap_offre_demande": "Fort manque en performance marketing Meta/Google",
+        "recruteurs_cles": [
+          "E-commerce (Jumia, CDiscount Africa)",
+          "Startups fintech",
+          "Agences digitales",
+          "Marques FMCG"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "250 000 – 450 000",
+        "confirme_3_5ans": "500 000 – 1 000 000",
+        "senior_5ans_plus": "1M – 2 500 000",
+        "freelance_international_usd": "1 500 – 5 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "82%",
+        "delai_1er_emploi_mois": 3,
+        "taux_remote": "75%",
+        "taux_freelance_viable": "80%",
+        "evolution_salaire_5ans": "+75%"
+      },
+      "certifications_cles": [
+        "Meta Blueprint Certified",
+        "Google Digital Marketing Certificate",
+        "HubSpot Marketing Certification"
+      ],
+      "alertes_marche": [
+        "📱 TikTok Ads en explosion CI — compétence rare et très valorisée",
+        "🤖 Automatisation contenu IA = 10x la productivité",
+        "💳 Mobile money marketing (Wave, Orange Money) = niche africaine"
+      ]
+    },
+    {
+      "id": "C023",
+      "metier": "Community Manager",
+      "secteur": "Marketing & Communication",
+      "description": "Anime et modère les communautés en ligne d'une marque sur les réseaux sociaux. Crée du contenu engageant, répond aux commentaires, gère les crises et construit une relation de confiance avec la communauté.",
+      "competences_requises": [
+        "Maîtrise des réseaux sociaux (Instagram, TikTok, LinkedIn, X)",
+        "Création de contenu (texte, photo, vidéo)",
+        "Outils de planification (Hootsuite, Buffer, Later)",
+        "Notions de SEO",
+        "Design basique (Canva, Adobe Express)",
+        "Montage vidéo court (CapCut, Premiere Rush)",
+        "Rédaction web et storytelling",
+        "Gestion de crise et veille"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+5",
+      "formations_recommandees": [
+        "BTS Communication",
+        "Bachelor Marketing Digital / Communication",
+        "Master Marketing des Médias Sociaux",
+        "Formations certifiantes (OpenClassrooms, Google)"
+      ],
+      "popularite": 82,
+      "debouches": [
+        "Agence de communication",
+        "Startup",
+        "Grande marque",
+        "Freelance",
+        "Influenceur"
+      ],
+      "taux_emploi": 85,
+      "evolution_carriere": [
+        "Social Media Manager",
+        "Head of Content",
+        "Directeur de la Communication",
+        "Influenceur / Créateur de contenu"
+      ],
+      "soft_skills": [
+        "Créativité",
+        "Réactivité",
+        "Sens de l'humour",
+        "Empathie digitale"
+      ],
+      "type_travail": "Télétravail fréquent",
+      "tendance": "En croissance",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance — boom réseaux sociaux",
+        "croissance_emplois_mondiale_2023_2025": "+28%",
+        "rang_wef_jobs_of_the_future": 12,
+        "menace_automatisation": "Modérée — IA génère contenu mais pas la stratégie",
+        "score_tendance": 80
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Explosion — smartphones et réseaux",
+        "croissance_locale_2023_2025": "+70%",
+        "postes_actifs_ci_2024": "~3 500 (dont 60% freelances)",
+        "gap_offre_demande": "Profils certifiés très rares face à la demande",
+        "recruteurs_cles": [
+          "Toutes entreprises digitales",
+          "Agences communication",
+          "Marques FMCG",
+          "Médias en ligne"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "150 000 – 300 000",
+        "confirme_3_5ans": "350 000 – 700 000",
+        "senior_strategique": "800 000 – 1 800 000",
+        "influenceur_createur": "500 000 – 10 000 000"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "78%",
+        "delai_1er_emploi_mois": 2,
+        "taux_remote": "85%",
+        "taux_freelance_viable": "88%",
+        "evolution_salaire_5ans": "+90%"
+      },
+      "certifications_cles": [
+        "Meta Community Manager Certification",
+        "Hootsuite Social Marketing",
+        "Google Digital Garage"
+      ],
+      "alertes_marche": [
+        "📱 TikTok CI = levier #1 en 2024 — très peu de CM maîtrisent",
+        "🤖 IA contenu = multiplier productivité par 5",
+        "💰 Personal branding + monétisation = 5-10M FCFA/mois pour top créateurs CI"
+      ]
+    },
+    {
+      "id": "C024",
+      "metier": "Psychologue Clinicien",
+      "secteur": "Santé & Bien-être",
+      "description": "Évalue, diagnostique et accompagne les personnes souffrant de troubles psychologiques ou émotionnels, à travers des entretiens cliniques, des tests psychométriques et des thérapies adaptées.",
+      "competences_requises": [
+        "Psychopathologie et diagnostics (DSM, CIM)",
+        "Techniques d'entretien clinique",
+        "Thérapies cognitives et comportementales (TCC)",
+        "Tests psychologiques (WISC, MMPI)",
+        "Psychanalyse (si orientation analytique)",
+        "Rédaction de bilans psychologiques",
+        "Éthique et déontologie",
+        "Gestion de l'urgence psychologique"
+      ],
+      "niveau_etudes": "Bac+5 (Master Psychologie Clinique — titre obligatoire)",
+      "formations_recommandees": [
+        "Licence Psychologie + Master Psychologie Clinique",
+        "Accès au titre de Psychologue (ADELI)",
+        "Formations en TCC, EMDR, thérapies brèves",
+        "Supervision clinique obligatoire"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "Hôpital psychiatrique",
+        "Cabinet libéral",
+        "Scolaire",
+        "Entreprise (RPS)",
+        "Humanitaire"
+      ],
+      "taux_emploi": 85,
+      "evolution_carriere": [
+        "Psychologue chef de service",
+        "Neuropsychologue",
+        "Formateur",
+        "Chercheur"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Écoute active",
+        "Neutralité bienveillante",
+        "Résilience"
+      ],
+      "type_travail": "Présentiel / Hybride",
+      "tendance": "En forte demande",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance — crise santé mentale mondiale",
+        "croissance_emplois_mondiale_2023_2025": "+20%",
+        "rang_wef_jobs_of_the_future": 16,
+        "menace_automatisation": "Très faible — relation thérapeutique humaine irremplaçable",
+        "score_tendance": 82
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — tabou en déclin rapide",
+        "croissance_locale_2023_2025": "+45%",
+        "postes_actifs_ci_2024": "~180 postes + marché libéral naissant",
+        "gap_offre_demande": "1 psy/500 000 hab. (norme: 1/10 000)",
+        "recruteurs_cles": [
+          "Hôpitaux (service psychiatrie)",
+          "Écoles/universités",
+          "Entreprises (bien-être)",
+          "ONG (trauma)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_public": "250 000 – 450 000",
+        "confirme_prive": "500 000 – 1M",
+        "liberal_expert": "1M – 4M",
+        "en_ligne_usd": "2 000 – 6 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "68%",
+        "delai_1er_emploi_mois": 7,
+        "taux_liberal_possible": "90%",
+        "evolution_salaire_5ans": "+80%"
+      },
+      "certifications_cles": [
+        "ICF PCC/MCC (pour coaching)",
+        "Certification TCC (AFTCC)",
+        "EMDR (trauma)"
+      ],
+      "alertes_marche": [
+        "📱 Thérapie et coaching en ligne africain = marché vierge à capter",
+        "🏢 Bien-être au travail = obligation légale émergente CI",
+        "🎯 Coaching de carrière = niche en explosion avec jeunes professionnels"
+      ]
+    },
+    {
+      "id": "C025",
+      "metier": "Kinésithérapeute",
+      "secteur": "Santé & Bien-être",
+      "description": "Rééduque les patients après une blessure, une chirurgie ou dans le cadre de maladies chroniques. Utilise des techniques manuelles, des exercices thérapeutiques et des appareils pour restaurer les capacités physiques.",
+      "competences_requises": [
+        "Anatomie et biomécanique",
+        "Techniques manuelles (massage, mobilisation)",
+        "Rééducation neurologique et orthopédique",
+        "Électrothérapie et ultrasons",
+        "Rédaction de bilans kinésithérapiques",
+        "Bilan fonctionnel et fonctionnel",
+        "Relation thérapeutique",
+        "Sport et performance (si spécialisation)"
+      ],
+      "niveau_etudes": "Bac+4 (Diplôme d'État de Masseur-Kinésithérapeute)",
+      "formations_recommandees": [
+        "IFMK (Institut de Formation en Masso-Kinésithérapie) — 4 ans",
+        "Spécialisations post-diplôme : sport, pédiatrie, neurologie",
+        "DU Thérapies manuelles"
+      ],
+      "popularite": 85,
+      "debouches": [
+        "Cabinet libéral",
+        "Hôpital",
+        "Clinique",
+        "Sport de haut niveau",
+        "EHPAD"
+      ],
+      "taux_emploi": 98,
+      "evolution_carriere": [
+        "Kinésithérapeute du sport",
+        "Ostéopathe (formation complémentaire)",
+        "Directeur d'IFMK",
+        "Chercheur"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Manuabilité",
+        "Rigueur",
+        "Écoute"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "En forte demande",
+      "tendance_globale_detail": {
+        "statut": "🔥 Pénurie mondiale",
+        "croissance_emplois_mondiale_2023_2025": "+16%",
+        "rang_wef_jobs_of_the_future": 11,
+        "menace_automatisation": "Très faible — soin physique non automatisable",
+        "score_tendance": 86
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie critique",
+        "croissance_locale_2023_2025": "+28%",
+        "postes_actifs_ci_2024": "~600 postes non pourvus",
+        "gap_offre_demande": "Kinés formés extrêmement rares en CI",
+        "recruteurs_cles": [
+          "Cliniques privées",
+          "Hôpitaux CHU",
+          "Centres de rééducation",
+          "Clubs sportifs pro",
+          "Cabinet libéral"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "300 000 – 500 000",
+        "confirme_3_5ans": "600 000 – 1 200 000",
+        "liberal_expert": "2M – 5M",
+        "sport_haut_niveau": "1 500 000 – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "97%",
+        "delai_1er_emploi_mois": 0.5,
+        "taux_liberal_possible": "85%",
+        "evolution_salaire_5ans": "+60%"
+      },
+      "certifications_cles": [
+        "Diplôme d'État Kinésithérapeute CI",
+        "Ostéopathie D.O. (complément)",
+        "Kinesio Taping Certification"
+      ],
+      "alertes_marche": [
+        "⚽ Football professionnel CI en croissance = kinés équipes sportives très demandés",
+        "💆 Kinesio-taping + physiothérapie sportive = niche premium",
+        "🌍 Équivalences France/Belgique/Canada = option diaspora très viable"
+      ]
+    },
+    {
+      "id": "C026",
+      "metier": "Pharmacien",
+      "secteur": "Santé & Médecine",
+      "description": "Prépare, délivre et conseille sur les médicaments. Assure la sécurité des prescriptions, le bon usage des traitements, et peut exercer en officine, hôpital, industrie pharmaceutique ou recherche.",
+      "competences_requises": [
+        "Pharmacologie et chimie pharmaceutique",
+        "Réglementation des médicaments",
+        "Conseil patient et éducation thérapeutique",
+        "Dispensation et préparation magistrale",
+        "Vigilances sanitaires",
+        "Gestion de pharmacie (stocks, tiers payant)",
+        "Droit de la santé"
+      ],
+      "niveau_etudes": "Bac+6 minimum (Doctorat en Pharmacie)",
+      "formations_recommandees": [
+        "PASS / LAS",
+        "DFGSP + DFASP (5 ans)",
+        "Thèse d'exercice pour le doctorat",
+        "Spécialisations : biologie médicale, industrie pharma, hospitalier"
+      ],
+      "popularite": 84,
+      "debouches": [
+        "Officine",
+        "Hôpital",
+        "Industrie pharmaceutique",
+        "Recherche clinique"
+      ],
+      "taux_emploi": 97,
+      "evolution_carriere": [
+        "Pharmacien titulaire",
+        "Responsable pharmacovigilance",
+        "Directeur industriel",
+        "Chercheur"
+      ],
+      "soft_skills": [
+        "Rigueur",
+        "Empathie",
+        "Discrétion",
+        "Communication"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — forte demande pays émergents",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 38,
+        "menace_automatisation": "Modérée — dispensation auto mais conseil reste humain",
+        "score_tendance": 74
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte demande — sous-médicalisé",
+        "croissance_locale_2023_2025": "+25%",
+        "postes_actifs_ci_2024": "~450 postes + marché libéral",
+        "gap_offre_demande": "1 pharmacien/20 000 hab. (norme: 1/2 000)",
+        "recruteurs_cles": [
+          "Officines privées",
+          "Hôpitaux",
+          "Industrie pharma (CIPHARM, SIPHAT)",
+          "Grossistes (LABOREX)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_officine": "350 000 – 600 000",
+        "hospitalier": "700 000 – 1 300 000",
+        "industrie": "1M – 2 500 000",
+        "propre_officine": "2M – 8M/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "96%",
+        "delai_1er_emploi_mois": 1,
+        "taux_propre_officine": "65%",
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "Ordre des Pharmaciens CI (obligatoire)",
+        "Formation Dispensation Antipaludéens OMS"
+      ],
+      "alertes_marche": [
+        "💊 Pharmacie en ligne CI = opportunité e-pharmacie quasi-inexistante",
+        "🌿 Phytothérapie africaine = marché 10 Mds USD d'ici 2030",
+        "📦 Grossistes pharmaceutiques = profils rares et très bien rémunérés"
+      ]
+    },
+    {
+      "id": "C027",
+      "metier": "Logisticien / Supply Chain Manager",
+      "secteur": "Transport & Logistique",
+      "description": "Pilote l'ensemble de la chaîne logistique : approvisionnement, gestion des stocks, transport, entreposage et livraison. Optimise les flux physiques et informationnels pour réduire les coûts et améliorer les délais.",
+      "competences_requises": [
+        "Gestion des stocks (WMS, ERP SAP, Oracle)",
+        "Transport multimodal",
+        "Lean management et optimisation des flux",
+        "Incoterms et commerce international",
+        "Gestion des fournisseurs",
+        "Planification (MRP, S&OP)",
+        "Data analyse pour la supply chain",
+        "Gestion de crise et continuité d'activité"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Pro Logistique",
+        "Master Supply Chain / Logistique",
+        "École de commerce (spécialisation SC)",
+        "Certifications APICS (CPIM, CSCP)"
+      ],
+      "popularite": 78,
+      "debouches": [
+        "Distribution",
+        "E-commerce",
+        "Industrie",
+        "Transport",
+        "Santé"
+      ],
+      "taux_emploi": 93,
+      "evolution_carriere": [
+        "Directeur logistique",
+        "Supply Chain Director",
+        "Consultant SCM",
+        "Directeur des opérations"
+      ],
+      "soft_skills": [
+        "Organisation",
+        "Réactivité",
+        "Négociation",
+        "Vision systémique"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "En croissance (e-commerce, résilience des chaînes)",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance post-COVID",
+        "croissance_emplois_mondiale_2023_2025": "+22%",
+        "rang_wef_jobs_of_the_future": 18,
+        "menace_automatisation": "Modérée — automatisation entrepôts mais pas management",
+        "score_tendance": 78
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte croissance — hub Abidjan CEDEAO",
+        "croissance_locale_2023_2025": "+32%",
+        "postes_actifs_ci_2024": "~1 200",
+        "gap_offre_demande": "Manque fort de profils CPIM/APICS certifiés",
+        "recruteurs_cles": [
+          "Port Autonome Abidjan",
+          "Bolloré Logistics",
+          "DHL/UPS/FedEx Africa",
+          "CFAO",
+          "Nestlé CI"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "300 000 – 550 000",
+        "confirme_3_5ans": "600 000 – 1 200 000",
+        "senior_directeur": "1 500 000 – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "88%",
+        "delai_1er_emploi_mois": 2.5,
+        "evolution_salaire_5ans": "+55%"
+      },
+      "certifications_cles": [
+        "CPIM (Certified in Production and Inventory Management) APICS",
+        "CLTD Logistics",
+        "Certificat Douanes CI (CFCE)"
+      ],
+      "alertes_marche": [
+        "🚢 Port d'Abidjan = 3ème port Afrique — hub tout l'hinterland CEDEAO",
+        "📊 SAP S/4HANA maîtrisé = +40% salaire",
+        "⚡ Logistique dernier kilomètre en explosion avec e-commerce CI"
+      ]
+    },
+    {
+      "id": "C028",
+      "metier": "Ressources Humaines — DRH / RRH",
+      "secteur": "Ressources Humaines",
+      "description": "Pilote la politique de gestion des talents d'une organisation : recrutement, formation, développement des compétences, relations sociales, paie, GPEC. Le DRH est un partenaire stratégique de la direction.",
+      "competences_requises": [
+        "Droit du travail et droit social",
+        "Recrutement et sélection",
+        "Formation professionnelle (ingénierie formation)",
+        "SIRH (SAP SuccessFactors, Workday, Lucca)",
+        "Relations sociales et négociation",
+        "Gestion de la paie",
+        "GPEC / GEPP",
+        "Management et leadership"
+      ],
+      "niveau_etudes": "Bac+5",
+      "formations_recommandees": [
+        "Master RH / GRH",
+        "École de commerce (spécialisation RH)",
+        "Master Droit Social",
+        "Certifications RH (SHRM, CIPP)"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "PME",
+        "Grande entreprise",
+        "Cabinet de conseil RH",
+        "Secteur public"
+      ],
+      "taux_emploi": 90,
+      "evolution_carriere": [
+        "DRH Groupe",
+        "Directeur des Opérations",
+        "Consultant RH",
+        "DG"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Négociation",
+        "Confidentialité",
+        "Leadership"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "En transformation (RH augmentée par l'IA)",
+      "tendance_globale_detail": {
+        "statut": "📊 En transformation — RH augmentée par IA",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 30,
+        "menace_automatisation": "Modérée — recrutement et paie automatisés, accompagnement reste humain",
+        "score_tendance": 72
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — professionnalisation RH",
+        "croissance_locale_2023_2025": "+25%",
+        "postes_actifs_ci_2024": "~700",
+        "gap_offre_demande": "DRH qualifiés en pénurie dans les PME",
+        "recruteurs_cles": [
+          "Multinationales (Unilever, Nestlé)",
+          "Groupes bancaires",
+          "Secteur public",
+          "Cabinets RH (Michael Page Africa)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "assistant_rh": "200 000 – 350 000",
+        "rrh_confirme": "600 000 – 1 200 000",
+        "drh_senior": "1 500 000 – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "84%",
+        "delai_1er_emploi_mois": 4,
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "SHRM-CP / SHRM-SCP",
+        "PHR/SPHR (HR Certification Institute)",
+        "Certification GPEC CI"
+      ],
+      "alertes_marche": [
+        "🤖 IA recrutement (LinkedIn Recruiter, ATS IA) = maîtrise obligatoire 2024",
+        "📊 People Analytics = compétence différenciante RH senior",
+        "🌍 Régulation droit social OHADA = spécialisation très demandée"
+      ]
+    },
+    {
+      "id": "C029",
+      "metier": "Product Manager (Chef de Produit Digital)",
+      "secteur": "Technologie & Numérique",
+      "description": "Définit et priorise la vision et la feuille de route d'un produit digital. Fait le lien entre les équipes tech, design, marketing et business pour créer un produit qui répond aux besoins des utilisateurs et aux objectifs de l'entreprise.",
+      "competences_requises": [
+        "Gestion de produit (roadmap, backlog)",
+        "Méthodes agiles (Scrum, Kanban)",
+        "Analyse de données produit (Mixpanel, Amplitude)",
+        "Connaissance UX/UI",
+        "Compréhension technique des systèmes",
+        "Storytelling et communication",
+        "OKR et KPIs produit",
+        "Découverte produit (User interviews, tests)"
+      ],
+      "niveau_etudes": "Bac+5",
+      "formations_recommandees": [
+        "École d'ingénieur ou de commerce",
+        "Master Stratégie digitale / Innovation",
+        "Certifications PSPO (Scrum.org), PMPC",
+        "Bootcamp PM (Product School, Reforge)"
+      ],
+      "popularite": 90,
+      "debouches": [
+        "Startup",
+        "Scale-up",
+        "Grande tech (GAFAM)",
+        "SaaS",
+        "E-commerce"
+      ],
+      "taux_emploi": 95,
+      "evolution_carriere": [
+        "Senior PM",
+        "Group PM",
+        "VP Product",
+        "CPO",
+        "Fondateur"
+      ],
+      "soft_skills": [
+        "Empathie utilisateur",
+        "Leadership sans hiérarchie",
+        "Priorisation",
+        "Communication"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "En très forte croissance",
+      "tendance_globale_detail": {
+        "statut": "🚀 En explosion",
+        "croissance_emplois_mondiale_2023_2025": "+33%",
+        "rang_wef_jobs_of_the_future": 5,
+        "menace_automatisation": "Faible — coordination humaine irremplaçable",
+        "score_tendance": 92
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Très émergent — rare et premium",
+        "croissance_locale_2023_2025": "+75%",
+        "postes_actifs_ci_2024": "~200 (très peu formés)",
+        "gap_offre_demande": "Demande 15x l'offre locale",
+        "recruteurs_cles": [
+          "Startups fintech (Wave, CinetPay)",
+          "Telcos digitaux",
+          "Banques digitales",
+          "GAFAM (remote)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "600 000 – 1M",
+        "confirme_3_5ans": "1 200 000 – 2 500 000",
+        "senior_5ans_plus": "2 500 000 – 6M",
+        "remote_international_usd": "4 000 – 12 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "96%",
+        "delai_1er_emploi_mois": 1.5,
+        "taux_remote": "80%",
+        "evolution_salaire_5ans": "+100%"
+      },
+      "certifications_cles": [
+        "Product School Certification (PSC)",
+        "PSPO (Professional Scrum Product Owner)",
+        "Google UX Design Certificate"
+      ],
+      "alertes_marche": [
+        "🏆 PM = poste le mieux payé startups africaines après CTO/CEO",
+        "🌍 100% remote compatible — accès marchés US/EU depuis Abidjan",
+        "📊 Connaissance marché africain = avantage compétitif unique sur les PM occidentaux"
+      ]
+    },
+    {
+      "id": "C030",
+      "metier": "Ingénieur en Énergies Renouvelables",
+      "secteur": "Environnement & Énergie",
+      "description": "Conçoit, déploie et optimise des installations de production d'énergie propre (solaire, éolien, biomasse, hydrogène). Conduit des études de faisabilité et pilote des projets de transition énergétique.",
+      "competences_requises": [
+        "Énergie solaire (PV, thermique)",
+        "Éolien (on-shore, off-shore)",
+        "Réseaux électriques et stockage",
+        "Thermodynamique appliquée",
+        "SIG et modélisation géospatiale",
+        "Réglementation énergétique (RE 2020, GreenDeal)",
+        "Gestion de projet",
+        "Analyse technico-économique"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master Énergie)",
+      "formations_recommandees": [
+        "École d'ingénieur spécialité Énergie (IMT, INP, INSA)",
+        "Master Énergies Renouvelables",
+        "Double diplôme ingénieur + géographie/SIG",
+        "Certifications IREC (International Renewable Energy Certificate)"
+      ],
+      "popularite": 88,
+      "debouches": [
+        "Énergie (EDF, Engie, Total Énergies)",
+        "Bureaux d'études",
+        "Collectivités",
+        "Startups cleantech",
+        "International"
+      ],
+      "taux_emploi": 93,
+      "evolution_carriere": [
+        "Responsable de projet",
+        "Directeur technique",
+        "Expert international",
+        "Consultant en transition énergétique"
+      ],
+      "soft_skills": [
+        "Vision stratégique",
+        "Curiosité scientifique",
+        "Engagement écologique",
+        "Organisation"
+      ],
+      "type_travail": "Hybride / Terrain",
+      "tendance": "En très forte croissance",
+      "tendance_globale_detail": {
+        "statut": "🚀 En très forte croissance — transition énergétique",
+        "croissance_emplois_mondiale_2023_2025": "+45%",
+        "rang_wef_jobs_of_the_future": 1,
+        "menace_automatisation": "Très faible — conception et déploiement terrain non automatisables",
+        "score_tendance": 97
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌍 Stratégique — CI ambition 42% EnR 2030",
+        "croissance_locale_2023_2025": "+70%",
+        "postes_actifs_ci_2024": "~500 + projets émergents",
+        "gap_offre_demande": "Demande 8x l'offre — profil rarissime",
+        "recruteurs_cles": [
+          "CI-Energies",
+          "SOPIE",
+          "Panafricaine (Meridiam, Africa50)",
+          "Multinationales EnR (TotalEnergies CI)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "450 000 – 800 000",
+        "confirme_3_5ans": "900 000 – 1 800 000",
+        "senior_directeur": "2M – 6M",
+        "consultant_international_usd": "5 000 – 12 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "93%",
+        "delai_1er_emploi_mois": 2,
+        "evolution_salaire_5ans": "+80%"
+      },
+      "certifications_cles": [
+        "NABCEP Solar PV Installation",
+        "Certified Energy Manager (CEM)",
+        "IEC 61730 Solar Modules"
+      ],
+      "alertes_marche": [
+        "☀️ Plan CI EnR : 42% énergie verte d'ici 2030 = milliers de postes à créer",
+        "💰 Fonds verts mondiaux (GCF, IDA) finançant massivement l'Afrique",
+        "🔋 Stockage énergie (batteries) = nouvelle frontière encore sous-développée"
+      ]
+    },
+    {
+      "id": "C031",
+      "metier": "Journaliste / Rédacteur Web",
+      "secteur": "Médias & Communication",
+      "description": "Enquête, rédige et publie des articles informatifs ou d'opinion pour des médias en ligne, presse écrite, radio ou TV. Le rédacteur web se spécialise dans la production de contenu optimisé pour le référencement.",
+      "competences_requises": [
+        "Techniques rédactionnelles (écriture journalistique, SEO)",
+        "Fact-checking et sourcing",
+        "CMS (WordPress, Drupal)",
+        "Photographie / montage vidéo basique",
+        "Réseaux sociaux",
+        "Anglais (indispensable en presse internationale)",
+        "Droit de la presse",
+        "Analyse et synthèse d'informations"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Lettres / Sciences de l'Information",
+        "École de journalisme (CFJ, CUEJ, IPJ, ESJ)",
+        "Master Journalisme / Communication",
+        "Carte de presse professionnelle"
+      ],
+      "popularite": 72,
+      "debouches": [
+        "Média en ligne",
+        "Presse nationale/régionale",
+        "Agence de presse",
+        "Freelance",
+        "Rédaction d'entreprise"
+      ],
+      "taux_emploi": 78,
+      "evolution_carriere": [
+        "Rédacteur en chef",
+        "Grand reporter",
+        "Directeur de publication",
+        "Content Director"
+      ],
+      "soft_skills": [
+        "Curiosité",
+        "Rigueur",
+        "Sens de l'écriture",
+        "Éthique"
+      ],
+      "type_travail": "Hybride / Terrain selon spécialité",
+      "tendance": "En transformation (numérique, IA rédactionnelle)",
+      "tendance_globale_detail": {
+        "statut": "⚠️ En transformation — presse papier décline",
+        "croissance_emplois_mondiale_2023_2025": "-5%",
+        "rang_wef_jobs_of_the_future": 70,
+        "menace_automatisation": "Haute — IA rédige des articles basiques",
+        "score_tendance": 52
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔄 En mutation — journalisme numérique monte",
+        "croissance_locale_2023_2025": "+8%",
+        "postes_actifs_ci_2024": "~600 médias + freelances",
+        "gap_offre_demande": "Journalistes data et multimédia très demandés",
+        "recruteurs_cles": [
+          "FratMat, L'Intelligent d'Abidjan",
+          "RFI Abidjan",
+          "Médias en ligne (Connectionivoirienne, Abidjan.net)",
+          "ONG communication"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "journaliste_debutant": "150 000 – 300 000",
+        "journaliste_confirme": "350 000 – 700 000",
+        "redacteur_chef": "700 000 – 1 500 000",
+        "freelance_international_usd": "500 – 2 500/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "62%",
+        "delai_1er_emploi_mois": 8,
+        "taux_freelance_viable": "55%",
+        "evolution_salaire_5ans": "+20%"
+      },
+      "certifications_cles": [
+        "DEJF (Diplôme d'État Journalisme France) reconnu",
+        "Certification Data Journalism (EJC)",
+        "Certification Google News Initiative"
+      ],
+      "alertes_marche": [
+        "📊 Journalisme de données = rare et très bien payé — compétence Python + Excel",
+        "🎥 Vidéo/podcast = formats qui résistent à l'IA — investir dedans maintenant",
+        "⚠️ Presse papier en déclin — pivoter vers le numérique est impératif"
+      ]
+    },
+    {
+      "id": "C032",
+      "metier": "Entrepreneur / Fondateur de Startup",
+      "secteur": "Entrepreneuriat",
+      "description": "Crée et développe une entreprise innovante. Pilote la vision produit, lève des fonds, constitue une équipe, développe le marché et assure la pérennité et la croissance de la structure.",
+      "competences_requises": [
+        "Vision stratégique et business model",
+        "Levée de fonds et relations investisseurs",
+        "Marketing et acquisition clients",
+        "Management et leadership",
+        "Finance d'entreprise (P&L, cash flow)",
+        "Vente et négociation",
+        "Développement produit (Product-Market Fit)",
+        "Résilience et gestion de l'incertitude"
+      ],
+      "niveau_etudes": "Variable (du CAP au Doctorat — expérience prime sur les diplômes)",
+      "formations_recommandees": [
+        "École de commerce / d'ingénieur",
+        "Incubateurs (Station F, HEC Incubateur, Y Combinator)",
+        "Programmes entrepreneuriat (Wagon, 42, Founder Institute)",
+        "Expérience terrain et mentoring"
+      ],
+      "popularite": 85,
+      "debouches": [
+        "Création d'entreprise",
+        "Startup",
+        "Scale-up",
+        "Rachat par un grand groupe"
+      ],
+      "taux_emploi": 60,
+      "evolution_carriere": [
+        "Serial Entrepreneur",
+        "Business Angel",
+        "Conférencier",
+        "Directeur d'incubateur"
+      ],
+      "soft_skills": [
+        "Résilience",
+        "Leadership",
+        "Vision",
+        "Prise de risque calculée",
+        "Réseau"
+      ],
+      "type_travail": "Variable / Très intense",
+      "tendance": "En forte croissance (écosystème startup mondial)",
+      "tendance_globale_detail": {
+        "statut": "🚀 Boom mondial entrepreneuriat",
+        "croissance_emplois_mondiale_2023_2025": "N/A — créateur d'emplois",
+        "rang_wef_jobs_of_the_future": 2,
+        "menace_automatisation": "Très faible — entrepreneurs utilisent l'automatisation",
+        "score_tendance": 92
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌍 Explosion — continent startup le plus dynamique",
+        "croissance_locale_2023_2025": "+68% startups enregistrées CI",
+        "postes_actifs_ci_2024": "~12 000 startups actives CI (APBEF)",
+        "gap_offre_demande": "N/A — créateurs d'opportunités",
+        "ecosysteme": [
+          "Village by CA Abidjan",
+          "Orange Ventures",
+          "Partech Africa",
+          "Seedstars Africa"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "bootstrap_0_2ans": "0 – 300 000 (réinvestissement)",
+        "startup_funded": "800 000 – 2M",
+        "scale_up": "2M – 10M+",
+        "exit": "Illimité"
+      },
+      "statistiques_emploi": {
+        "taux_succes_5ans": "22% (18% Afrique)",
+        "taux_succes_avec_mentor": "42%",
+        "delai_1er_revenu_mois": "8-18 mois",
+        "evolution_5ans": "0 à +10 000% selon succès"
+      },
+      "certifications_cles": [
+        "YCombinator Startup School (gratuit)",
+        "Google for Startups Africa",
+        "Seedstars Africa Programme"
+      ],
+      "alertes_marche": [
+        "💰 Fintech, AgriTech, HealthTech = secteurs les plus financés en Afrique 2024",
+        "🤝 Co-fondateur technique = facteur #1 de succès non-tech founders",
+        "📊 Financement africain : +35% en 2024 malgré contexte mondial difficile"
+      ]
+    },
+    {
+      "id": "C033",
+      "metier": "Gestionnaire de Patrimoine",
+      "secteur": "Finance & Comptabilité",
+      "description": "Accompagne ses clients dans l'optimisation, la protection et la transmission de leur patrimoine (immobilier, financier, professionnel). Construit des stratégies patrimoniales personnalisées selon les objectifs de vie.",
+      "competences_requises": [
+        "Fiscalité patrimoniale (IFI, IRPP, droits de succession)",
+        "Gestion financière (actions, obligations, SCPI, OPCVM)",
+        "Droit civil et droit des successions",
+        "Immobilier et investissement locatif",
+        "Assurance-vie",
+        "Retraite (calcul, optimisation)",
+        "Outils CRM financier",
+        "Réglementation DDA / MIF2"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Master Gestion de Patrimoine",
+        "BTS Banque",
+        "Diplôme de l'AUREP ou de l'ICG",
+        "Certifications AMF, CIF (Conseiller en Investissement Financier)"
+      ],
+      "popularite": 76,
+      "debouches": [
+        "Banque privée",
+        "Cabinet indépendant (CGPI)",
+        "Assurance",
+        "Family office"
+      ],
+      "taux_emploi": 89,
+      "evolution_carriere": [
+        "Gestionnaire de patrimoine senior",
+        "Responsable de clientèle privée",
+        "Associé de cabinet",
+        "Directeur de banque privée"
+      ],
+      "soft_skills": [
+        "Confiance",
+        "Pédagogie financière",
+        "Écoute",
+        "Discrétion"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — vieillissement population crée demande",
+        "croissance_emplois_mondiale_2023_2025": "+6%",
+        "rang_wef_jobs_of_the_future": 50,
+        "menace_automatisation": "Faible — relation conseil patrimoniale très personnelle",
+        "score_tendance": 68
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — classe moyenne en expansion",
+        "croissance_locale_2023_2025": "+22%",
+        "postes_actifs_ci_2024": "~200 postes formels + marché libéral",
+        "gap_offre_demande": "Profil très rare en CI — forte demande HNWI",
+        "recruteurs_cles": [
+          "Banques privées (Société Générale, BNP Paribas CI)",
+          "BRVM SGI",
+          "Family offices CI",
+          "Compagnies assurance vie"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "conseiller_junior": "400 000 – 700 000",
+        "confirme_3_5ans": "800 000 – 1 500 000",
+        "senior_liberal": "2M – 8M+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "80%",
+        "delai_1er_emploi_mois": 5,
+        "evolution_salaire_5ans": "+65%"
+      },
+      "certifications_cles": [
+        "CFA (Chartered Financial Analyst)",
+        "CGWM (Certified Global Wealth Manager)",
+        "Certification AMF (France)"
+      ],
+      "alertes_marche": [
+        "💰 Croissance HNWI africains +20%/an — besoin conseil patrimonial en expansion",
+        "📊 Immobilier + BRVM + assurance vie = triplette produits patrimoniaux CI",
+        "₿ Crypto et actifs numériques = nouvelle classe d'actifs à maîtriser"
+      ]
+    },
+    {
+      "id": "C034",
+      "metier": "Vétérinaire",
+      "secteur": "Santé & Médecine",
+      "description": "Diagnostique et traite les maladies des animaux domestiques, d'élevage ou sauvages. Peut se spécialiser en chirurgie, dermatologie, reproduction ou santé publique vétérinaire (inspection des denrées alimentaires).",
+      "competences_requises": [
+        "Médecine et chirurgie animale",
+        "Pharmacologie vétérinaire",
+        "Diagnostic clinique et imagerie",
+        "Médecine préventive et vaccination",
+        "Gestion d'une clientèle",
+        "Santé publique vétérinaire",
+        "Communication avec les propriétaires",
+        "Épidémiologie animale"
+      ],
+      "niveau_etudes": "Bac+6 (Doctorat vétérinaire)",
+      "formations_recommandees": [
+        "Écoles Nationales Vétérinaires (ENV d'Alfort, Maisons-Alfort, Lyon, Nantes, Toulouse)",
+        "Spécialisations post-vétérinaires",
+        "Diplômes Européens de Spécialité (EBVS)"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "Cabinet vétérinaire",
+        "Élevage / Agriculture",
+        "Industrie pharmaceutique",
+        "Laboratoire",
+        "Inspection alimentaire"
+      ],
+      "taux_emploi": 95,
+      "evolution_carriere": [
+        "Vétérinaire spécialiste",
+        "Directeur de clinique",
+        "Expert en santé animale",
+        "Chercheur"
+      ],
+      "soft_skills": [
+        "Amour des animaux",
+        "Précision manuelle",
+        "Gestion du stress",
+        "Communication"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "En forte demande",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte demande — bien-être animal en hausse",
+        "croissance_emplois_mondiale_2023_2025": "+14%",
+        "rang_wef_jobs_of_the_future": 24,
+        "menace_automatisation": "Très faible — soins vétérinaires non automatisables",
+        "score_tendance": 78
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Très émergent — forte pénurie",
+        "croissance_locale_2023_2025": "+30%",
+        "postes_actifs_ci_2024": "~250 vétérinaires actifs CI",
+        "gap_offre_demande": "1 vétérinaire/100 000 hab. (norme: 1/5 000)",
+        "recruteurs_cles": [
+          "MIRAH (Ministère Ressources Animales CI)",
+          "Cliniques vétérinaires privées",
+          "Élevages industriels (aviculture)",
+          "FAO/OIE missions terrain"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "300 000 – 500 000",
+        "confirme_praticien": "600 000 – 1 200 000",
+        "specialiste_liberal": "1 500 000 – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "94%",
+        "delai_1er_emploi_mois": 2,
+        "evolution_salaire_5ans": "+55%"
+      },
+      "certifications_cles": [
+        "Diplôme vétérinaire UFHB CI",
+        "WAAVP (West African Animal Veterinary Practitioners)",
+        "Certification HACCP vétérinaire aliments"
+      ],
+      "alertes_marche": [
+        "🐄 Élevage avicole CI en explosion = vétérinaires de production très demandés",
+        "🐾 Cliniques animaux compagnie = marché naissant classe moyenne Abidjan",
+        "🌍 FAO/UNICEF missions terrain = revenus USD + expérience internationale"
+      ]
+    },
+    {
+      "id": "C035",
+      "metier": "Pilote de Ligne",
+      "secteur": "Transport & Logistique",
+      "description": "Commande un aéronef commercial pour transporter des passagers ou du fret en toute sécurité. Effectue les vérifications pré-vol, pilote l'appareil et gère les situations d'urgence.",
+      "competences_requises": [
+        "Pilotage d'aéronef (VFR, IFR)",
+        "Météorologie aéronautique",
+        "Navigation aérienne",
+        "Systèmes avioniques",
+        "CRM (Crew Resource Management)",
+        "Réglementation OACI / EASA",
+        "Anglais aéronautique (ICAO niveau 6)",
+        "Gestion de la fatigue et du stress"
+      ],
+      "niveau_etudes": "Bac + Formation spécifique ATPL (150 heures minimum de vol)",
+      "formations_recommandees": [
+        "École Nationale de l'Aviation Civile (ENAC)",
+        "Formation ATPL (Airline Transport Pilot Licence) — 18 à 36 mois",
+        "Type Rating sur appareil commercial (Airbus A320, Boeing 737)",
+        "Formation CRM et sécurité"
+      ],
+      "popularite": 82,
+      "debouches": [
+        "Compagnie aérienne nationale",
+        "Compagnie low-cost",
+        "Fret aérien",
+        "Aviation d'affaires"
+      ],
+      "taux_emploi": 88,
+      "evolution_carriere": [
+        "Commandant de bord",
+        "Instructeur de vol",
+        "Directeur des opérations de vol",
+        "Examinateur EASA"
+      ],
+      "soft_skills": [
+        "Sang-froid",
+        "Rigueur procédurale",
+        "Travail en équipe",
+        "Leadership calme"
+      ],
+      "type_travail": "Présentiel / Décalages horaires",
+      "tendance": "En reprise (post-COVID) avec forte pénurie de pilotes",
+      "tendance_globale_detail": {
+        "statut": "📈 En reprise forte — pénurie mondiale",
+        "croissance_emplois_mondiale_2023_2025": "+22%",
+        "rang_wef_jobs_of_the_future": 20,
+        "menace_automatisation": "Très faible — vol commercial nécessite humain pour décennies",
+        "score_tendance": 82
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌍 Boom — aviation africaine en forte croissance",
+        "croissance_locale_2023_2025": "+35%",
+        "postes_actifs_ci_2024": "~400 pilotes actifs CI (Air Côte d'Ivoire + autres)",
+        "gap_offre_demande": "IATA prévoit manque 50 000 pilotes Afrique 2030",
+        "recruteurs_cles": [
+          "Air Côte d'Ivoire",
+          "Ethiopian Airlines",
+          "Air Sénégal",
+          "Kenya Airways",
+          "Compagnies charter CI"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "first_officer_junior": "800 000 – 1 500 000",
+        "commandant_bord": "2M – 6M",
+        "commandant_senior_international": "8M – 20M+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "88%",
+        "delai_1er_emploi_mois": 3,
+        "evolution_salaire_5ans": "+75%"
+      },
+      "certifications_cles": [
+        "CPL/ATPL (Commercial/Airline Transport Pilot License)",
+        "Qualification sur type avion",
+        "Licence ANAC CI"
+      ],
+      "alertes_marche": [
+        "✈️ IATA : Africa = marché aviation à croissance la plus rapide mondiale",
+        "💰 Formation pilote = investissement 40-80M FCFA mais ROI parmi les meilleurs",
+        "🌍 Pilotes africains ATPL = très demandés compagnies africaines en expansion"
+      ]
+    },
+    {
+      "id": "C036",
+      "metier": "Plombier / Technicien CVC",
+      "secteur": "Artisanat & Métiers Manuels",
+      "description": "Installe et répare les réseaux de plomberie (eau potable, assainissement), les systèmes de chauffage, de ventilation et de climatisation (CVC) dans les bâtiments résidentiels et tertiaires.",
+      "competences_requises": [
+        "Lecture de plans techniques",
+        "Tuyauterie (cuivre, PER, acier)",
+        "Systèmes de chauffage (chaudière, pompe à chaleur, plancher chauffant)",
+        "Climatisation et ventilation (VMC)",
+        "Plomberie sanitaire",
+        "Normes NF et DTU",
+        "Brasage et soudure",
+        "Maintenance préventive"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Monteur en installations thermiques",
+        "Bac Pro Équipements et installations électriques",
+        "BTS Fluides Énergie Domotique",
+        "Certifications Qualibat, RGE (Reconnu Garant Environnement)"
+      ],
+      "popularite": 78,
+      "debouches": [
+        "Artisan indépendant",
+        "Entreprise du BTP",
+        "Maintenance industrielle",
+        "Collectivités"
+      ],
+      "taux_emploi": 95,
+      "evolution_carriere": [
+        "Chef d'équipe",
+        "Artisan indépendant",
+        "Conducteur de travaux CVC",
+        "Technicien maintenance"
+      ],
+      "soft_skills": [
+        "Sens pratique",
+        "Rigueur",
+        "Autonomie",
+        "Sens du service"
+      ],
+      "type_travail": "Terrain",
+      "tendance": "En forte demande (rénovation énergétique)",
+      "tendance_globale_detail": {
+        "statut": "🔥 Forte demande — rénovation et EnR",
+        "croissance_emplois_mondiale_2023_2025": "+16%",
+        "rang_wef_jobs_of_the_future": 14,
+        "menace_automatisation": "Très faible — travail terrain non automatisable",
+        "score_tendance": 84
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie structurelle",
+        "croissance_locale_2023_2025": "+30%",
+        "postes_actifs_ci_2024": "~1 500 postes non pourvus",
+        "gap_offre_demande": "Plombiers qualifiés très rares face au boom construction",
+        "recruteurs_cles": [
+          "Entreprises BTP",
+          "Promoteurs immobiliers",
+          "Hôtels 4-5 étoiles",
+          "Artisans indépendants"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "apprenti": "80 000 – 150 000",
+        "plombier_qualifie": "250 000 – 500 000",
+        "chef_equipe_cvc": "500 000 – 1M",
+        "artisan_independant": "1M – 3M+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "95%",
+        "delai_1er_emploi_mois": 1,
+        "taux_independant": "70%",
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "CAP Plombier / CVC (ou équivalent CI)",
+        "Certification froid et climatisation",
+        "Qualification RGE (EnR — France reconnu)"
+      ],
+      "alertes_marche": [
+        "❄️ Climatisation = marché boom avec réchauffement climatique CI",
+        "☀️ Chauffe-eau solaire thermique = niche en explosion",
+        "🏗️ Boom construction CI = 15 ans de travail garanti minimum"
+      ]
+    },
+    {
+      "id": "C037",
+      "metier": "Maçon / Chef de Chantier",
+      "secteur": "Construction & Architecture",
+      "description": "Construit les structures porteuses d'un bâtiment (fondations, murs, dalles, chapes). Le chef de chantier coordonne les différents corps d'état et veille au respect des délais, du budget et des normes de sécurité.",
+      "competences_requises": [
+        "Maçonnerie traditionnelle et béton armé",
+        "Lecture de plans",
+        "Coffrage et ferraillage",
+        "Enduits et ravalement",
+        "Sécurité chantier (PPSPS)",
+        "Gestion d'équipe",
+        "Planification des travaux",
+        "Relation sous-traitants"
+      ],
+      "niveau_etudes": "CAP à Bac+2",
+      "formations_recommandees": [
+        "CAP Maçon",
+        "Bac Pro Technicien du Bâtiment",
+        "BTS Bâtiment",
+        "BP Maçon"
+      ],
+      "popularite": 74,
+      "debouches": [
+        "Entreprise de BTP",
+        "Artisan indépendant",
+        "Maîtrise d'œuvre"
+      ],
+      "taux_emploi": 94,
+      "evolution_carriere": [
+        "Chef d'équipe",
+        "Chef de chantier",
+        "Conducteur de travaux",
+        "Directeur de travaux"
+      ],
+      "soft_skills": [
+        "Rigueur",
+        "Leadership",
+        "Sens des responsabilités",
+        "Résistance physique"
+      ],
+      "type_travail": "Terrain",
+      "tendance": "Stable avec pénurie de main-d'œuvre qualifiée",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — pénurie de profils qualifiés",
+        "croissance_emplois_mondiale_2023_2025": "+5%",
+        "rang_wef_jobs_of_the_future": 55,
+        "menace_automatisation": "Très faible — construction physique non automatisable",
+        "score_tendance": 70
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte demande — boom construction",
+        "croissance_locale_2023_2025": "+28%",
+        "postes_actifs_ci_2024": "~5 000 postes maçons + 1 000 chefs chantier",
+        "gap_offre_demande": "Chefs de chantier qualifiés très rares",
+        "recruteurs_cles": [
+          "Entreprises BTP (Soroubat, SNEDAI, SAE)",
+          "Groupes internationaux (Bouygues, Eiffage CI)",
+          "Promoteurs immobiliers"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "manœuvre": "80 000 – 150 000",
+        "macon_qualifie": "200 000 – 400 000",
+        "chef_chantier": "500 000 – 1 200 000",
+        "conducteur_travaux": "1M – 3M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "94%",
+        "delai_1er_emploi_mois": 1,
+        "evolution_salaire_5ans": "+45%"
+      },
+      "certifications_cles": [
+        "CAP Maçonnerie",
+        "Certificat Conducteur de Travaux CI",
+        "Sécurité chantier (OPPBTP)"
+      ],
+      "alertes_marche": [
+        "🏗️ PND CI : 50 000 logements/an = énorme besoin structurel",
+        "📐 Chef chantier avec AutoCAD = +30% salaire vs sans compétence digitale",
+        "🌍 CEDEAO : maçons CI très demandés au Mali, Burkina, Guinée"
+      ]
+    },
+    {
+      "id": "C038",
+      "metier": "Diététicien-Nutritionniste",
+      "secteur": "Santé & Bien-être",
+      "description": "Évalue les besoins nutritionnels des patients et établit des programmes alimentaires adaptés à leur état de santé, leurs objectifs et leurs préférences. Intervient en prévention, traitement et éducation alimentaire.",
+      "competences_requises": [
+        "Nutrition et diététique clinique",
+        "Physiologie digestive",
+        "Pathologies nutritionnelles (obésité, diabète, TCA)",
+        "Bilan nutritionnel et anamnèse alimentaire",
+        "Éducation thérapeutique du patient",
+        "Connaissance des réglementations alimentaires",
+        "Communication motivationnelle",
+        "Outils de suivi nutritionnel"
+      ],
+      "niveau_etudes": "Bac+3 (BTS Diététique) à Bac+5",
+      "formations_recommandees": [
+        "BTS Diététique",
+        "Licence Sciences de l'Alimentation et de la Nutrition",
+        "Master Nutrition et Santé",
+        "DU Nutrition Clinique"
+      ],
+      "popularite": 76,
+      "debouches": [
+        "Cabinet libéral",
+        "Hôpital",
+        "Maison de retraite",
+        "Sport",
+        "Industrie agroalimentaire"
+      ],
+      "taux_emploi": 90,
+      "evolution_carriere": [
+        "Diététicien expert",
+        "Responsable nutrition industrie",
+        "Formateur",
+        "Chercheur"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Pédagogie",
+        "Rigueur",
+        "Écoute active"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "En croissance",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance — nutrition santé en boom",
+        "croissance_emplois_mondiale_2023_2025": "+16%",
+        "rang_wef_jobs_of_the_future": 20,
+        "menace_automatisation": "Faible — conseil nutritionnel personnalisé reste humain",
+        "score_tendance": 78
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — conscience santé en hausse",
+        "croissance_locale_2023_2025": "+40%",
+        "postes_actifs_ci_2024": "~200 diéteticiens actifs CI",
+        "gap_offre_demande": "1 diété/500 000 hab. (extrêmement rare)",
+        "recruteurs_cles": [
+          "Hôpitaux et cliniques",
+          "Industries alimentaires (Nestlé CI)",
+          "Centres fitness premium",
+          "En libéral (majorité)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_hopital": "200 000 – 400 000",
+        "confirme": "450 000 – 900 000",
+        "liberal_expert": "1M – 3M",
+        "conseil_entreprise": "800 000 – 2M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "85%",
+        "delai_1er_emploi_mois": 4,
+        "taux_liberal_possible": "80%",
+        "evolution_salaire_5ans": "+70%"
+      },
+      "certifications_cles": [
+        "BTS Diétetique (ou équivalent CI)",
+        "DUT Génie Biologique option Nutrition",
+        "Certification Nutrition Sportive ISSN"
+      ],
+      "alertes_marche": [
+        "📱 Coaching nutrition en ligne = marché africain vierge et très demandé",
+        "💪 Nutrition sportive = niche premium clubs fitness Abidjan en explosion",
+        "🌿 Nutrition végétale et alimentation africaine durable = tendance montante"
+      ]
+    },
+    {
+      "id": "C039",
+      "metier": "Conseiller Immobilier / Agent",
+      "secteur": "Immobilier",
+      "description": "Accompagne les vendeurs et les acheteurs dans leurs transactions immobilières : estimation des biens, prospection, organisation des visites, négociation et suivi des dossiers jusqu'à la signature.",
+      "competences_requises": [
+        "Connaissance du marché immobilier local",
+        "Évaluation de biens immobiliers",
+        "Techniques de vente et négociation",
+        "Droit immobilier (bail, copropriété, urbanisme)",
+        "Outils CRM immobilier (Apimo, Périclès)",
+        "Marketing digital et réseaux sociaux",
+        "Financement immobilier notions",
+        "Photographie immobilière"
+      ],
+      "niveau_etudes": "Bac à Bac+3",
+      "formations_recommandees": [
+        "BTS Professions Immobilières",
+        "Licence Pro Immobilier",
+        "Carte professionnelle T (transaction) — loi Hoguet",
+        "Formation continue obligatoire (loi ALUR — 14h/an)"
+      ],
+      "popularite": 78,
+      "debouches": [
+        "Agence immobilière",
+        "Réseau mandataires",
+        "Promoteur immobilier",
+        "Indépendant"
+      ],
+      "taux_emploi": 80,
+      "evolution_carriere": [
+        "Directeur d'agence",
+        "Négociateur senior",
+        "Promoteur",
+        "Gestionnaire de patrimoine"
+      ],
+      "soft_skills": [
+        "Persévérance",
+        "Communication",
+        "Sens du service",
+        "Éthique"
+      ],
+      "type_travail": "Terrain / Hybride",
+      "tendance": "Stable (sensible aux cycles immobiliers)",
+      "tendance_globale_detail": {
+        "statut": "📊 Sensible aux cycles — stable globalement",
+        "croissance_emplois_mondiale_2023_2025": "+4%",
+        "rang_wef_jobs_of_the_future": 58,
+        "menace_automatisation": "Faible — relation client immobilière très humaine",
+        "score_tendance": 62
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — boom immobilier CI",
+        "croissance_locale_2023_2025": "+25%",
+        "postes_actifs_ci_2024": "~1 000 agents actifs CI (dont majorité indépendants)",
+        "gap_offre_demande": "Agents formés aux techniques modernes rares",
+        "recruteurs_cles": [
+          "Agences immobilières (Maisons d'Afrique, Elysis)",
+          "Promoteurs",
+          "Banques (conseil financement)",
+          "En libéral"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "agent_debutant": "Commissions uniquement — 0 à 200 000",
+        "confirme": "400 000 – 1 500 000 (commissions)",
+        "directeur_agence": "1M – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "70%",
+        "delai_1er_emploi_mois": 4,
+        "taux_independant": "75%",
+        "evolution_salaire_5ans": "+50% pour bons profils"
+      },
+      "certifications_cles": [
+        "Carte Professionnelle Immobilier CI (MICI)",
+        "Certification FNAIM (France, transposable)",
+        "Formation gestion locative"
+      ],
+      "alertes_marche": [
+        "🏠 Déficit 300k logements CI = 20 ans d'activité garantie",
+        "📱 PropTech CI (Lamudi CI, Expat-Dakar) = platforms à maîtriser",
+        "💰 Commissions sur vente luxe Cocody/Riviera = 3-10M FCFA/transaction"
+      ]
+    },
+    {
+      "id": "C040",
+      "metier": "Chef de Projet / Project Manager",
+      "secteur": "Management & Conseil",
+      "description": "Planifie, coordonne et pilote des projets en gérant les ressources humaines, budgétaires et temporelles. Assure la liaison entre les équipes opérationnelles et la direction pour garantir la livraison dans les délais et objectifs.",
+      "competences_requises": [
+        "Gestion de projet (PMI, Prince2, Agile)",
+        "Planification (MS Project, Monday, Jira)",
+        "Gestion budgétaire",
+        "Management d'équipes pluridisciplinaires",
+        "Gestion des risques",
+        "Communication stakeholders",
+        "Rédaction de livrables (cahier des charges, PV)",
+        "Reporting et tableaux de bord"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence / Master Gestion de Projet",
+        "École d'ingénieur ou de commerce",
+        "PMP (Project Management Professional)",
+        "Prince2, CAPM, Agile certifications"
+      ],
+      "popularite": 85,
+      "debouches": [
+        "ESN",
+        "Grande entreprise",
+        "Industrie",
+        "BTP",
+        "IT",
+        "Événementiel"
+      ],
+      "taux_emploi": 93,
+      "evolution_carriere": [
+        "Senior PM",
+        "Programme Manager",
+        "PMO",
+        "Directeur des opérations",
+        "DG"
+      ],
+      "soft_skills": [
+        "Organisation",
+        "Leadership",
+        "Communication",
+        "Gestion du stress"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "Stable en forte demande",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — forte demande tous secteurs",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 28,
+        "menace_automatisation": "Faible — coordination et leadership restent humains",
+        "score_tendance": 76
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — projets structurants CI",
+        "croissance_locale_2023_2025": "+30%",
+        "postes_actifs_ci_2024": "~1 500",
+        "gap_offre_demande": "Chefs de projet certifiés très rares en CI",
+        "recruteurs_cles": [
+          "BNETD, Ageroute",
+          "Grands groupes industriels",
+          "Banques et institutions",
+          "Cabinets conseil (Accenture CI, Deloitte)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "350 000 – 600 000",
+        "confirme_3_5ans": "700 000 – 1 400 000",
+        "senior_directeur": "1 500 000 – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "90%",
+        "delai_1er_emploi_mois": 3,
+        "evolution_salaire_5ans": "+55%"
+      },
+      "certifications_cles": [
+        "PMP (Project Management Professional) — gold standard",
+        "PRINCE2",
+        "Agile/Scrum Master (PSM)"
+      ],
+      "alertes_marche": [
+        "🏆 PMP = certification la plus valorisée CI — +30% salaire immédiat",
+        "🤖 IA project management (Monday AI, Asana IA) = compétence différenciante",
+        "🌍 PND CI investissements = centaines de projets nécessitant des PM certifiés"
+      ]
+    },
+    {
+      "id": "C041",
+      "metier": "Sage-Femme (Maïeuticien)",
+      "secteur": "Santé & Médecine",
+      "description": "Assure le suivi gynécologique et obstétrical des femmes : consultations prénatales, accouchements, suivi post-natal, contraception, et gynécologie préventive. Profession médicale à part entière.",
+      "competences_requises": [
+        "Obstétrique et monitoring fœtal",
+        "Gynécologie préventive",
+        "Accouchements eutociques et dystociques",
+        "Allaitement et néonatologie de base",
+        "Prescriptions médicales autorisées",
+        "Urgences obstétricales",
+        "Accompagnement psychologique périnatal",
+        "Éducation à la santé"
+      ],
+      "niveau_etudes": "Bac+5 (Diplôme d'État de Sage-Femme)",
+      "formations_recommandees": [
+        "PASS + École de Maïeutique (5 ans)",
+        "Spécialisations : sage-femme libérale, PMI, HAD",
+        "DU Lactation, échographie obstétricale"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "Maternité (hôpital)",
+        "Cabinet libéral",
+        "PMI",
+        "HAD (Hospitalisation à Domicile)",
+        "Réseau périnatal"
+      ],
+      "taux_emploi": 99,
+      "evolution_carriere": [
+        "Sage-femme coordinatrice",
+        "Cadre de santé",
+        "Enseignante en école de maïeutique",
+        "Directrice"
+      ],
+      "soft_skills": [
+        "Empathie",
+        "Réactivité",
+        "Douceur",
+        "Technicité"
+      ],
+      "type_travail": "Présentiel / Gardes",
+      "tendance": "En forte demande",
+      "tendance_globale_detail": {
+        "statut": "🔥 Pénurie mondiale critique",
+        "croissance_emplois_mondiale_2023_2025": "+18%",
+        "rang_wef_jobs_of_the_future": 9,
+        "menace_automatisation": "Très faible — accouchement non automatisable",
+        "score_tendance": 88
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔥 Pénurie critique — mortalité maternelle élevée",
+        "croissance_locale_2023_2025": "+25%",
+        "postes_actifs_ci_2024": "~1 800 sages-femmes actives CI",
+        "gap_offre_demande": "CI : 1 sage-femme/5 000 femmes en âge de procréer",
+        "recruteurs_cles": [
+          "CHU et maternités publiques",
+          "Cliniques maternité privées",
+          "UNFPA / OMS missions",
+          "En libéral (cabinet ou maison de naissance)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_public": "250 000 – 450 000",
+        "confirme_prive": "500 000 – 900 000",
+        "specialiste_perinat": "900 000 – 2M",
+        "diaspora_france_eur": "2 500 – 4 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "99%",
+        "delai_1er_emploi_mois": 0.3,
+        "evolution_salaire_5ans": "+45%"
+      },
+      "certifications_cles": [
+        "DEI Sage-femme CI (via INFAS)",
+        "Spécialisation néonatologie",
+        "Équivalence Europe (Belgique/France)"
+      ],
+      "alertes_marche": [
+        "🌍 OMS et UNFPA financent des programmes sages-femmes en Afrique = emplois OI",
+        "👶 Maison de naissance privée = modèle libéral très lucratif Abidjan",
+        "✈️ France, Belgique, Canada recrutent massivement sages-femmes africaines"
+      ]
+    },
+    {
+      "id": "C042",
+      "metier": "Biologiste Médical",
+      "secteur": "Santé & Médecine",
+      "description": "Dirige ou travaille dans un laboratoire d'analyses médicales. Supervise les analyses biologiques (hématologie, biochimie, microbiologie, génétique) et contribue au diagnostic médical en collaboration avec les cliniciens.",
+      "competences_requises": [
+        "Biologie médicale (hématologie, biochimie, bactériologie)",
+        "Immunologie clinique",
+        "Génétique moléculaire",
+        "Management de laboratoire",
+        "Accréditation COFRAC (ISO 15189)",
+        "Systèmes d'information de laboratoire (SIL)",
+        "Recherche clinique",
+        "Communication médicale"
+      ],
+      "niveau_etudes": "Bac+11 (DES Biologie Médicale — pharmacien ou médecin spécialisé)",
+      "formations_recommandees": [
+        "Médecine ou Pharmacie puis DES Biologie Médicale",
+        "Post-internat : DESC, master recherche",
+        "Accréditations et formations continues COFRAC"
+      ],
+      "popularite": 75,
+      "debouches": [
+        "Laboratoire de ville",
+        "CHU / Hôpital",
+        "Laboratoire industriel",
+        "Recherche"
+      ],
+      "taux_emploi": 96,
+      "evolution_carriere": [
+        "Biologiste responsable",
+        "Directeur de laboratoire",
+        "Chercheur",
+        "Expert COFRAC"
+      ],
+      "soft_skills": [
+        "Rigueur scientifique",
+        "Management",
+        "Communication médicale",
+        "Prise de décision"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — laboratoire médical en evolution",
+        "croissance_emplois_mondiale_2023_2025": "+9%",
+        "rang_wef_jobs_of_the_future": 35,
+        "menace_automatisation": "Modérée — automates font analyses, interprétation reste humaine",
+        "score_tendance": 73
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 Forte demande — infrastructure labo faible",
+        "croissance_locale_2023_2025": "+30%",
+        "postes_actifs_ci_2024": "~400 biologistes actifs",
+        "gap_offre_demande": "Labo clinique sous-développé en CI",
+        "recruteurs_cles": [
+          "Laboratoires d'analyses médicales",
+          "CHU services biologie",
+          "Instituts de recherche (PASTEUR CI)",
+          "Industrie pharmaceutique"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_labo": "300 000 – 550 000",
+        "biologiste_confirme": "700 000 – 1 400 000",
+        "directeur_labo": "1 500 000 – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "92%",
+        "delai_1er_emploi_mois": 2,
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "Doctorat en Sciences Biologiques",
+        "Ordre des Pharmaciens (biologistes médicaux CI)",
+        "Certification ISO 15189 (qualité labo)"
+      ],
+      "alertes_marche": [
+        "🔬 Institut Pasteur CI = recruteur international majeur pour biologistes",
+        "💊 Biologie moléculaire (PCR, génomique) = compétence premium très demandée",
+        "🌍 Biologie médicale + épidémiologie = profil très recherché OMS/CDC Africa"
+      ]
+    },
+    {
+      "id": "C043",
+      "metier": "Traducteur / Interprète",
+      "secteur": "Langues & International",
+      "description": "Traduit des textes ou interprète des discours d'une langue vers une autre en préservant le sens, le style et les nuances culturelles. Peut se spécialiser en traduction juridique, médicale, littéraire ou technique.",
+      "competences_requises": [
+        "Maîtrise parfaite de 2 langues minimum (dont le français)",
+        "Langue source et cible",
+        "Outils TAO (SDL Trados, MemoQ, DeepL Pro)",
+        "Culture et droit de la langue cible",
+        "Spécialisation sectorielle (droit, médical, technique)",
+        "Terminologie et glossaires",
+        "Interprétation consécutive / simultanée (pour les interprètes)",
+        "Rapidité et précision"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence LEA (Langues Étrangères Appliquées)",
+        "Master Traduction Spécialisée / Interprétariat",
+        "École d'interprétariat (ESIT, ISTI)",
+        "Certifications EN 17100 (traducteur professionnel)"
+      ],
+      "popularite": 70,
+      "debouches": [
+        "Freelance",
+        "Cabinet de traduction",
+        "Organisations internationales (ONU, UE)",
+        "Entreprise multinationale"
+      ],
+      "taux_emploi": 80,
+      "evolution_carriere": [
+        "Traducteur senior",
+        "Chef de projet traduction",
+        "Responsable communication internationale",
+        "Enseignant en langues"
+      ],
+      "soft_skills": [
+        "Précision",
+        "Sens linguistique",
+        "Curiosité culturelle",
+        "Discrétion"
+      ],
+      "type_travail": "Télétravail fréquent",
+      "tendance": "En transformation (IA de traduction comme défi)",
+      "tendance_globale_detail": {
+        "statut": "⚠️ Sous pression — IA traduction en forte progression",
+        "croissance_emplois_mondiale_2023_2025": "-8%",
+        "rang_wef_jobs_of_the_future": 80,
+        "menace_automatisation": "Haute — DeepL, GPT-4 traduit très bien les textes standards",
+        "score_tendance": 45
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🔄 En mutation — interprétation résiste mieux",
+        "croissance_locale_2023_2025": "+5%",
+        "postes_actifs_ci_2024": "~300 traducteurs actifs",
+        "gap_offre_demande": "Interprètes de conférence UEMOA/CEDEAO toujours demandés",
+        "recruteurs_cles": [
+          "Institutions internationales (CEDEAO, UA, BCEAO)",
+          "ONU et agences",
+          "Entreprises multinationales",
+          "Cabinets juridiques (traduction contrats)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "traducteur_debutant": "150 000 – 300 000",
+        "traducteur_confirme": "400 000 – 800 000",
+        "interprete_conference": "1M – 3M+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "62%",
+        "delai_1er_emploi_mois": 8,
+        "taux_freelance_viable": "60%",
+        "evolution_salaire_5ans": "-5% (pression IA)"
+      },
+      "certifications_cles": [
+        "Master TEI ou ESIT (Paris)",
+        "Certification NAATI (Australie)",
+        "DI (Diplôme d'Interprète de Conférence)"
+      ],
+      "alertes_marche": [
+        "⚠️ Traduction généraliste = secteur en déclin — se spécialiser ou se reconvertir",
+        "🎤 Interprétation de conférence simultanée = niche résistante à l'IA",
+        "🔤 Langues africaines (Dioula, Haoussa, Swahili) + Anglais = combo unique et demandé"
+      ]
+    },
+    {
+      "id": "C044",
+      "metier": "Ingénieur Agroalimentaire",
+      "secteur": "Industrie & Ingénierie",
+      "description": "Supervise la fabrication industrielle des produits alimentaires : formulation de recettes, contrôle qualité, hygiène, réglementation alimentaire et innovation produit pour les entreprises agroalimentaires.",
+      "competences_requises": [
+        "Sciences alimentaires (chimie, biochimie, microbiologie)",
+        "HACCP et sécurité alimentaire (ISO 22000)",
+        "Génie des procédés industriels",
+        "Réglementation CE et DGCCRF",
+        "R&D et innovation produit",
+        "Management de la qualité (ISO 9001)",
+        "Développement durable en industrie alimentaire",
+        "Marketing produit alimentaire"
+      ],
+      "niveau_etudes": "Bac+5 (École d'ingénieur, Master Agroalimentaire)",
+      "formations_recommandees": [
+        "École d'ingénieur (ENSIA, ISARA, Agrocampus Ouest)",
+        "Master Industries Alimentaires",
+        "BUT Génie Biologique option Agroalimentaire"
+      ],
+      "popularite": 75,
+      "debouches": [
+        "Industries agroalimentaires (Nestlé, Danone, Lactalis)",
+        "Laboratoires",
+        "Grande distribution",
+        "Conseil"
+      ],
+      "taux_emploi": 92,
+      "evolution_carriere": [
+        "Responsable qualité",
+        "Directeur R&D",
+        "Directeur industriel",
+        "Consultant food"
+      ],
+      "soft_skills": [
+        "Rigueur",
+        "Créativité alimentaire",
+        "Management",
+        "Organisation"
+      ],
+      "type_travail": "Présentiel / Usine",
+      "tendance": "Stable avec essor du bio et du vegetal food",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — essor alimentation durable",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 38,
+        "menace_automatisation": "Faible — R&D alimentaire nécessite expertise humaine",
+        "score_tendance": 70
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — agroalimentaire CI en développement",
+        "croissance_locale_2023_2025": "+25%",
+        "postes_actifs_ci_2024": "~500",
+        "gap_offre_demande": "Ingénieurs agroalimentaires formés insuffisants",
+        "recruteurs_cles": [
+          "Nestlé CI",
+          "Unilever CI",
+          "SUCAF",
+          "SDNCI (Société Développement Nutrition)",
+          "MIRAH"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "350 000 – 600 000",
+        "confirme_3_5ans": "700 000 – 1 400 000",
+        "directeur_rd": "1 500 000 – 4M"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "88%",
+        "delai_1er_emploi_mois": 3,
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "HACCP (obligatoire)",
+        "BRC/IFS Food Safety",
+        "Certification ISO 22000"
+      ],
+      "alertes_marche": [
+        "🌾 Transformation produits locaux (cacao, anacarde, karité) = niche stratégique CI",
+        "🌿 Food Tech africaine (substituts protéines, insectes) = secteur émergent financé",
+        "📦 Conditionnement et packaging durables = compétence différenciante"
+      ]
+    },
+    {
+      "id": "C045",
+      "metier": "Ingénieur en Intelligence Artificielle",
+      "secteur": "Technologie & Numérique",
+      "description": "Conçoit et déploie des systèmes d'intelligence artificielle : modèles de deep learning, NLP, vision par ordinateur, agents autonomes. Il développe, entraîne et met en production des modèles IA à grande échelle.",
+      "competences_requises": [
+        "Deep Learning (TensorFlow, PyTorch)",
+        "NLP (transformers, LLM fine-tuning)",
+        "Vision par ordinateur (CNN, YOLO)",
+        "Python expert",
+        "MLOps et déploiement de modèles",
+        "Cloud AI (AWS SageMaker, Vertex AI)",
+        "Mathématiques avancées (algèbre linéaire, probabilités)",
+        "Prompt engineering et LLMs"
+      ],
+      "niveau_etudes": "Bac+5 à Doctorat",
+      "formations_recommandees": [
+        "Master IA / Machine Learning",
+        "École d'ingénieur spécialité IA",
+        "Doctorat en IA (CIFRE ou académique)",
+        "Certifications DeepLearning.AI, fast.ai, Google Gemini"
+      ],
+      "popularite": 97,
+      "debouches": [
+        "BigTech (Google, Meta, OpenAI, Anthropic)",
+        "Startup IA",
+        "Recherche",
+        "Industrie",
+        "Finance"
+      ],
+      "taux_emploi": 99,
+      "evolution_carriere": [
+        "Senior AI Engineer",
+        "Research Scientist",
+        "Chief AI Officer",
+        "Cofondateur startup IA"
+      ],
+      "soft_skills": [
+        "Rigueur mathématique",
+        "Curiosité scientifique",
+        "Créativité",
+        "Esprit critique"
+      ],
+      "type_travail": "Hybride / Télétravail",
+      "tendance": "Explosion mondiale",
+      "tendance_globale_detail": {
+        "statut": "🚀 Explosion mondiale",
+        "croissance_emplois_mondiale_2023_2025": "+42%",
+        "rang_wef_jobs_of_the_future": 1,
+        "menace_automatisation": "Très faible — créateurs de l'automatisation",
+        "score_tendance": 98
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🚀 Marché quasi-vierge et explosif",
+        "croissance_locale_2023_2025": "+80%",
+        "postes_actifs_ci_2024": "~150 ingénieurs IA actifs CI",
+        "gap_offre_demande": "Demande 20x l'offre locale",
+        "recruteurs_cles": [
+          "Telcos (Orange AI Labs, MTN)",
+          "Banques digitales",
+          "Startups IA Africa",
+          "Multinationales (Google, Microsoft, IBM Africa)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "700 000 – 1 200 000",
+        "confirme_3_5ans": "1 500 000 – 3M",
+        "senior_5ans_plus": "3M – 8M",
+        "remote_international_usd": "5 000 – 15 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "99%",
+        "delai_1er_emploi_mois": 0.5,
+        "taux_remote": "78%",
+        "evolution_salaire_5ans": "+100%"
+      },
+      "certifications_cles": [
+        "Google Professional ML Engineer",
+        "AWS ML Specialty",
+        "DeepLearning.AI Deep Learning Specialization"
+      ],
+      "alertes_marche": [
+        "⚡ LLMs et Agents IA = spécialisation la plus recherchée en 2024-2025",
+        "🌍 Travail remote US/EU depuis CI = 10x salaire local possible",
+        "🏆 Kaggle Master africain = profil international recruté sans diplôme formel"
+      ]
+    },
+    {
+      "id": "C046",
+      "metier": "Acteur / Comédien",
+      "secteur": "Arts & Culture",
+      "description": "Interprète des personnages dans des productions théâtrales, cinématographiques, télévisuelles ou publicitaires. Développe ses personnages à travers des techniques de jeu et travaille en collaboration avec réalisateurs et metteurs en scène.",
+      "competences_requises": [
+        "Techniques de jeu (Stanislavski, Meisner, Cours Florent)",
+        "Analyse de texte et dramaturgie",
+        "Diction et expression vocale",
+        "Mouvement corporel et danse (bonus)",
+        "Improvisation",
+        "Préparation physique",
+        "Langues (anglais indispensable)",
+        "Marketing personnel (self-promotion)"
+      ],
+      "niveau_etudes": "Formation spécifique (conservatoire, cours privés)",
+      "formations_recommandees": [
+        "Conservatoire National Supérieur d'Art Dramatique (CNSAD)",
+        "Cours Florent, cours Simon, cours Cochet",
+        "École de la Comédie de Saint-Étienne",
+        "ESAD, ESCA"
+      ],
+      "popularite": 65,
+      "debouches": [
+        "Théâtre",
+        "Cinéma",
+        "Télévision",
+        "Doublage",
+        "Publicité"
+      ],
+      "taux_emploi": 45,
+      "evolution_carriere": [
+        "Acteur principal",
+        "Réalisateur",
+        "Metteur en scène",
+        "Professeur d'art dramatique"
+      ],
+      "soft_skills": [
+        "Expressivité",
+        "Résilience",
+        "Empathie",
+        "Adaptabilité",
+        "Audace"
+      ],
+      "type_travail": "Terrain / Intermittent",
+      "tendance": "Stable avec croissance des plateformes streaming",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — streaming booste l'audiovisuel",
+        "croissance_emplois_mondiale_2023_2025": "+10%",
+        "rang_wef_jobs_of_the_future": 52,
+        "menace_automatisation": "Faible pour l'acting — haute pour les doublages et figurants",
+        "score_tendance": 55
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — Nollywood CI effect",
+        "croissance_locale_2023_2025": "+40%",
+        "postes_actifs_ci_2024": "~500 comédiens actifs CI",
+        "gap_offre_demande": "Talent formé rare pour produits qualité",
+        "recruteurs_cles": [
+          "Productions cinéma CI (Faecoo Films)",
+          "Canal+ Afrique",
+          "Netflix Africa",
+          "Publicités et événements corporate"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "comédien_debutant": "Variable — 50k – 200k/projet",
+        "acteur_confirme": "200 000 – 1M/projet",
+        "star_notoire": "2M – 20M+/projet ou contrat"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_plein_temps": "25%",
+        "taux_complement_revenus": "75%",
+        "evolution_5ans": "+80% pour profils digitaux et YouTube"
+      },
+      "certifications_cles": [
+        "Cours Florent / École de théâtre reconnue",
+        "Formation improvisation",
+        "Media training"
+      ],
+      "alertes_marche": [
+        "🎬 Netflix Africa = marché en explosion — demande comédiens africains",
+        "📱 YouTube + TikTok acting = nouveau business model autonome",
+        "🎭 Théâtre d'entreprise = marché méconnu et très bien rémunéré CI"
+      ]
+    },
+    {
+      "id": "C047",
+      "metier": "Graphiste / Directeur Artistique",
+      "secteur": "Marketing & Communication",
+      "description": "Crée des visuels pour des supports de communication print et digital : logos, affiches, identités visuelles, packagings, supports web. Le DA supervise la direction créative d'un projet ou d'une marque.",
+      "competences_requises": [
+        "Suite Adobe (Illustrator, Photoshop, InDesign)",
+        "Identité visuelle et branding",
+        "Typographie",
+        "Mise en page et composition",
+        "Motion design (After Effects — bonus)",
+        "Figma (UX notions)",
+        "Impression et prépresse",
+        "Présentation créative client"
+      ],
+      "niveau_etudes": "Bac+2 à Bac+5",
+      "formations_recommandees": [
+        "BTS Design Graphique",
+        "Bachelor Design Graphique",
+        "DNSEP (Diplôme National Supérieur d'Expression Plastique)",
+        "Gobelins, ESAG, MJM Graphic Design"
+      ],
+      "popularite": 80,
+      "debouches": [
+        "Agence de communication",
+        "Studio créatif",
+        "Service communication d'entreprise",
+        "Freelance",
+        "Éditeur"
+      ],
+      "taux_emploi": 82,
+      "evolution_carriere": [
+        "Directeur artistique",
+        "Brand Designer",
+        "Directeur créatif",
+        "Entrepreneur créatif"
+      ],
+      "soft_skills": [
+        "Sens esthétique",
+        "Créativité",
+        "Rigueur",
+        "Sens du brief client"
+      ],
+      "type_travail": "Hybride / Télétravail possible",
+      "tendance": "Stable avec essor du digital",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — essor digital",
+        "croissance_emplois_mondiale_2023_2025": "+8%",
+        "rang_wef_jobs_of_the_future": 42,
+        "menace_automatisation": "Haute pour graphisme basique — faible pour direction artistique",
+        "score_tendance": 68
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — digitalisation des marques",
+        "croissance_locale_2023_2025": "+40%",
+        "postes_actifs_ci_2024": "~1 000 graphistes actifs",
+        "gap_offre_demande": "Graphistes Figma + motion design rares",
+        "recruteurs_cles": [
+          "Agences de communication",
+          "Marques FMCG",
+          "Médias",
+          "Startups (UI/UX focus)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "150 000 – 300 000",
+        "confirme_3_5ans": "350 000 – 700 000",
+        "directeur_artistique": "800 000 – 2M",
+        "freelance_international_usd": "1 000 – 4 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "78%",
+        "delai_1er_emploi_mois": 4,
+        "taux_freelance_viable": "70%",
+        "evolution_salaire_5ans": "+55%"
+      },
+      "certifications_cles": [
+        "Adobe Certified Professional",
+        "Figma Professional Certification",
+        "Motion Design Certificate (School of Motion)"
+      ],
+      "alertes_marche": [
+        "⚠️ IA génération images (Midjourney, DALL-E) = menace graphisme basique",
+        "🎬 Motion design = niche résistante à l'IA et très bien payée",
+        "📱 Brand identity pour startups africaines = niche en forte demande"
+      ]
+    },
+    {
+      "id": "C048",
+      "metier": "Opticien-Lunetier",
+      "secteur": "Santé & Bien-être",
+      "description": "Conçoit, réalise et adapte des équipements de correction visuelle (lunettes, lentilles) sur prescription médicale. Réalise également des examens de vue et conseille les clients sur le choix de leurs équipements.",
+      "competences_requises": [
+        "Optique géométrique et physiologique",
+        "Réfraction et examen de vue",
+        "Montage et ajustage de lunettes",
+        "Lentilles de contact",
+        "Logiciels de gestion d'opticien",
+        "Conseil client et vente",
+        "Réglementation santé visuelle",
+        "Connaissance des matériaux (verres, montures)"
+      ],
+      "niveau_etudes": "Bac+2 (BTS Opticien-Lunetier)",
+      "formations_recommandees": [
+        "BTS Opticien-Lunetier (en alternance possible)",
+        "Licence Pro Optique",
+        "Diplôme d'Orthoptiste (si spécialisation)"
+      ],
+      "popularite": 75,
+      "debouches": [
+        "Grande enseigne (Alain Afflelou, Krys, Optic 2000)",
+        "Indépendant",
+        "Hospitalier"
+      ],
+      "taux_emploi": 95,
+      "evolution_carriere": [
+        "Responsable de magasin",
+        "Directeur régional",
+        "Indépendant",
+        "Spécialiste lentilles"
+      ],
+      "soft_skills": [
+        "Précision",
+        "Sens du service client",
+        "Pédagogie",
+        "Conseil"
+      ],
+      "type_travail": "Présentiel",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — vieillissement population crée demande",
+        "croissance_emplois_mondiale_2023_2025": "+7%",
+        "rang_wef_jobs_of_the_future": 46,
+        "menace_automatisation": "Faible — optique médicale nécessite examen physique",
+        "score_tendance": 72
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En croissance — lunettes = marché ascendant",
+        "croissance_locale_2023_2025": "+28%",
+        "postes_actifs_ci_2024": "~300 opticiens actifs CI",
+        "gap_offre_demande": "Opticiens formés très rares hors Abidjan",
+        "recruteurs_cles": [
+          "Magasins optique (Optical Center CI, La Loupe)",
+          "Hôpitaux/cliniques ophtalmologie",
+          "Propre boutique (majorité)"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "opticien_salarie": "250 000 – 500 000",
+        "confirme_3_5ans": "500 000 – 1M",
+        "propre_boutique": "1M – 5M+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "92%",
+        "delai_1er_emploi_mois": 2,
+        "taux_propre_activite": "70%",
+        "evolution_salaire_5ans": "+50%"
+      },
+      "certifications_cles": [
+        "BTS Optique-Lunetterie (France — reconnu CI)",
+        "Inscription Ordre des Optiques CI"
+      ],
+      "alertes_marche": [
+        "📱 Télé-optométrie en développement CI",
+        "🏥 Partenariat ophtalmologiste + opticien = modèle très rentable",
+        "🌍 Villes secondaires CI quasi-vierges — fort potentiel d'implantation"
+      ]
+    },
+    {
+      "id": "C049",
+      "metier": "Sociologue / Chercheur en Sciences Sociales",
+      "secteur": "Éducation & Formation",
+      "description": "Étudie les comportements sociaux, les structures des sociétés, les phénomènes culturels et les dynamiques de groupe à travers des enquêtes, des observations et des analyses statistiques ou qualitatives.",
+      "competences_requises": [
+        "Méthodologies de recherche (quantitative, qualitative)",
+        "Analyse statistique (SPSS, R, STATA)",
+        "Entretiens et observations ethnographiques",
+        "Théories sociologiques",
+        "Rédaction scientifique",
+        "Enquêtes par questionnaires",
+        "Connaissance du terrain social",
+        "Vulgarisation scientifique"
+      ],
+      "niveau_etudes": "Bac+5 à Doctorat",
+      "formations_recommandees": [
+        "Licence / Master Sociologie",
+        "Master Sciences Sociales (EHESS, Sciences Po)",
+        "Doctorat en Sociologie",
+        "Master Méthodes de Recherche en Sciences Sociales"
+      ],
+      "popularite": 60,
+      "debouches": [
+        "Université / CNRS",
+        "Collectivités territoriales",
+        "ONG / Associations",
+        "Conseil en organisation",
+        "Journalisme"
+      ],
+      "taux_emploi": 72,
+      "evolution_carriere": [
+        "Maître de conférences",
+        "Directeur de recherche",
+        "Expert institutionnel",
+        "Consultant"
+      ],
+      "soft_skills": [
+        "Curiosité intellectuelle",
+        "Rigueur analytique",
+        "Empathie",
+        "Écriture"
+      ],
+      "type_travail": "Hybride",
+      "tendance": "Stable",
+      "tendance_globale_detail": {
+        "statut": "📊 Stable — recherche académique sous pression budgétaire",
+        "croissance_emplois_mondiale_2023_2025": "+3%",
+        "rang_wef_jobs_of_the_future": 65,
+        "menace_automatisation": "Faible — analyse critique non reproductible par IA",
+        "score_tendance": 58
+      },
+      "tendance_afrique_ouest": {
+        "statut": "🌱 Émergent — recherche sociale en développement",
+        "croissance_locale_2023_2025": "+12%",
+        "postes_actifs_ci_2024": "~200 chercheurs actifs",
+        "gap_offre_demande": "Chercheurs qualifiés rares dans les universités CI",
+        "recruteurs_cles": [
+          "UFHB",
+          "Centre Suisse de Recherches Scientifiques CI",
+          "IRD",
+          "ONG études terrain",
+          "Cabinets conseil politique publique"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "chercheur_junior": "200 000 – 400 000",
+        "maitre_conference": "500 000 – 900 000",
+        "professeur_chercheur": "900 000 – 1 800 000",
+        "consultant_international": "2M – 6M+"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "65%",
+        "delai_1er_emploi_mois": 10,
+        "evolution_salaire_5ans": "+35%"
+      },
+      "certifications_cles": [
+        "Doctorat en sciences sociales",
+        "Certification méthodes qualitatives/quantitatives",
+        "Bourse CODESRIA/IRD/CNRS"
+      ],
+      "alertes_marche": [
+        "🌍 ONG et bailleurs (AFD, Banque Mondiale) = commanditaires études bien rémunérées",
+        "📊 Data sociale + analyse politique publique = niche très demandée",
+        "🎓 Enseignement + recherche + consulting = combo optimal en CI"
+      ]
+    },
+    {
+      "id": "C050",
+      "metier": "Concepteur-Rédacteur / Copywriter",
+      "secteur": "Marketing & Communication",
+      "description": "Rédige des contenus persuasifs pour la publicité, le marketing de contenu, les sites web, les emails et les réseaux sociaux. Il crée des messages qui suscitent une émotion, racontent une histoire et incitent à l'action.",
+      "competences_requises": [
+        "Écriture persuasive et storytelling",
+        "Copywriting publicitaire",
+        "SEO copywriting",
+        "Connaissance des cibles et personas",
+        "Créativité conceptuelle",
+        "Maîtrise de la langue française (orthographe, style)",
+        "Email marketing",
+        "Anglais (pour les marchés internationaux)"
+      ],
+      "niveau_etudes": "Bac+3 à Bac+5",
+      "formations_recommandees": [
+        "Licence Lettres / Sciences du Langage",
+        "BTS Communication",
+        "Master Communication / Publicité",
+        "Formations copywriting (CopyHackers, AWAI)"
+      ],
+      "popularite": 78,
+      "debouches": [
+        "Agence de publicité",
+        "Startup",
+        "Grande entreprise",
+        "Freelance",
+        "Éditeur"
+      ],
+      "taux_emploi": 84,
+      "evolution_carriere": [
+        "Senior Copywriter",
+        "Directeur de Création",
+        "Directeur Artistique",
+        "Entrepreneur"
+      ],
+      "soft_skills": [
+        "Créativité verbale",
+        "Empathie",
+        "Curiosité",
+        "Adaptabilité de style"
+      ],
+      "type_travail": "Télétravail fréquent",
+      "tendance": "En croissance avec l'IA générative comme outil",
+      "tendance_globale_detail": {
+        "statut": "📈 Forte croissance — content marketing en boom",
+        "croissance_emplois_mondiale_2023_2025": "+22%",
+        "rang_wef_jobs_of_the_future": 15,
+        "menace_automatisation": "Modérée — IA génère, humain stratégise et peaufine",
+        "score_tendance": 78
+      },
+      "tendance_afrique_ouest": {
+        "statut": "📈 En forte croissance — marques recherchent des mots",
+        "croissance_locale_2023_2025": "+50%",
+        "postes_actifs_ci_2024": "~600 copywriters actifs (freelances majorities)",
+        "gap_offre_demande": "Bons copywriters francophones africains très rares",
+        "recruteurs_cles": [
+          "Agences pub et com CI",
+          "Marques FMCG",
+          "Startups marketing",
+          "Médias en ligne"
+        ]
+      },
+      "salaires_fcfa_detail": {
+        "junior_0_2ans": "150 000 – 300 000",
+        "confirme_3_5ans": "350 000 – 700 000",
+        "senior_expert": "700 000 – 1 500 000",
+        "freelance_international_usd": "1 000 – 4 000/mois"
+      },
+      "statistiques_emploi": {
+        "taux_emploi_12mois": "76%",
+        "delai_1er_emploi_mois": 4,
+        "taux_freelance_viable": "82%",
+        "evolution_salaire_5ans": "+70%"
+      },
+      "certifications_cles": [
+        "Copyhackers (Joanna Wiebe)",
+        "HubSpot Content Marketing Certification",
+        "Google Digital Marketing Certificate"
+      ],
+      "alertes_marche": [
+        "🤖 IA copywriting (ChatGPT) = outil de productivité X5 — pas un remplaçant pour les bons",
+        "📱 Copywriting TikTok/Instagram = compétence différenciante rare et demandée",
+        "🌍 Marché copywriting anglophone accessible depuis CI avec bon niveau d'anglais"
+      ]
+    }
+  ]
+}
