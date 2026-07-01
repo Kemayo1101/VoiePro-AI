@@ -4,13 +4,13 @@ import { useAuth } from "@/contexts/AuthContext";
 import { QuestionRenderer } from "@/components/QuestionRenderer";
 import { api } from "@/lib/api";
 
-type Mode = "standard" | "intelligent" | "description_libre" | "hybrid";
+type Mode = "standard" | "description_libre" | "hybrid";
 type Phase =
   | "mode-select"
   | "free-text"         // description_libre: only textarea
   | "hybrid-text"       // hybrid step 1: free text
   | "hybrid-questions"  // hybrid step 2: targeted questions
-  | "quiz"              // standard / intelligent questions
+  | "quiz"              // standard questions
   | "analyzing"         // spinner while backend processes
   | "complete";
 
@@ -245,15 +245,6 @@ export default function QuizPage() {
         desc: "Décrivez votre profil, puis répondez à 5–10 questions ciblées sur vos lacunes.",
         details: ["Analyse votre texte d'abord", "Détecte les informations manquantes", "Pose uniquement les questions utiles (5–10 max)"],
       },
-      {
-        id: "intelligent",
-        icon: "⚡",
-        title: "Mode Intelligent",
-        stars: "⭐⭐⭐⭐",
-        badge: "Adaptatif",
-        desc: "25 questions adaptatives selon vos réponses. L'algorithme se concentre sur vos points forts.",
-        details: ["25 questions adaptatives", "S'ajuste à vos réponses en temps réel", "Bon équilibre rapidité / précision"],
-      },
     ];
 
     return (
@@ -271,7 +262,7 @@ export default function QuizPage() {
                 <div
                   key={m.id}
                   className="card"
-                  style={{ cursor: "pointer", position: "relative", border: selected ? "2px solid var(--purple)" : "1px solid var(--border)", background: selected ? "rgba(168,85,247,0.06)" : undefined, transition: "all 0.2s" }}
+                  style={{ cursor: "pointer", position: "relative", border: selected ? "2px solid var(--blue)" : "1px solid var(--border)", background: selected ? "rgba(29,78,216,0.05)" : undefined, transition: "all 0.2s" }}
                   onClick={() => setMode(m.id)}
                 >
                   <div style={{ display: "flex", alignItems: "flex-start", gap: "1rem" }}>
@@ -281,7 +272,7 @@ export default function QuizPage() {
                         <h3 style={{ margin: 0, fontSize: "1rem", fontWeight: 700 }}>{m.title}</h3>
                         <span style={{ fontSize: "0.75rem", color: "#f59e0b" }}>{m.stars}</span>
                         {m.badge && (
-                          <span style={{ background: m.badge === "Le plus rapide" || m.badge === "Le plus intelligent" ? "rgba(34,197,94,0.15)" : "rgba(168,85,247,0.15)", color: m.badge === "Le plus rapide" || m.badge === "Le plus intelligent" ? "#22c55e" : "var(--purple)", borderRadius: "0.375rem", padding: "0.1rem 0.5rem", fontSize: "0.7rem", fontWeight: 700 }}>
+                          <span style={{ background: m.badge === "Le plus rapide" || m.badge === "Le plus intelligent" ? "rgba(34,197,94,0.15)" : "rgba(29,78,216,0.1)", color: m.badge === "Le plus rapide" || m.badge === "Le plus intelligent" ? "#22c55e" : "var(--blue)", borderRadius: "0.375rem", padding: "0.1rem 0.5rem", fontSize: "0.7rem", fontWeight: 700 }}>
                             {m.badge}
                           </span>
                         )}
@@ -295,7 +286,7 @@ export default function QuizPage() {
                         ))}
                       </ul>
                     </div>
-                    <div style={{ width: 22, height: 22, borderRadius: "50%", border: `2px solid ${selected ? "var(--purple)" : "var(--border)"}`, background: selected ? "var(--purple)" : "transparent", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, marginTop: "0.15rem" }}>
+                    <div style={{ width: 22, height: 22, borderRadius: "50%", border: `2px solid ${selected ? "var(--blue)" : "var(--border)"}`, background: selected ? "var(--blue)" : "transparent", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, marginTop: "0.15rem" }}>
                       {selected && <span style={{ color: "white", fontSize: "0.65rem", fontWeight: 700 }}>✓</span>}
                     </div>
                   </div>
@@ -332,8 +323,8 @@ export default function QuizPage() {
             </p>
           </div>
 
-          <div className="card" style={{ marginBottom: "1.5rem", background: "rgba(168,85,247,0.06)", border: "1px solid rgba(168,85,247,0.2)" }}>
-            <p style={{ margin: "0 0 0.5rem", fontSize: "0.85rem", fontWeight: 600, color: "var(--purple)" }}>💡 Exemple de description :</p>
+          <div className="card" style={{ marginBottom: "1.5rem", background: "rgba(29,78,216,0.05)", border: "1px solid rgba(29,78,216,0.15)" }}>
+            <p style={{ margin: "0 0 0.5rem", fontSize: "0.85rem", fontWeight: 600, color: "var(--blue)" }}>💡 Exemple de description :</p>
             <p style={{ margin: 0, color: "var(--text-secondary)", fontSize: "0.85rem", lineHeight: 1.7, fontStyle: "italic" }}>
               "Je m'appelle Sarah, j'ai 21 ans. Je suis en licence de gestion. Depuis petite j'aime organiser des événements. Je suis très sociable, j'adore convaincre les gens et parler en public. Je rêve de créer mon entreprise. Je suis très créative et je parle français et anglais. Je déteste rester toute la journée derrière un ordinateur."
             </p>
@@ -392,8 +383,8 @@ export default function QuizPage() {
           </div>
 
           <div style={{ display: "flex", gap: "1rem", marginBottom: "1.5rem" }}>
-            <div className="card" style={{ flex: 1, textAlign: "center", padding: "1rem", background: "rgba(168,85,247,0.06)", border: "1px solid rgba(168,85,247,0.2)" }}>
-              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--purple)" }}>1</div>
+            <div className="card" style={{ flex: 1, textAlign: "center", padding: "1rem", background: "rgba(29,78,216,0.05)", border: "1px solid rgba(29,78,216,0.15)" }}>
+              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--blue)" }}>1</div>
               <div style={{ fontSize: "0.75rem", color: "var(--text-secondary)" }}>Vous décrivez</div>
             </div>
             <div style={{ display: "flex", alignItems: "center", color: "var(--text-secondary)" }}>→</div>
@@ -453,7 +444,7 @@ export default function QuizPage() {
               <span style={{ fontSize: "0.8rem", color: "var(--text-secondary)", fontWeight: 600 }}>
                 🧠 Mode Hybride — Question ciblée {targetedIndex + 1} / {targetedQuestions.length}
               </span>
-              <span style={{ fontSize: "0.8rem", color: "var(--purple)", fontWeight: 700 }}>{hybridProgress}%</span>
+              <span style={{ fontSize: "0.8rem", color: "var(--blue)", fontWeight: 700 }}>{hybridProgress}%</span>
             </div>
             <div className="progress-bar">
               <div className="progress-fill" style={{ width: `${hybridProgress}%` }} />
@@ -471,7 +462,7 @@ export default function QuizPage() {
             {currentQ ? (
               <div className="animate-slide-up">
                 <div style={{ marginBottom: "1rem" }}>
-                  <span style={{ fontSize: "0.75rem", background: "rgba(168,85,247,0.15)", color: "var(--purple)", padding: "0.25rem 0.75rem", borderRadius: "1rem", fontWeight: 600 }}>
+                  <span style={{ fontSize: "0.75rem", background: "rgba(29,78,216,0.12)", color: "var(--blue)", padding: "0.25rem 0.75rem", borderRadius: "1rem", fontWeight: 600 }}>
                     Question ciblée
                   </span>
                 </div>
@@ -505,7 +496,7 @@ export default function QuizPage() {
               <span style={{ fontSize: "0.8rem", color: "var(--text-secondary)", fontWeight: 600 }}>
                 Question {question?.questionNumber ?? answeredCount + 1} / {question?.totalQuestions ?? 30}
               </span>
-              <span style={{ fontSize: "0.8rem", color: "var(--purple)", fontWeight: 700 }}>{progress}%</span>
+              <span style={{ fontSize: "0.8rem", color: "var(--blue)", fontWeight: 700 }}>{progress}%</span>
             </div>
             <div className="progress-bar">
               <div className="progress-fill" style={{ width: `${progress}%` }} />
@@ -550,7 +541,6 @@ export default function QuizPage() {
   ────────────────────────────────────────────── */
   const modeLabels: Record<Mode, string> = {
     standard: "questionnaire standard",
-    intelligent: "questionnaire adaptatif",
     description_libre: "description libre",
     hybrid: "mode hybride",
   };
@@ -566,20 +556,20 @@ export default function QuizPage() {
             : `Vous avez répondu au ${modeLabels[mode]}. Notre algorithme analyse maintenant votre profil.`}
         </p>
 
-        <div style={{ background: "rgba(168,85,247,0.1)", borderRadius: "1rem", padding: "1.5rem", marginBottom: "2rem", border: "1px solid rgba(168,85,247,0.3)" }}>
+        <div style={{ background: "rgba(29,78,216,0.08)", borderRadius: "1rem", padding: "1.5rem", marginBottom: "2rem", border: "1px solid rgba(29,78,216,0.2)" }}>
           {mode === "description_libre" ? (
             <>
-              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--purple)" }}>✍️ Analyse textuelle</div>
+              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--blue)" }}>✍️ Analyse textuelle</div>
               <div style={{ color: "var(--text-secondary)", fontSize: "0.875rem", marginTop: "0.25rem" }}>Profil calculé à partir de votre description</div>
             </>
           ) : mode === "hybrid" ? (
             <>
-              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--purple)" }}>{answeredCount} questions ciblées</div>
+              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--blue)" }}>{answeredCount} questions ciblées</div>
               <div style={{ color: "var(--text-secondary)", fontSize: "0.875rem", marginTop: "0.25rem" }}>combinées avec votre description libre</div>
             </>
           ) : (
             <>
-              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--purple)" }}>{answeredCount} réponses</div>
+              <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--blue)" }}>{answeredCount} réponses</div>
               <div style={{ color: "var(--text-secondary)", fontSize: "0.875rem" }}>collectées et analysées</div>
             </>
           )}

@@ -120,7 +120,7 @@ export default function LoginPage() {
               {mode === "login" ? "Pas encore de compte ? " : "Déjà un compte ? "}
               <button
                 onClick={() => { setMode(mode === "login" ? "signup" : "login"); setError(""); }}
-                style={{ background: "none", border: "none", color: "var(--purple)", fontWeight: 600, cursor: "pointer", fontSize: "0.875rem" }}
+                style={{ background: "none", border: "none", color: "var(--blue)", fontWeight: 600, cursor: "pointer", fontSize: "0.875rem" }}
               >
                 {mode === "login" ? "S'inscrire" : "Se connecter"}
               </button>
@@ -130,7 +130,7 @@ export default function LoginPage() {
 
         <p style={{ textAlign: "center", color: "var(--text-secondary)", fontSize: "0.8rem", marginTop: "1.5rem" }}>
           Vous pouvez aussi passer le test{" "}
-          <span style={{ color: "var(--purple)", cursor: "pointer", fontWeight: 600 }} onClick={() => navigate("/quiz")}>
+          <span style={{ color: "var(--blue)", cursor: "pointer", fontWeight: 600 }} onClick={() => navigate("/quiz")}>
             sans compte
           </span>
         </p>

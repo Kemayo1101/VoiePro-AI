@@ -56,6 +56,38 @@ export default function PricingPage() {
 
   const planIcons = { free: "🆓", metiers: "💼", formations: "🎓", premium: "⭐" };
 
+  /* Override plan features with the exact spec */
+  const getFeatures = (plan: Plan): { text: string; highlighted: boolean }[] => {
+    const specs: Record<string, { text: string; highlighted: boolean }[]> = {
+      free: [
+        { text: "Top 3 métiers compatibles", highlighted: false },
+        { text: "Score de compatibilité", highlighted: false },
+        { text: "Profil de personnalité", highlighted: false },
+      ],
+      metiers: [
+        { text: "Top 10 métiers compatibles", highlighted: true },
+        { text: "Compatibilités détaillées", highlighted: false },
+        { text: "Téléchargement rapport PDF Métiers", highlighted: true },
+      ],
+      formations: [
+        { text: "Toutes les formations recommandées", highlighted: true },
+        { text: "Toutes les activités complémentaires", highlighted: false },
+        { text: "Tendances du marché", highlighted: false },
+        { text: "Téléchargement rapport PDF Formations & Activités", highlighted: true },
+      ],
+      premium: [
+        { text: "Rapport complet — tout inclus", highlighted: true },
+        { text: "Tous les métiers compatibles", highlighted: false },
+        { text: "Toutes les formations & activités", highlighted: false },
+        { text: "Simulateur de vie professionnelle", highlighted: true },
+        { text: "Tendances du marché", highlighted: false },
+        { text: "Salaires adaptés à votre pays", highlighted: true },
+        { text: "Téléchargement PDF Premium", highlighted: false },
+      ],
+    };
+    return specs[plan.id] ?? plan.features.map((f) => ({ text: f, highlighted: plan.highlightedFeatures.includes(f) }));
+  };
+
   return (
     <div style={{ maxWidth: 1100, margin: "0 auto", padding: "3rem 1rem" }}>
       <div style={{ textAlign: "center", marginBottom: "3rem" }}>
@@ -85,23 +117,25 @@ export default function PricingPage() {
           {plans.map((plan) => {
             const isCurrentPlan = subscription?.planId === plan.id;
             const icon = planIcons[plan.id as keyof typeof planIcons] ?? "📦";
+            const features = getFeatures(plan);
+
             return (
               <div
                 key={plan.id}
                 style={{
                   background: "var(--card-bg)",
-                  border: plan.isPopular ? "2px solid var(--purple)" : "1px solid var(--border)",
+                  border: plan.isPopular ? "2px solid var(--blue)" : "1px solid var(--border)",
                   borderRadius: "1.25rem",
                   padding: "1.75rem",
                   display: "flex",
                   flexDirection: "column",
                   position: "relative",
                   transition: "all 0.3s",
-                  boxShadow: plan.isPopular ? "0 8px 30px rgba(168,85,247,0.2)" : "none",
+                  boxShadow: plan.isPopular ? "0 8px 30px rgba(29,78,216,0.15)" : "none",
                 }}
               >
                 {plan.isPopular && (
-                  <div style={{ position: "absolute", top: -12, left: "50%", transform: "translateX(-50%)", background: "linear-gradient(135deg,#7c3aed,#a855f7)", color: "white", padding: "0.25rem 1rem", borderRadius: "9999px", fontSize: "0.75rem", fontWeight: 700, whiteSpace: "nowrap" }}>
+                  <div style={{ position: "absolute", top: -12, left: "50%", transform: "translateX(-50%)", background: "var(--blue)", color: "white", padding: "0.25rem 1rem", borderRadius: "9999px", fontSize: "0.75rem", fontWeight: 700, whiteSpace: "nowrap" }}>
                     ⭐ Le plus populaire
                   </div>
                 )}
@@ -111,18 +145,18 @@ export default function PricingPage() {
                 <p style={{ color: "var(--text-secondary)", fontSize: "0.85rem", marginBottom: "1.25rem", lineHeight: 1.5 }}>{plan.description}</p>
 
                 <div style={{ marginBottom: "1.5rem" }}>
-                  <span style={{ fontSize: "2.25rem", fontWeight: 900, color: plan.priceUsd === 0 ? "#22c55e" : "var(--purple)" }}>
+                  <span style={{ fontSize: "2.25rem", fontWeight: 900, color: plan.priceUsd === 0 ? "#22c55e" : "var(--blue)" }}>
                     {plan.priceDisplay}
                   </span>
                   {plan.priceUsd > 0 && <span style={{ color: "var(--text-secondary)", fontSize: "0.8rem" }}> paiement unique</span>}
                 </div>
 
                 <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "0.5rem", marginBottom: "1.5rem" }}>
-                  {plan.features.map((f) => (
-                    <div key={f} style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem", fontSize: "0.875rem" }}>
+                  {features.map((f) => (
+                    <div key={f.text} style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem", fontSize: "0.875rem" }}>
                       <span style={{ color: "#22c55e", flexShrink: 0, marginTop: "0.1rem" }}>✓</span>
-                      <span style={{ color: plan.highlightedFeatures.includes(f) ? "var(--text-primary)" : "var(--text-secondary)", fontWeight: plan.highlightedFeatures.includes(f) ? 600 : 400 }}>
-                        {f}
+                      <span style={{ color: f.highlighted ? "var(--text-primary)" : "var(--text-secondary)", fontWeight: f.highlighted ? 600 : 400 }}>
+                        {f.text}
                       </span>
                     </div>
                   ))}
@@ -134,11 +168,24 @@ export default function PricingPage() {
                   </div>
                 ) : (
                   <button
-                    className={plan.isPopular ? "btn-primary" : "btn-secondary"}
-                    style={{ justifyContent: "center", width: "100%" }}
+                    style={{
+                      justifyContent: "center",
+                      width: "100%",
+                      background: plan.isPopular ? "var(--blue)" : "transparent",
+                      color: plan.isPopular ? "white" : "var(--blue)",
+                      padding: "0.75rem 1.5rem",
+                      borderRadius: "0.75rem",
+                      fontWeight: 600,
+                      border: `2px solid var(--blue)`,
+                      cursor: "pointer",
+                      fontSize: "1rem",
+                      transition: "all 0.2s",
+                    }}
                     onClick={() => handlePlanSelect(plan)}
+                    onMouseEnter={(e) => { if (!plan.isPopular) { (e.currentTarget as HTMLButtonElement).style.background = "var(--blue)"; (e.currentTarget as HTMLButtonElement).style.color = "white"; } }}
+                    onMouseLeave={(e) => { if (!plan.isPopular) { (e.currentTarget as HTMLButtonElement).style.background = "transparent"; (e.currentTarget as HTMLButtonElement).style.color = "var(--blue)"; } }}
                   >
-                    {plan.priceUsd === 0 ? "Commencer gratuitement" : `Choisir ce pack`}
+                    {plan.priceUsd === 0 ? "Commencer gratuitement" : "Choisir ce pack"}
                   </button>
                 )}
               </div>
@@ -147,7 +194,7 @@ export default function PricingPage() {
         </div>
       )}
 
-      <div style={{ background: "var(--bg-secondary)", borderRadius: "1.25rem", padding: "2.5rem", marginBottom: "2rem" }}>
+      <div style={{ background: "var(--bg-secondary)", borderRadius: "1.25rem", padding: "2.5rem", marginBottom: "2rem", border: "1px solid var(--border)" }}>
         <h2 style={{ textAlign: "center", margin: "0 0 2rem", fontWeight: 800 }}>Questions fréquentes</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
           {[

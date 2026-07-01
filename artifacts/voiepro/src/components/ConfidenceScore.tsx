@@ -9,7 +9,7 @@ export function ConfidenceScore({ score, label, size = 140 }: Props) {
   const circumference = 2 * Math.PI * radius;
   const filled = circumference - (circumference * score) / 100;
 
-  const color = score >= 80 ? "#22c55e" : score >= 60 ? "#a855f7" : score >= 40 ? "#f97316" : "#ef4444";
+  const color = score >= 80 ? "#22c55e" : score >= 60 ? "var(--blue)" : score >= 40 ? "#f97316" : "#ef4444";
   const emoji = score >= 80 ? "🎯" : score >= 60 ? "✅" : score >= 40 ? "⚡" : "📊";
 
   return (

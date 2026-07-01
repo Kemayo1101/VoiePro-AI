@@ -80,8 +80,8 @@ export default function CareerDetailPage() {
             <h1 style={{ margin: 0, fontSize: "2rem", fontWeight: 900 }}>{career.metier}</h1>
           </div>
           {career.scoreMarche && (
-            <div style={{ textAlign: "center", background: "rgba(168,85,247,0.1)", borderRadius: "0.75rem", padding: "0.75rem 1.25rem" }}>
-              <div style={{ fontSize: "1.75rem", fontWeight: 800, color: "var(--purple)" }}>{career.scoreMarche}</div>
+            <div style={{ textAlign: "center", background: "rgba(29,78,216,0.08)", borderRadius: "0.75rem", padding: "0.75rem 1.25rem" }}>
+              <div style={{ fontSize: "1.75rem", fontWeight: 800, color: "var(--blue)" }}>{career.scoreMarche}</div>
               <div style={{ fontSize: "0.75rem", color: "var(--text-secondary)" }}>Score marché</div>
             </div>
           )}
@@ -93,7 +93,7 @@ export default function CareerDetailPage() {
         {(["overview", "market", "salary", "simulator", "action"] as const).map((tab) => {
           const labels = { overview: "📋 Aperçu", market: "📈 Marché", salary: "💰 Salaires", simulator: "🔮 Simulateur", action: "🗺️ Plan d'action" };
           return (
-            <button key={tab} onClick={() => setActiveTab(tab)} style={{ padding: "0.5rem 1.25rem", borderRadius: "2rem", border: "1px solid var(--border)", background: activeTab === tab ? "var(--purple)" : "var(--card-bg)", color: activeTab === tab ? "white" : "var(--text-secondary)", cursor: "pointer", whiteSpace: "nowrap", fontWeight: 600, fontSize: "0.875rem", transition: "all 0.2s" }}>
+            <button key={tab} onClick={() => setActiveTab(tab)} style={{ padding: "0.5rem 1.25rem", borderRadius: "2rem", border: "1px solid var(--border)", background: activeTab === tab ? "var(--blue)" : "var(--card-bg)", color: activeTab === tab ? "white" : "var(--text-secondary)", cursor: "pointer", whiteSpace: "nowrap", fontWeight: 600, fontSize: "0.875rem", transition: "all 0.2s" }}>
               {labels[tab]}
             </button>
           );
@@ -147,7 +147,7 @@ export default function CareerDetailPage() {
               )}
               {tendanceGlobal.score_tendance && (
                 <div className="card" style={{ padding: "1rem", flex: "1 1 150px", textAlign: "center" }}>
-                  <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--purple)" }}>{tendanceGlobal.score_tendance}/100</div>
+                  <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--blue)" }}>{tendanceGlobal.score_tendance}/100</div>
                   <div style={{ fontSize: "0.75rem", color: "var(--text-secondary)" }}>Score tendance</div>
                 </div>
               )}
@@ -168,7 +168,7 @@ export default function CareerDetailPage() {
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
               {Object.entries(career.statsEmploi).slice(0, 6).map(([k, v]) => (
                 <div key={k} style={{ background: "var(--bg-primary)", borderRadius: "0.75rem", padding: "0.75rem 1rem", flex: "1 1 140px", textAlign: "center" }}>
-                  <div style={{ fontWeight: 700, color: "var(--purple)", fontSize: "1.1rem" }}>{String(v)}</div>
+                  <div style={{ fontWeight: 700, color: "var(--blue)", fontSize: "1.1rem" }}>{String(v)}</div>
                   <div style={{ fontSize: "0.7rem", color: "var(--text-secondary)", marginTop: "0.2rem" }}>{k.replace(/_/g, " ")}</div>
                 </div>
               ))}
@@ -189,7 +189,7 @@ export default function CareerDetailPage() {
                   </div>
                   <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
                     {data.minimum && <div style={{ textAlign: "center" }}><div style={{ fontWeight: 700, color: "#f97316" }}>{data.minimum.toLocaleString()}</div><div style={{ fontSize: "0.7rem", color: "var(--text-secondary)" }}>Minimum</div></div>}
-                    {data.moyen && <div style={{ textAlign: "center" }}><div style={{ fontWeight: 700, color: "var(--purple)", fontSize: "1.1rem" }}>{data.moyen.toLocaleString()}</div><div style={{ fontSize: "0.7rem", color: "var(--text-secondary)" }}>Moyen</div></div>}
+                    {data.moyen && <div style={{ textAlign: "center" }}><div style={{ fontWeight: 700, color: "var(--blue)", fontSize: "1.1rem" }}>{data.moyen.toLocaleString()}</div><div style={{ fontSize: "0.7rem", color: "var(--text-secondary)" }}>Moyen</div></div>}
                     {data.eleve && <div style={{ textAlign: "center" }}><div style={{ fontWeight: 700, color: "#22c55e" }}>{data.eleve.toLocaleString()}</div><div style={{ fontSize: "0.7rem", color: "var(--text-secondary)" }}>Élevé</div></div>}
                   </div>
                   {data.unite && <span style={{ fontSize: "0.75rem", color: "var(--text-secondary)" }}>{data.unite}</span>}
@@ -214,12 +214,12 @@ export default function CareerDetailPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
                 {Object.entries(simVie).map(([periode, data]) => (
                   <div key={periode} style={{ display: "flex", gap: "1rem", alignItems: "flex-start", padding: "1rem", background: "var(--bg-primary)", borderRadius: "0.75rem" }}>
-                    <div style={{ background: "linear-gradient(135deg,#7c3aed,#a855f7)", color: "white", borderRadius: "0.5rem", padding: "0.25rem 0.75rem", fontSize: "0.75rem", fontWeight: 700, whiteSpace: "nowrap", flexShrink: 0 }}>
+                    <div style={{ background: "var(--blue)", color: "white", borderRadius: "0.5rem", padding: "0.25rem 0.75rem", fontSize: "0.75rem", fontWeight: 700, whiteSpace: "nowrap", flexShrink: 0 }}>
                       {periode.replace(/_/g, " ")}
                     </div>
                     <div style={{ flex: 1 }}>
                       {data.statut && <div style={{ fontWeight: 600, fontSize: "0.9rem" }}>{data.statut}</div>}
-                      {data.salaire_estime && <div style={{ color: "var(--purple)", fontWeight: 700, marginTop: "0.25rem" }}>💰 {data.salaire_estime}</div>}
+                      {data.salaire_estime && <div style={{ color: "var(--blue)", fontWeight: 700, marginTop: "0.25rem" }}>💰 {data.salaire_estime}</div>}
                       {data.description && <div style={{ color: "var(--text-secondary)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{data.description}</div>}
                     </div>
                   </div>
@@ -243,11 +243,11 @@ export default function CareerDetailPage() {
                   const s = step as Record<string, string>;
                   return (
                     <div key={i} style={{ display: "flex", gap: "1rem", padding: "1rem", background: "var(--bg-primary)", borderRadius: "0.75rem" }}>
-                      <div style={{ width: 32, height: 32, borderRadius: "50%", background: "linear-gradient(135deg,#7c3aed,#a855f7)", display: "flex", alignItems: "center", justifyContent: "center", color: "white", fontWeight: 700, fontSize: "0.875rem", flexShrink: 0 }}>
+                      <div style={{ width: 32, height: 32, borderRadius: "50%", background: "var(--blue)", display: "flex", alignItems: "center", justifyContent: "center", color: "white", fontWeight: 700, fontSize: "0.875rem", flexShrink: 0 }}>
                         {i + 1}
                       </div>
                       <div style={{ flex: 1 }}>
-                        {s.periode && <div style={{ fontWeight: 700, color: "var(--purple)", fontSize: "0.8rem", marginBottom: "0.25rem" }}>{s.periode}</div>}
+                        {s.periode && <div style={{ fontWeight: 700, color: "var(--blue)", fontSize: "0.8rem", marginBottom: "0.25rem" }}>{s.periode}</div>}
                         {s.objectif && <div style={{ fontWeight: 600, fontSize: "0.9rem" }}>{s.objectif}</div>}
                         {s.actions && <div style={{ color: "var(--text-secondary)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{s.actions}</div>}
                         {Object.entries(s).filter(([k]) => !["periode", "objectif", "actions"].includes(k)).slice(0, 2).map(([k, v]) => (

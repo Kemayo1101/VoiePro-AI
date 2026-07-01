@@ -186,7 +186,7 @@ export default function ResultsPage() {
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
-              style={{ padding: "0.5rem 1.25rem", borderRadius: "2rem", border: "1px solid var(--border)", background: activeTab === tab ? "var(--purple)" : "var(--card-bg)", color: activeTab === tab ? "white" : "var(--text-secondary)", cursor: "pointer", whiteSpace: "nowrap", fontWeight: 600, fontSize: "0.875rem", transition: "all 0.2s" }}
+              style={{ padding: "0.5rem 1.25rem", borderRadius: "2rem", border: "1px solid var(--border)", background: activeTab === tab ? "var(--blue)" : "var(--card-bg)", color: activeTab === tab ? "white" : "var(--text-secondary)", cursor: "pointer", whiteSpace: "nowrap", fontWeight: 600, fontSize: "0.875rem", transition: "all 0.2s" }}
             >
               {labels[tab]}
             </button>
@@ -215,7 +215,7 @@ export default function ResultsPage() {
           </div>
 
           {effectivePlan === "free" && (
-            <div style={{ textAlign: "center", padding: "2rem", background: "rgba(168,85,247,0.06)", borderRadius: "1rem", border: "1px dashed var(--purple)" }}>
+            <div style={{ textAlign: "center", padding: "2rem", background: "rgba(29,78,216,0.05)", borderRadius: "1rem", border: "1px dashed var(--blue)" }}>
               <div style={{ fontSize: "2rem", marginBottom: "0.5rem" }}>🔓</div>
               <h3 style={{ margin: "0 0 0.5rem" }}>Débloquez tous vos métiers</h3>
               <p style={{ color: "var(--text-secondary)", marginBottom: "1.25rem", fontSize: "0.9rem" }}>
@@ -265,7 +265,7 @@ export default function ResultsPage() {
       {activeTab === "formations" && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           {effectivePlan === "free" || effectivePlan === "metiers" ? (
-            <div style={{ textAlign: "center", padding: "3rem 2rem", background: "rgba(168,85,247,0.06)", borderRadius: "1rem", border: "1px dashed var(--purple)" }}>
+            <div style={{ textAlign: "center", padding: "3rem 2rem", background: "rgba(29,78,216,0.05)", borderRadius: "1rem", border: "1px dashed var(--blue)" }}>
               <div style={{ fontSize: "2.5rem", marginBottom: "0.75rem" }}>📚</div>
               <h3 style={{ margin: "0 0 0.5rem" }}>Formations & Activités</h3>
               <p style={{ color: "var(--text-secondary)", marginBottom: "1.25rem" }}>Débloquez les formations recommandées et activités complémentaires</p>

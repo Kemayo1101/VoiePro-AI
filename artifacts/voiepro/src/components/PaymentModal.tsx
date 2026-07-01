@@ -68,8 +68,8 @@ export function PaymentModal({ plan, uid, sessionId, onClose, onSuccess }: Props
               <p style={{ color: "var(--text-secondary)", marginTop: "0.5rem" }}>{plan.description}</p>
             </div>
 
-            <div style={{ background: "rgba(168,85,247,0.08)", borderRadius: "0.75rem", padding: "1rem", marginBottom: "1.5rem" }}>
-              <div style={{ fontSize: "2rem", fontWeight: 800, color: "var(--purple)", textAlign: "center" }}>
+            <div style={{ background: "rgba(29,78,216,0.06)", borderRadius: "0.75rem", padding: "1rem", marginBottom: "1.5rem" }}>
+              <div style={{ fontSize: "2rem", fontWeight: 800, color: "var(--blue)", textAlign: "center" }}>
                 {plan.priceDisplay}
               </div>
               <div style={{ display: "flex", flexDirection: "column", gap: "0.4rem", marginTop: "1rem" }}>
@@ -109,7 +109,7 @@ export function PaymentModal({ plan, uid, sessionId, onClose, onSuccess }: Props
               </div>
               <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "1.5rem" }}>
                 <span style={{ color: "var(--text-secondary)" }}>Total</span>
-                <strong style={{ color: "var(--purple)", fontSize: "1.25rem" }}>{plan.priceDisplay}</strong>
+                <strong style={{ color: "var(--blue)", fontSize: "1.25rem" }}>{plan.priceDisplay}</strong>
               </div>
 
               <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>

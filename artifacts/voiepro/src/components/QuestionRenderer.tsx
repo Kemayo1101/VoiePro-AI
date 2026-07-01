@@ -136,7 +136,7 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             {question.scaleLabels?.[0] && <span style={{ fontSize: "0.85rem", color: "var(--text-secondary)" }}>{question.scaleLabels[0]}</span>}
-            <span style={{ fontWeight: 800, fontSize: "1.5rem", color: "var(--purple)" }}>{scaleValue}</span>
+            <span style={{ fontWeight: 800, fontSize: "1.5rem", color: "var(--blue)" }}>{scaleValue}</span>
             {question.scaleLabels?.[1] && <span style={{ fontSize: "0.85rem", color: "var(--text-secondary)" }}>{question.scaleLabels[1]}</span>}
           </div>
           <input

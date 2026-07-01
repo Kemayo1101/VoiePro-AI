@@ -21,7 +21,7 @@ interface Props {
 export function CareerCard({ career, rank, locked = false }: Props) {
   const [, navigate] = useLocation();
 
-  const scoreColor = career.score >= 80 ? "#22c55e" : career.score >= 60 ? "#a855f7" : "#f97316";
+  const scoreColor = career.score >= 80 ? "#22c55e" : career.score >= 60 ? "var(--blue)" : "#f97316";
   const tendanceBadge = career.tendance?.includes("forte") ? "badge-green" :
     career.tendance?.includes("stable") ? "badge-purple" : "badge-orange";
 
@@ -80,7 +80,7 @@ export function CareerCard({ career, rank, locked = false }: Props) {
           <span className="badge badge-purple">💰 {career.salaireMoyen}</span>
         )}
         {!locked && (
-          <span style={{ marginLeft: "auto", fontSize: "0.8rem", color: "var(--purple)", fontWeight: 600 }}>
+          <span style={{ marginLeft: "auto", fontSize: "0.8rem", color: "var(--blue)", fontWeight: 600 }}>
             Voir détails →
           </span>
         )}

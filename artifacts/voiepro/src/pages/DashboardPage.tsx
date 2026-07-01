@@ -22,14 +22,14 @@ interface Subscription {
 
 const MODE_LABELS: Record<string, string> = {
   standard: "📋 Standard",
-  intelligent: "🧠 Intelligent",
+  intelligent: "🧠 Standard",
   hybrid: "✍️ Hybride",
 };
 
 const PLAN_LABELS: Record<string, { label: string; color: string }> = {
   free: { label: "Gratuit", color: "#94a3b8" },
   metiers: { label: "Pack Métiers", color: "#f97316" },
-  formations: { label: "Pack Formations", color: "#a855f7" },
+  formations: { label: "Pack Formations", color: "var(--blue)" },
   premium: { label: "Pack Premium", color: "#f59e0b" },
 };
 
@@ -68,7 +68,7 @@ export default function DashboardPage() {
             {user.photoURL ? (
               <img src={user.photoURL} alt="Avatar" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover" }} />
             ) : (
-              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "linear-gradient(135deg,#7c3aed,#a855f7)", display: "flex", alignItems: "center", justifyContent: "center", color: "white", fontWeight: 800, fontSize: "1.25rem" }}>
+              <div style={{ width: 56, height: 56, borderRadius: "50%", background: "var(--blue)", display: "flex", alignItems: "center", justifyContent: "center", color: "white", fontWeight: 800, fontSize: "1.25rem" }}>
                 {(user.displayName ?? user.email ?? "U")[0].toUpperCase()}
               </div>
             )}
@@ -87,7 +87,7 @@ export default function DashboardPage() {
 
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem", marginBottom: "2rem" }}>
         <div className="card" style={{ textAlign: "center" }}>
-          <div style={{ fontSize: "2rem", fontWeight: 800, color: "var(--purple)" }}>{history.length}</div>
+          <div style={{ fontSize: "2rem", fontWeight: 800, color: "var(--blue)" }}>{history.length}</div>
           <div style={{ color: "var(--text-secondary)", fontSize: "0.875rem" }}>Tests effectués</div>
         </div>
         <div className="card" style={{ textAlign: "center" }}>
@@ -109,7 +109,7 @@ export default function DashboardPage() {
       </div>
 
       {subscription?.planId === "free" && (
-        <div style={{ background: "linear-gradient(135deg,rgba(124,58,237,0.1),rgba(168,85,247,0.05))", border: "1px solid rgba(168,85,247,0.3)", borderRadius: "1rem", padding: "1.5rem", marginBottom: "2rem", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "1rem" }}>
+        <div style={{ background: "rgba(29,78,216,0.05)", border: "1px solid rgba(29,78,216,0.2)", borderRadius: "1rem", padding: "1.5rem", marginBottom: "2rem", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "1rem" }}>
           <div>
             <h3 style={{ margin: "0 0 0.25rem", fontWeight: 700 }}>🚀 Passez à Premium</h3>
             <p style={{ margin: 0, color: "var(--text-secondary)", fontSize: "0.875rem" }}>Débloquez tous vos métiers, formations et rapports PDF</p>
@@ -150,7 +150,7 @@ export default function DashboardPage() {
                   </p>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem" }}>
                     {item.topCareers.slice(0, 3).map((c) => (
-                      <span key={c.metier} style={{ fontSize: "0.8rem", padding: "0.2rem 0.6rem", background: "rgba(168,85,247,0.1)", borderRadius: "9999px", color: "var(--purple)" }}>
+                      <span key={c.metier} style={{ fontSize: "0.8rem", padding: "0.2rem 0.6rem", background: "rgba(29,78,216,0.08)", borderRadius: "9999px", color: "var(--blue)" }}>
                         {c.metier} ({c.score}%)
                       </span>
                     ))}
@@ -158,7 +158,7 @@ export default function DashboardPage() {
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
                   <ConfidenceScore score={item.confidenceScore} label="" size={70} />
-                  <span style={{ color: "var(--purple)", fontSize: "1.25rem" }}>→</span>
+                  <span style={{ color: "var(--blue)", fontSize: "1.25rem" }}>→</span>
                 </div>
               </div>
             </div>

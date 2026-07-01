@@ -22,11 +22,8 @@ export default function LandingPage() {
 
   return (
     <div>
-      <section style={{ minHeight: "85vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "4rem 1.5rem", textAlign: "center", background: "radial-gradient(ellipse at top, rgba(124,58,237,0.2) 0%, transparent 70%)" }}>
-        <div className="badge badge-purple" style={{ marginBottom: "1.5rem", fontSize: "0.85rem" }}>
-          🚀 Orientation professionnelle alimentée par l'IA
-        </div>
-
+      {/* Hero */}
+      <section style={{ minHeight: "85vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "4rem 1.5rem", textAlign: "center", background: "var(--bg-primary)" }}>
         <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4.5rem)", fontWeight: 900, lineHeight: 1.1, marginBottom: "1.5rem", maxWidth: 800 }}>
           Trouvez votre{" "}
           <span className="gradient-text">voie professionnelle</span>{" "}
@@ -51,16 +48,17 @@ export default function LandingPage() {
         <div style={{ display: "flex", gap: "2.5rem", marginTop: "3rem", flexWrap: "wrap", justifyContent: "center" }}>
           {[["120", "Métiers analysés"], ["18", "Pays couverts"], ["30", "Questions max"], ["95%", "Satisfaction"]].map(([val, label]) => (
             <div key={label} style={{ textAlign: "center" }}>
-              <div style={{ fontSize: "2rem", fontWeight: 800, color: "var(--purple)" }}>{val}</div>
+              <div style={{ fontSize: "2rem", fontWeight: 800, color: "var(--blue)" }}>{val}</div>
               <div style={{ fontSize: "0.8rem", color: "var(--text-secondary)" }}>{label}</div>
             </div>
           ))}
         </div>
       </section>
 
+      {/* Features */}
       <section style={{ padding: "5rem 1.5rem", maxWidth: 1200, margin: "0 auto" }}>
         <h2 style={{ textAlign: "center", fontSize: "2rem", fontWeight: 800, marginBottom: "3rem" }}>
-          Pourquoi choisir <span className="gradient-text">VoiePro AI</span> ?
+          Pourquoi choisir <span className="gradient-text">VoiePro</span> ?
         </h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "1.5rem" }}>
           {features.map((f) => (
@@ -73,6 +71,7 @@ export default function LandingPage() {
         </div>
       </section>
 
+      {/* How it works */}
       <section style={{ padding: "5rem 1.5rem", background: "var(--bg-secondary)" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <h2 style={{ textAlign: "center", fontSize: "2rem", fontWeight: 800, marginBottom: "0.5rem" }}>Comment ça marche ?</h2>
@@ -84,10 +83,10 @@ export default function LandingPage() {
               { step: "3", icon: "🎯", title: "Découvrez vos métiers", desc: "Recevez vos recommandations personnalisées avec scores de compatibilité" },
             ].map((item) => (
               <div key={item.step} style={{ textAlign: "center", maxWidth: 280, flex: "1 1 250px" }}>
-                <div style={{ width: 64, height: 64, borderRadius: "50%", background: "linear-gradient(135deg,#7c3aed,#a855f7)", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 1rem", fontSize: "1.5rem" }}>
+                <div style={{ width: 64, height: 64, borderRadius: "50%", background: "var(--blue)", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 1rem", fontSize: "1.5rem" }}>
                   {item.icon}
                 </div>
-                <div style={{ background: "linear-gradient(135deg,#7c3aed,#a855f7)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", fontWeight: 800, fontSize: "0.875rem", marginBottom: "0.5rem" }}>
+                <div style={{ color: "var(--blue)", fontWeight: 800, fontSize: "0.875rem", marginBottom: "0.5rem" }}>
                   ÉTAPE {item.step}
                 </div>
                 <h3 style={{ margin: "0 0 0.5rem" }}>{item.title}</h3>
@@ -98,6 +97,7 @@ export default function LandingPage() {
         </div>
       </section>
 
+      {/* Testimonials */}
       <section style={{ padding: "5rem 1.5rem", maxWidth: 1200, margin: "0 auto" }}>
         <h2 style={{ textAlign: "center", fontSize: "2rem", fontWeight: 800, marginBottom: "3rem" }}>Ils ont trouvé leur voie</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
@@ -108,7 +108,7 @@ export default function LandingPage() {
                   <div style={{ fontWeight: 700 }}>{t.name}</div>
                   <div style={{ fontSize: "0.8rem", color: "var(--text-secondary)" }}>{t.country}</div>
                 </div>
-                <div style={{ fontSize: "1.25rem", fontWeight: 800, color: "var(--purple)" }}>{t.score}%</div>
+                <div style={{ fontSize: "1.25rem", fontWeight: 800, color: "var(--blue)" }}>{t.score}%</div>
               </div>
               <p style={{ color: "var(--text-secondary)", fontSize: "0.9rem", lineHeight: 1.6, margin: 0 }}>"{t.text}"</p>
               <div style={{ marginTop: "0.75rem" }}>{"⭐⭐⭐⭐⭐"}</div>
@@ -117,7 +117,8 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <section style={{ padding: "5rem 1.5rem", textAlign: "center", background: "radial-gradient(ellipse at center, rgba(124,58,237,0.2) 0%, transparent 70%)" }}>
+      {/* CTA */}
+      <section style={{ padding: "5rem 1.5rem", textAlign: "center", background: "var(--bg-secondary)" }}>
         <h2 style={{ fontSize: "2.5rem", fontWeight: 900, marginBottom: "1rem" }}>Prêt à découvrir votre voie ?</h2>
         <p style={{ color: "var(--text-secondary)", fontSize: "1.1rem", marginBottom: "2rem" }}>Gratuit, sans inscription requise. Résultats en 15 minutes.</p>
         <button className="btn-primary pulse-glow" style={{ fontSize: "1.15rem", padding: "1rem 2.5rem" }} onClick={() => navigate("/quiz")}>
@@ -128,9 +129,9 @@ export default function LandingPage() {
       <footer style={{ padding: "2rem 1.5rem", borderTop: "1px solid var(--border)", textAlign: "center", color: "var(--text-secondary)", fontSize: "0.875rem" }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "0.5rem", marginBottom: "0.5rem" }}>
           <img src="/logo.png" alt="VoiePro" style={{ height: 24 }} />
-          <span style={{ fontWeight: 700 }}>VoiePro AI</span>
+          <span style={{ fontWeight: 700 }}>VoiePro</span>
         </div>
-        <p style={{ margin: 0 }}>© 2026 VoiePro AI — Orientation professionnelle intelligente</p>
+        <p style={{ margin: 0 }}>© 2026 VoiePro — Orientation professionnelle</p>
       </footer>
     </div>
   );

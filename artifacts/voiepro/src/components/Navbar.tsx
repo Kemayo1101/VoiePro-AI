@@ -26,7 +26,7 @@ export function Navbar() {
           onClick={() => navigate("/")}
         >
           <img src="/logo.png" alt="VoiePro" style={{ height: 36, width: 36, objectFit: "contain" }} />
-          <span style={{ fontWeight: 800, fontSize: "1.25rem", background: "linear-gradient(135deg,#7c3aed,#a855f7)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ fontWeight: 800, fontSize: "1.25rem", background: "var(--blue)" }}>
             VoiePro AI
           </span>
         </div>
@@ -50,7 +50,7 @@ export function Navbar() {
                 {user.photoURL ? (
                   <img src={user.photoURL} alt="Avatar" style={{ width: 32, height: 32, borderRadius: "50%", objectFit: "cover" }} />
                 ) : (
-                  <div style={{ width: 32, height: 32, borderRadius: "50%", background: "linear-gradient(135deg,#7c3aed,#a855f7)", display: "flex", alignItems: "center", justifyContent: "center", color: "white", fontWeight: 700, fontSize: "0.875rem" }}>
+                  <div style={{ width: 32, height: 32, borderRadius: "50%", background: "var(--blue)", display: "flex", alignItems: "center", justifyContent: "center", color: "white", fontWeight: 700, fontSize: "0.875rem" }}>
                     {(user.displayName ?? user.email ?? "U")[0].toUpperCase()}
                   </div>
                 )}
