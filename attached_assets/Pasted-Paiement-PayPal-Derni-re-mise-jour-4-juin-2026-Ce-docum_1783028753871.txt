@@ -1,0 +1,1507 @@
+Paiement PayPal
+Dernière mise à jour : 4 juin 2026
+
+Ce document décrit le processus de paiement PayPal et présente des exemples d'utilisation.
+
+Qu'est-ce qu'un flux de paiement PayPal ?
+
+Un acheteur suivant le processus de paiement PayPal possède un compte PayPal et utilise des méthodes de paiement telles que PayPal, Venmo, les cartes de débit et de crédit pour régler sa commande :
+
+Les acheteurs savent que PayPal traite leurs paiements.
+Les acheteurs peuvent régler leur commande en utilisant n'importe quel mode de paiement associé à PayPal.
+Les moyens de paiement pour ces commandes peuvent être PayPal, Venmo, PayPal Pay Later, une carte de débit ou une carte de crédit.
+API Orders v2, aperçu du flux de paiement PayPal
+
+Paiement PayPal
+
+Découvrez plus d'informations sur le processus de paiement PayPal .
+
+Flux de l'API de commandes utilisant PayPal Checkout pour payer avec PayPal
+
+Cette section utilise PayPal comme source de paiement pour illustrer les flux possibles de l'API Orders v2 dans une intégration PayPal Checkout.
+
+Remarque : Tous les points de terminaison de l’API Orders v2 sont conçus pour les marchands et les partenaires. Le payeur n’intervient que lors des étapes d’approbation ou d’action requise par le payeur.
+
+Vous devez fournir un identifiant intentlors de la création de la commande. Vous pouvez choisir CAPTUREentreAUTHORIZE :
+
+CAPTUREUtilisez cette intention pour encaisser un paiement immédiatement après l'approbation de l'achat par l'acheteur.
+AUTHORIZEUtilisez cette option pour autoriser les fonds de l'acheteur avant d'encaisser le paiement et de finaliser la vente ultérieurement. L'autorisation bloque les fonds pendant 29 jours.
+API Orders v2, flux de paiement PayPal détaillé
+
+API de commandes PayPal : flux de paiement pour les sites web marchands
+
+Processus de commande en plusieurs étapes avec PayPal Checkout
+
+Il existe 3 façons différentes d'effectuer un paiement via PayPal Checkout :
+
+Paiement PayPal avec la source de paiement dans une demande de création de commande
+
+Créer la commande : transmettre les données payment_sourcedans la charge utile.
+Action requise du payeur : rediriger le payeur vers la page « Vérifier votre achat » .
+Capturer ou autoriser le paiement.
+Configurer le suivi des expéditions de marchandises physiques.
+PayPal Checkout avec le point de terminaison de confirmation de la source de paiement
+
+Créez la commande.
+Confirmez la source du paiement : transmettez-la payment_sourcedans la charge utile.
+Action requise du payeur : rediriger le payeur vers la page « Vérifier votre achat » .
+Ordre de capture.
+Configurer le suivi des expéditions de marchandises physiques.
+Paiement PayPal avec le point de terminaison d'autorisation de commande
+
+Créez la commande.
+
+Action requise du payeur : rediriger le payeur vers la page « Vérifier votre achat » .
+Autoriser la commande.
+Capturez le paiement.
+Configurer le suivi des expéditions de marchandises physiques.
+Autres points de terminaison d'API
+
+Obtenir les détails de la commande.
+Mettre à jour les détails de la commande.
+Remarque : Une fois votre commande créée, vous disposez de 3 heures pour la saisir ou la modifier. Elle restera en CREATEDattente pendant 3 heures seulement. Vous pouvez prolonger ce délai jusqu’à 72 heures selon vos besoins. Contactez votre responsable technique pour plus d’informations.
+
+Informez-vous avant de coder
+
+Si vous êtes un nouvel utilisateur et que vous souhaitez savoir où obtenir votre jeton d'accès, comment utiliser la suite d'API et obtenir tous les détails de configuration de Postman, consultez la section « Démarrer avec les API REST de PayPal » .
+
+Consultez la collection Postman de PayPal pour obtenir les dernières données de l'API Orders v2.
+
+Remarque : configurez votre serveur pour qu’il appelle l’API Orders v2 au lieu d’effectuer des appels directement depuis le navigateur ou le côté client.
+
+Exemple de requête de commande JSON 1 : Flux de commande en une seule étape
+
+Cet exemple utilise PayPal comme moyen de paiement pour la création d'une commande en plusieurs étapes. Lorsque l'acheteur choisit le mode de paiement sur la page « Vérifier votre paiement » et approuve l'achat, vous pouvez encaisser les fonds ou les autoriser ultérieurement, selon l'intention que vous avez définie lors de la création de la commande.
+
+Étape 1 : Créer une commande
+
+Définissez la commande intentsur AUTHORIZEou CAPTURE. Une requête réussie renvoie un 200 OKcode d'état HTTPS avec un payer-action-requiredstatut de commande. Les exemples de code suivants illustrent les intentions AUTHORIZEet .CAPTURE
+
+Exemple de requête de création de commande avec intention d'AUTORISATION
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{
+    "intent": "AUTHORIZE",
+    "purchase_units": [
+        {
+            "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+            "amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+            }
+        }
+    ],
+    "payment_source": {
+        "paypal": {
+            "address": {
+                "address_line_1": "2211 N First Street",
+                "address_line_2": "17.3.160",
+                "admin_area_1": "CA",
+                "admin_area_2": "San Jose",
+                "postal_code": "95131",
+                "country_code": "US"
+            },
+            "email_address":"payer@example.com",
+            "payment_method_preference": "IMMEDIATE_PAYMENT_REQUIRED",
+            "experience_context": {
+                "return_url": "https://example.com/returnUrl",
+                "cancel_url": "https://example.com/cancelUrl"
+            }
+        }
+    }
+}'
+Exemple de réponse de création de commande avec intention d'AUTORISATION
+
+
+{
+  "id": "ORDER-ID",
+  "status": "PAYER_ACTION_REQUIRED",
+  "payment_source": {
+    "paypal": {
+      "email_address": "payer@example.com",
+      "address": {
+        "address_line_1": "2211 N First Street",
+        "address_line_2": "17.3.160",
+        "admin_area_2": "San Jose",
+        "admin_area_1": "CA",
+        "postal_code": "95131",
+        "country_code": "US"
+      }
+    }
+  },
+  "payer": {
+    "email_address": "payer@example.com",
+    "address": {
+      "address_line_1": "2211 N First Street",
+      "address_line_2": "17.3.160",
+      "admin_area_2": "San Jose",
+      "admin_area_1": "CA",
+      "postal_code": "95131",
+      "country_code": "US"
+    }
+  },
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/0KD30046EH157382X",
+      "rel": "self",
+      "method": "GET"
+    },
+    {
+      "href": "https://www.sandbox.paypal.com/checkoutnow?token=0KD30046EH157382X",
+      "rel": "payer-action",
+      "method": "GET"
+    }
+  ]
+}
+Exemple de demande de création de commande avec capture d'intention
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{
+    "intent": "CAPTURE",
+    "purchase_units": [
+        {
+            "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+            "amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+            }
+        }
+    ],
+    "payment_source": {
+        "paypal": {
+            "address": {
+                "address_line_1": "2211 N First Street",
+                "address_line_2": "17.3.160",
+                "admin_area_1": "CA",
+                "admin_area_2": "San Jose",
+                "postal_code": "95131",
+                "country_code": "US"
+            },
+            "email_address":"payer@example.com",
+            "payment_method_preference": "IMMEDIATE_PAYMENT_REQUIRED",
+            "experience_context": {
+                "return_url": "https://example.com/returnUrl",
+                "cancel_url": "https://example.com/cancelUrl"
+            }
+        }
+    }
+}'
+Exemple de réponse de création de commande avec capture d'intention
+
+
+{
+  "id": "0KD30046EH157382X",
+  "status": "PAYER_ACTION_REQUIRED",
+  "payment_source": {
+    "paypal": {
+      "email_address": "payer@example.com",
+      "address": {
+        "address_line_1": "2211 N First Street",
+        "address_line_2": "17.3.160",
+        "admin_area_2": "San Jose",
+        "admin_area_1": "CA",
+        "postal_code": "95131",
+        "country_code": "US"
+      }
+    }
+  },
+  "payer": {
+    "email_address": "payer@example.com",
+    "address": {
+      "address_line_1": "2211 N First Street",
+      "address_line_2": "17.3.160",
+      "admin_area_2": "San Jose",
+      "admin_area_1": "CA",
+      "postal_code": "95131",
+      "country_code": "US"
+    }
+  },
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/0KD30046EH157382X",
+      "rel": "self",
+      "method": "GET"
+    },
+    {
+      "href": "https://www.sandbox.paypal.com/checkoutnow?token=0KD30046EH157382X",
+      "rel": "payer-action",
+      "method": "GET"
+    }
+  ]
+}
+Inclure les détails d'expédition
+
+Gérez les détails d'expédition d'une commande en les incluant shipping_preferencedans le champ experience_contextcorrespondant au mode de paiement défini dans l' payment_sourceobjet. Par exemple, payment_source.paypal.experience_context.shipping_preferenceou payment_source.venmo.experience_context.shipping_preference.
+
+Ce shipping_preferenceparamètre accepte 3 options :
+
+Utiliser l'adresse de livraison PayPal de l'acheteur (par défaut) : si vous définissez ce shipping_preferenceparamètre sur « true » GET_FROM_FILE, PayPal utilise directement l'adresse de livraison de l'acheteur enregistrée sur son compte PayPal. Il s'agit de l'option par défaut lorsqu'aucune shipping_preferencevaleur n'est spécifiée.
+Demander l'adresse à l'acheteur : Si vous disposez de l'adresse de l'acheteur lors de la création de la commande et souhaitez l'inclure dans la requête, ajoutez le shipping_preferencechamp correspondant payment_source.paypal.experience_contextet définissez sa valeur SET_FROM_PROVIDER. Vous devrez ensuite transmettre cette adresse dans la purchase_unitssection « Adresse de livraison » de la requête. L' exemple de requête de livraison ci-dessous illustre comment inclure l'adresse de livraison. Important : les acheteurs ne peuvent pas modifier cette adresse sur PayPal.
+Pas d'expédition : pour les biens numériques ou les cartes-cadeaux sans adresse de livraison physique, définissez le shipping_preferenceparamètre sur NO_SHIPPING.
+Consultez l' API Orders v2 pour plus d'informations.
+
+Demande d'expédition d'échantillon
+
+Cet exemple de requête transmet les détails d'expédition en utilisant l' purchase_units.shippingobjet.
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{
+    "intent": "CAPTURE",
+    "purchase_units": [
+        {
+            "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+            "amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+            },
+             "shipping": {
+                "name": {
+                  "full_name": "Firstname Lastname"
+                },
+                "address": {
+                  "address_line_1": "2211 N First Street",
+                  "address_line_2": "Building 17",
+                  "admin_area_2": "San Jose",
+                  "admin_area_1": "CA",
+                  "postal_code": "95131",
+                  "country_code": "US"
+                }
+           }
+        }
+    ],
+    "payment_source": {
+        "paypal": {
+            "address": {
+                "address_line_1": "2211 N First Street",
+                "address_line_2": "17.3.160",
+                "admin_area_1": "CA",
+                "admin_area_2": "San Jose",
+                "postal_code": "95131",
+                "country_code": "US"
+            },
+            "email_address":"payer@example.com",
+            "payment_method_preference": "IMMEDIATE_PAYMENT_REQUIRED",
+            "experience_context": {
+                "return_url": "https://example.com/returnUrl",
+                "cancel_url": "https://example.com/cancelUrl",
+                "shipping_preference": "SET_FROM_PROVIDER"
+            }
+        }
+    }
+}'
+Étape 2 : Approbation de l'acheteur
+
+Une fois la commande créée, redirigez l'acheteur vers la page RYP. La réponse de l'API de création de commande transmet l'URL de la page RYP sous forme de lien HATEOS à l'aide du payer-actionparamètre indiqué dans la linkssection correspondante.
+
+Approbation de l'acheteur
+
+Remarque : Cette capture d'écran est fournie à titre indicatif uniquement.
+Lorsque l'acheteur sélectionne « Continuer la vérification de la commande » , il sera redirigé vers l'URL indiquée return_urldans l' experience_contextobjet. Remplacez-la par l'URL de la page où l'acheteur :
+
+Affiche le montant final de la commande.
+Examine leur commande finale.
+L'option « Continuer la vérification de la commande » est le comportement par défaut. Si vous connaissez le montant final de la commande dès sa création (frais de port et taxes inclus) et que vous ne prévoyez pas de la modifier ultérieurement, utilisez cette PAY_NOWoption pour finaliser le paiement en une seule étape, sans intervention supplémentaire de l'acheteur sur le site marchand.
+
+Configurez cette option dans paypal.experience_context.user_action:
+
+CONTINUEest la valeur par défaut pour user_action.
+Choisissez cette option PAY_NOWsi vous connaissez le montant final avant que l'acheteur n'atteigne la première page d'avis.
+Étape 3 : Autoriser ou capturer la commande
+
+Les requêtes API d'autorisation et de capture acceptent toutes deux payment_sourceun paramètre en entrée, mais celui-ci est facultatif. Consultez l'exemple de charge utile de création de commande ci-dessus pour connaître la source de paiement. En savoir plus sur les requêtes d'autorisation et de capture .
+
+Ordre de capture
+
+Une fois la commande créée et l'achat approuvé par le payeur, capturez-la en envoyant une POSTrequête et l'identifiant de la commande au /v2/checkout/orders/ORDER-ID/capturepoint de terminaison. L'exemple de requête et de réponse suivant illustre le résultat de l'envoi d'une requête de capture de commande sans corps de requête :
+
+Demande de capture d'échantillon
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID/capture"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{}'
+Réponse à l'ordre de capture d'échantillon
+
+
+{
+  "id": "0KD30046EH157382X",
+  "intent": "CAPTURE",
+  "status": "COMPLETED",
+  "payment_source": {
+    "paypal": {
+      "email_address": "payer@example.com",
+      "account_id": "PAYER-ID",
+      "account_status": "UNVERIFIED",
+      "name": {
+        "given_name": "Firstname",
+        "surname": "Lastname"
+      },
+      "address": {
+        "address_line_1": "2211 N First Street",
+        "address_line_2": "17.3.160",
+        "admin_area_2": "San Jose",
+        "admin_area_1": "CA",
+        "postal_code": "95131",
+        "country_code": "US"
+      }
+    }
+  },
+  "purchase_units": [
+    {
+      "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+      "amount": {
+        "currency_code": "USD",
+        "value": "100.00"
+      },
+      "payee": {
+        "email_address": "payee@example.com",
+        "merchant_id": "MERCHANT-ID"
+      },
+      "soft_descriptor": "PAYPAL *TEST STORE",
+      "shipping": {
+        "name": {
+          "full_name": "Firstname Lastname"
+        },
+        "address": {
+          "address_line_1": "123 Main St.",
+          "admin_area_1": "CA",
+          "admin_area_2": "Anytown",
+          "postal_code": "12345",
+          "country_code": "US"
+        }
+      },
+      "payments": {
+        "captures": [
+          {
+            "id": "CAPTURE-ID",
+            "status": "COMPLETED",
+            "amount": {
+              "currency_code": "USD",
+              "value": "100.00"
+            },
+            "final_capture": true,
+            "seller_protection": {
+              "status": "ELIGIBLE",
+              "dispute_categories": [
+                "ITEM_NOT_RECEIVED",
+                "UNAUTHORIZED_TRANSACTION"
+              ]
+            },
+            "seller_receivable_breakdown": {
+              "gross_amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+              },
+              "paypal_fee": {
+                "currency_code": "USD",
+                "value": "3.98"
+              },
+              "net_amount": {
+                "currency_code": "USD",
+                "value": "96.02"
+              }
+            },
+            "links": [
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID",
+                "rel": "self",
+                "method": "GET"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID/refund",
+                "rel": "refund",
+                "method": "POST"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+                "rel": "up",
+                "method": "GET"
+              }
+            ],
+            "create_time": "2024-03-15T20:41:04Z",
+            "update_time": "2024-03-15T20:41:04Z"
+          }
+        ]
+      }
+    }
+  ],
+  "payer": {
+    "name": {
+      "given_name": "Firstname",
+      "surname": "Lastname"
+    },
+    "email_address": "payer@example.com",
+    "payer_id": "PAYER-ID",
+    "address": {
+      "address_line_1": "123 Main St.",
+      "admin_area_1": "CA",
+      "admin_area_2": "Anytown",
+      "postal_code": "12345",
+      "country_code": "US"
+    }
+  },
+  "create_time": "2024-03-15T19:57:25Z",
+  "update_time": "2024-03-15T20:41:04Z",
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    }
+  ]
+}
+Autoriser la commande avec intention d'AUTORISER
+
+Une fois la commande créée, appelez le point de terminaison « Autoriser le paiement pour la commande » de l’API Orders v2 en transmettant l’ID de la commande dans une POSTrequête /v2/checkout/orders/ORDER-ID/authorize. L’exemple de requête et de réponse suivant illustre le résultat de l’appel au point de terminaison « Autoriser la commande » sans corps de requête :
+
+Exemple de demande d'autorisation de commande avec intention d'AUTORISER
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID/authorize"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{}'
+Exemple de réponse à une demande d'autorisation avec intention d'AUTORISER
+
+
+{
+  "id": "ORDER-ID",
+  "intent": "AUTHORIZE",
+  "status": "COMPLETED",
+  "payment_source": {
+    "paypal": {
+      "email_address": "payer@example.com",
+      "account_id": "PAYER-ID",
+      "account_status": "UNVERIFIED",
+      "name": {
+        "given_name": "Firstname",
+        "surname": "Lastname"
+      },
+      "address": {
+        "address_line_1": "2211 N First Street",
+        "address_line_2": "17.3.160",
+        "admin_area_2": "San Jose",
+        "admin_area_1": "CA",
+        "postal_code": "95131",
+        "country_code": "US"
+      }
+    }
+  },
+  "purchase_units": [
+    {
+      "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+      "amount": {
+        "currency_code": "USD",
+        "value": "100.00"
+      },
+      "payee": {
+        "email_address": "payee@example.com",
+        "merchant_id": "MERCHANT-ID"
+      },
+      "soft_descriptor": "PAYPAL *TEST STORE",
+      "shipping": {
+        "name": {
+          "full_name": "Firstname Lastname"
+        },
+        "address": {
+          "address_line_1": "2211 North First Street",
+          "admin_area_2": "San Jose",
+          "admin_area_1": "CA",
+          "postal_code": "95131",
+          "country_code": "US"
+        }
+      },
+      "payments": {
+        "authorizations": [
+          {
+            "status": "CREATED",
+            "id": "AUTHORIZATION-ID",
+            "amount": {
+              "currency_code": "USD",
+              "value": "100.00"
+            },
+            "seller_protection": {
+              "status": "ELIGIBLE",
+              "dispute_categories": [
+                "ITEM_NOT_RECEIVED",
+                "UNAUTHORIZED_TRANSACTION"
+              ]
+            },
+            "expiration_time": "2024-04-13T20:57:44Z",
+            "links": [
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID",
+                "rel": "self",
+                "method": "GET"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID/capture",
+                "rel": "capture",
+                "method": "POST"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID/void",
+                "rel": "void",
+                "method": "POST"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID/reauthorize",
+                "rel": "reauthorize",
+                "method": "POST"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+                "rel": "up",
+                "method": "GET"
+              }
+            ],
+            "create_time": "2024-03-15T20:57:44Z",
+            "update_time": "2024-03-15T20:57:44Z"
+          }
+        ]
+      }
+    }
+  ],
+  "payer": {
+    "name": {
+      "given_name": "Firstname",
+      "surname": "Lastname"
+    },
+    "email_address": "payer@example.com",
+    "payer_id": "PAYER-ID",
+    "address": {
+      "address_line_1": "123 Main St.",
+      "admin_area_1": "CA",
+      "admin_area_2": "Anytown",
+      "postal_code": "12345",
+      "country_code": "US"
+    }
+  },
+  "create_time": "2024-03-15T20:54:21Z",
+  "update_time": "2024-03-15T20:57:44Z",
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    }
+  ]
+}
+L'autorisation nécessite une étape supplémentaire pour finaliser le paiement.
+
+Finalisez le processus d'autorisation et la transaction en envoyant une POSTrequête à l'API Payments v2 afin v2/payments/authorizations/AUTHORIZATION-ID/captured'appeler le point de terminaison de capture des paiements autorisés . Cette étape déclenche un appel à la passerelle de paiement pour capturer le paiement.
+
+Remarque : Vous pouvez autoriser la totalité ou une partie du montant. Pour autoriser un paiement partiel, indiquez le montant dans la requête. Pour plus d’informations, consultez le point de terminaison « Capture des paiements autorisés » de l’API Payments v2.
+
+L'exemple de requête et de réponse suivant illustre le résultat de l'appel du point de terminaison de l'API de capture sans corps de requête.
+
+Remarque : La capture des paiements ne correspond pas à l'appel de capture des commandes.
+Demande de capture d'échantillon autorisée
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID/capture"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{}'
+Réponse à la commande autorisée de capture d'échantillon
+
+
+{
+  "id": "AUTHORIZATION-ID",
+  "amount": {
+    "currency_code": "USD",
+    "value": "100.00"
+  },
+  "final_capture": true,
+  "seller_protection": {
+    "status": "ELIGIBLE",
+    "dispute_categories": ["ITEM_NOT_RECEIVED", "UNAUTHORIZED_TRANSACTION"]
+  },
+  "seller_receivable_breakdown": {
+    "gross_amount": {
+      "currency_code": "USD",
+      "value": "100.00"
+    },
+    "paypal_fee": {
+      "currency_code": "USD",
+      "value": "3.98"
+    },
+    "net_amount": {
+      "currency_code": "USD",
+      "value": "96.02"
+    },
+    "exchange_rate": {}
+  },
+  "status": "COMPLETED",
+  "create_time": "2024-03-15T20:59:52Z",
+  "update_time": "2024-03-15T20:59:52Z",
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID",
+      "rel": "self",
+      "method": "GET"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID/refund",
+      "rel": "refund",
+      "method": "POST"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID",
+      "rel": "up",
+      "method": "GET"
+    }
+  ]
+}
+Étape 4 : Suivi de l'expédition
+
+Si votre commande contient des biens physiques, vous pouvez utiliser l'API de suivi des expéditions pour ajouter des informations de suivi à vos colis, telles que le transporteur, l'article et les détails SKU.
+
+Si la valeur intentest définie sur CAPTURE, remplacez-la CAPTURE-IDpar le payments.captures.idchamp qui se trouve dans la réponse API de la capture de commande.
+Si la valeur intentest définie sur AUTHORIZE, remplacez-la CAPTURE-IDpar le champ ID trouvé dans la réponse de l'API de capture de paiement, et non par l'appel de capture de l'API de commande.
+Ce capture_idchamp est automatiquement rempli si vous utilisez la collection PayPal Postman.
+
+Remarque : Consultez le point de terminaison « Ajouter des informations de suivi pour une commande » de l’API Orders v2 pour plus d’informations sur chaque champ de la charge utile.
+
+demande de suivi d'envoi d'échantillon
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID/track"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{
+  "capture_id": "CAPTURE-ID",
+  "tracking_number": "TRACKING-ID",
+  "carrier": "FEDEX",
+  "notify_payer": true,
+  "items": [
+    {
+      "name": "T-Shirt",
+      "sku": "sku02",
+      "quantity": "1",
+      "upc": {
+        "type": "UPC-A",
+        "code": "upc001"
+      },
+      "image_url": "https://www.example.com/example.jpg",
+      "url": "https://www.example.com/example"
+    }
+  ]
+}'
+Réponse de suivi d'envoi d'échantillon
+
+
+{
+  "id": "ORDER-ID",
+  "intent": "CAPTURE",
+  "status": "COMPLETED",
+  "payment_source": {
+    "paypal": {
+      "email_address": "payer@example.com",
+      "account_id": "PAYER-ID",
+      "account_status": "UNVERIFIED",
+      "name": {
+        "given_name": "Firstname",
+        "surname": "Lastname"
+      },
+      "address": {
+        "address_line_1": "2211 N First Street",
+        "address_line_2": "17.3.160",
+        "admin_area_2": "San Jose",
+        "admin_area_1": "CA",
+        "postal_code": "95131",
+        "country_code": "US"
+      }
+    }
+  },
+  "purchase_units": [
+    {
+      "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+      "amount": {
+        "currency_code": "USD",
+        "value": "100.00"
+      },
+      "payee": {
+        "email_address": "payee@example.com",
+        "merchant_id": "MERCHANT-ID"
+      },
+      "soft_descriptor": "PAYPAL *TEST STORE",
+      "shipping": {
+        "name": {
+          "full_name": "Firstname Lastname"
+        },
+        "address": {
+          "address_line_1": "123 Main St.",
+          "admin_area_1": "CA",
+          "admin_area_2": "Anytown",
+          "postal_code": "12345",
+          "country_code": "US"
+        },
+        "trackers": [
+          {
+            "id": "TRACKING-ID",
+            "items": [
+              {
+                "name": "T-Shirt",
+                "sku": "sku02",
+                "quantity": "1",
+                "image_url": "https://www.example.com/example.jpg",
+                "upc": {
+                  "type": "UPC-A",
+                  "code": "upc001"
+                },
+                "url": "https://www.example.com/example"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+                "rel": "up",
+                "method": "GET"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID/trackers/TRACKING-ID",
+                "rel": "update",
+                "method": "PATCH"
+              }
+            ],
+            "status": "SHIPPED"
+          }
+        ]
+      },
+      "payments": {
+        "captures": [
+          {
+            "id": "CAPTURE-ID",
+            "status": "COMPLETED",
+            "amount": {
+              "currency_code": "USD",
+              "value": "100.00"
+            },
+            "final_capture": true,
+            "seller_protection": {
+              "status": "ELIGIBLE",
+              "dispute_categories": [
+                "ITEM_NOT_RECEIVED",
+                "UNAUTHORIZED_TRANSACTION"
+              ]
+            },
+            "seller_receivable_breakdown": {
+              "gross_amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+              },
+              "paypal_fee": {
+                "currency_code": "USD",
+                "value": "3.98"
+              },
+              "net_amount": {
+                "currency_code": "USD",
+                "value": "96.02"
+              }
+            },
+            "links": [
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID",
+                "rel": "self",
+                "method": "GET"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID/refund",
+                "rel": "refund",
+                "method": "POST"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+                "rel": "up",
+                "method": "GET"
+              }
+            ],
+            "create_time": "2024-03-15T21:14:36Z",
+            "update_time": "2024-03-15T21:14:36Z"
+          }
+        ]
+      }
+    }
+  ],
+  "payer": {
+    "name": {
+      "given_name": "Firstname",
+      "surname": "Lastname"
+    },
+    "email_address": "payer@example.com",
+    "payer_id": "PAYER-ID",
+    "address": {
+      "address_line_1": "2211 N First Street",
+      "address_line_2": "17.3.160",
+      "admin_area_2": "San Jose",
+      "admin_area_1": "CA",
+      "postal_code": "95131",
+      "country_code": "US"
+    }
+  },
+  "create_time": "2024-03-15T21:14:07Z",
+  "update_time": "2024-03-15T21:14:36Z",
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    }
+  ]
+}
+Remarque : Consultez la section Intégrer le suivi des colis pour plus de détails sur l’ajout de numéros de suivi de colis à vos commandes avec l’API Orders v2.
+
+Étape 5 : Afficher les détails de la commande
+
+Vous pouvez obtenir les détails d'une commande à tout moment en envoyant un GETappel au point de terminaison Show order details de l'API Orders v2.
+
+Cet exemple de code inclut un jeton d'autorisation :
+
+Exemple de demande de détails de commande avec autorisation
+
+
+curl -v -X GET "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID" \
+-H 'Authorization: Bearer ACCESS-TOKEN'
+Exemple de réponse avec autorisation pour l'affichage des détails de la commande
+
+
+{
+  "id": "ORDER-ID",
+  "intent": "AUTHORIZE",
+  "status": "COMPLETED",
+  "payment_source": {
+    "paypal": {
+      "email_address": "payer@example.com",
+      "account_id": "PAYER-ID",
+      "account_status": "UNVERIFIED",
+      "name": {
+        "given_name": "Firstname",
+        "surname": "Lastname"
+      },
+      "address": {
+        "address_line_1": "123 Main St.",
+        "admin_area_1": "CA",
+        "admin_area_2": "Anytown",
+        "postal_code": "12345",
+        "country_code": "US"
+      }
+    }
+  },
+  "purchase_units": [
+    {
+      "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+      "amount": {
+        "currency_code": "USD",
+        "value": "100.00"
+      },
+      "payee": {
+        "email_address": "payee@example.com",
+        "merchant_id": "MERCHANT-ID"
+      },
+      "soft_descriptor": "PAYPAL *TEST STORE",
+      "shipping": {
+        "name": {
+          "full_name": "Firstname Lastname"
+        },
+        "address": {
+          "address_line_1": "123 Main St.",
+          "admin_area_1": "CA",
+          "admin_area_2": "Anytown",
+          "postal_code": "12345",
+          "country_code": "US"
+        }
+      },
+      "payments": {
+        "authorizations": [
+          {
+            "status": "CAPTURED",
+            "id": "AUTHORIZATION-ID",
+            "amount": {
+              "currency_code": "USD",
+              "value": "100.00"
+            },
+            "seller_protection": {
+              "status": "ELIGIBLE",
+              "dispute_categories": [
+                "ITEM_NOT_RECEIVED",
+                "UNAUTHORIZED_TRANSACTION"
+              ]
+            },
+            "expiration_time": "2024-04-13T20:57:44Z",
+            "links": [
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID",
+                "rel": "self",
+                "method": "GET"
+              },
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID/capture",
+                "rel": "capture",
+                "method": "POST"
+              },
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID/void",
+                "rel": "void",
+                "method": "POST"
+              },
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID/reauthorize",
+                "rel": "reauthorize",
+                "method": "POST"
+              },
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+                "rel": "up",
+                "method": "GET"
+              }
+            ],
+            "create_time": "2024-03-15T20:57:44Z",
+            "update_time": "2024-03-15T20:59:52Z"
+          }
+        ],
+        "captures": [
+          {
+            "id": "CAPTURE-ID",
+            "status": "COMPLETED",
+            "amount": {
+              "currency_code": "USD",
+              "value": "100.00"
+            },
+            "final_capture": true,
+            "disbursement_mode": "INSTANT",
+            "seller_protection": {
+              "status": "ELIGIBLE",
+              "dispute_categories": [
+                "ITEM_NOT_RECEIVED",
+                "UNAUTHORIZED_TRANSACTION"
+              ]
+            },
+            "seller_receivable_breakdown": {
+              "gross_amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+              },
+              "paypal_fee": {
+                "currency_code": "USD",
+                "value": "3.98"
+              },
+              "net_amount": {
+                "currency_code": "USD",
+                "value": "96.02"
+              }
+            },
+            "links": [
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID",
+                "rel": "self",
+                "method": "GET"
+              },
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID/refund",
+                "rel": "refund",
+                "method": "POST"
+              },
+              {
+                "href": "https://api-m.sandbox.paypal.com/v2/payments/authorizations/AUTHORIZATION-ID",
+                "rel": "up",
+                "method": "GET"
+              }
+            ],
+            "create_time": "2024-03-15T20:59:52Z",
+            "update_time": "2024-03-15T20:59:52Z"
+          }
+        ]
+      }
+    }
+  ],
+  "payer": {
+    "name": {
+      "given_name": "Firstname",
+      "surname": "Lastname"
+    },
+    "email_address": "payer@example.com",
+    "payer_id": "PAYER-ID",
+    "address": {
+      "address_line_1": "123 Main St.",
+      "admin_area_1": "CA",
+      "admin_area_2": "Anytown",
+      "postal_code": "12345",
+      "country_code": "US"
+    }
+  },
+  "create_time": "2024-03-15T20:54:21Z",
+  "update_time": "2024-03-15T20:59:52Z",
+  "links": [
+    {
+      "href": "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    }
+  ]
+}
+Exemple de requête de commande JSON 2 : Flux de commande en plusieurs étapes avec point de terminaison de l’API de confirmation de commande
+
+Cet exemple illustre également la création d'une commande en plusieurs étapes avec PayPal comme moyen de paiement. Contrairement à l'exemple précédent, vous pouvez créer une commande sans renseigner de source de paiement. Lorsque l'acheteur choisit le mode de paiement sur la page RYP et approuve l'achat, vous pouvez confirmer son intention de payer, encaisser les fonds ou les autoriser ultérieurement, selon l'option choisie lors de la création de la commande.
+
+Étape 1 : Créer une commande
+
+Définissez la commande intentsur CAPTURE. Une requête de capture de commande réussie renvoie un 201 Createdcode d'état HTTPS :
+
+Demande de capture d'échantillon
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '
+{
+    "intent": "CAPTURE",
+    "purchase_units": [
+        {
+            "items": [
+                {
+                    "name": "T-Shirt",
+                    "description": "Green XL",
+                    "quantity": "1",
+                    "unit_amount": {
+                        "currency_code": "USD",
+                        "value": "100.00"
+                    }
+                }
+            ],
+            "amount": {
+                "currency_code": "USD",
+                "value": "100.00",
+                "breakdown": {
+                    "item_total": {
+                        "currency_code": "USD",
+                        "value": "100.00"
+                    }
+                }
+            }
+        }
+    ]
+}'
+Réponse à l'ordre de capture d'échantillon
+
+
+{
+  "id": "ORDER-ID",
+  "status": "CREATED",
+  "create_time": "2024-03-20T16:38:38Z",
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    },
+    {
+      "href": "https://www.sandbox.paypal.com/checkoutnow?token=ORDER-ID",
+      "rel": "approve",
+      "method": "GET"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "update",
+      "method": "PATCH"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID/capture",
+      "rel": "capture",
+      "method": "POST"
+    }
+  ]
+}
+Étape 2 : Confirmer le paiement
+
+L'acheteur peut confirmer son intention de régler la commande en utilisant PayPal Checkout comme moyen de paiement : en l'occurrence, PayPal.
+
+Remarque : Ce payment_sourceparamètre est obligatoire.
+Exemple de demande de confirmation de paiement
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID/confirm-payment-source"
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '
+{
+  "payment_source": {
+    "paypal": {
+      "experience_context": {
+        "payment_method_preference": "IMMEDIATE_PAYMENT_REQUIRED",
+        "email_address": "payer@example.com",
+        "brand_name": "EXAMPLE INC",
+        "locale": "en-US",
+        "landing_page": "LOGIN",
+        "shipping_preference": "GET_FROM_FILE",
+        "user_action": "PAY_NOW",
+        "return_url": "https://example.com/returnUrl",
+        "cancel_url": "https://example.com/cancelUrl"
+      }
+    }
+  }
+}'
+Exemple de réponse de confirmation de paiement
+
+
+{
+  "id": "ORDER-ID",
+  "intent": "CAPTURE",
+  "status": "PAYER_ACTION_REQUIRED",
+  "payment_source": {
+    "paypal": {}
+  },
+  "purchase_units": [
+    {
+      "reference_id": "default",
+      "amount": {
+        "currency_code": "USD",
+        "value": "100.00",
+        "breakdown": {
+          "item_total": {
+            "currency_code": "USD",
+            "value": "100.00"
+          }
+        }
+      },
+      "payee": {
+        "email_address": "payee@example.com",
+        "merchant_id": "MERCHANT-ID",
+        "display_data": {
+          "brand_name": "EXAMPLE INC"
+        }
+      },
+      "items": [
+        {
+          "name": "T-Shirt",
+          "unit_amount": {
+            "currency_code": "USD",
+            "value": "100.00"
+          },
+          "quantity": "1",
+          "description": "Green XL"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    },
+    {
+      "href": "https://www.sandbox.paypal.com/checkoutnow?token=ORDER-ID",
+      "rel": "payer-action",
+      "method": "GET"
+    }
+  ]
+}
+Étape 3 : Approbation de l'acheteur
+
+À cette étape, l'acheteur approuve ou annule le paiement. Pour plus d'informations, veuillez consulter l'étape 2 : Approbation de l'acheteur, dans la section précédente « Exemple de requête de commande JSON 2 : Flux de commande en plusieurs étapes » .
+
+Étape 4 : Capturer le paiement
+
+La dernière étape pour finaliser la commande consiste à encaisser le paiement. Vous pouvez enregistrer une commande sans fournir d'informations sur le mode de paiement.
+
+Remarque : Si vous souhaitez offrir à l’acheteur la possibilité de modifier le mode de paiement après validation, vous pouvez transmettre les informations du nouveau mode de paiement via l’API Capture. Toutefois, une nouvelle validation de l’acheteur sera nécessaire, car il s’agit d’un mode de paiement différent.
+
+Demande de paiement pour la capture d'échantillons
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/ORDER-ID/capture"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{}'
+Exemple de réponse de paiement de capture
+
+
+{
+  "id": "ORDER-ID",
+  "intent": "CAPTURE",
+  "status": "COMPLETED",
+  "payment_source": {
+    "paypal": {
+      "email_address": "payer@example.com",
+      "account_id": "PAYER-ID",
+      "account_status": "UNVERIFIED",
+      "name": {
+        "given_name": "Firstname",
+        "surname": "Lastname"
+      },
+      "address": {
+        "country_code": "US"
+      }
+    }
+  },
+  "purchase_units": [
+    {
+      "reference_id": "default",
+      "amount": {
+        "currency_code": "USD",
+        "value": "100.00",
+        "breakdown": {
+          "item_total": {
+            "currency_code": "USD",
+            "value": "100.00"
+          },
+          "shipping": {
+            "currency_code": "USD",
+            "value": "0.00"
+          },
+          "handling": {
+            "currency_code": "USD",
+            "value": "0.00"
+          },
+          "insurance": {
+            "currency_code": "USD",
+            "value": "0.00"
+          },
+          "shipping_discount": {
+            "currency_code": "USD",
+            "value": "0.00"
+          }
+        }
+      },
+      "payee": {
+        "email_address": "payee@example.com",
+        "merchant_id": "MERCHANT-ID"
+      },
+      "description": "T-Shirt",
+      "soft_descriptor": "PAYPAL *TEST STORE",
+      "items": [
+        {
+          "name": "T-Shirt",
+          "unit_amount": {
+            "currency_code": "USD",
+            "value": "100.00"
+          },
+          "tax": {
+            "currency_code": "USD",
+            "value": "0.00"
+          },
+          "quantity": "1",
+          "description": "Green XL"
+        }
+      ],
+      "shipping": {
+        "name": {
+          "full_name": "Firstname Lastname"
+        },
+        "address": {
+          "address_line_1": "123 Main St.",
+          "admin_area_1": "CA",
+          "admin_area_2": "Anytown",
+          "postal_code": "12345",
+          "country_code": "US"
+        }
+      },
+      "payments": {
+        "captures": [
+          {
+            "id": "CAPTURE-ID",
+            "status": "COMPLETED",
+            "amount": {
+              "currency_code": "USD",
+              "value": "100.00"
+            },
+            "final_capture": true,
+            "seller_protection": {
+              "status": "ELIGIBLE",
+              "dispute_categories": [
+                "ITEM_NOT_RECEIVED",
+                "UNAUTHORIZED_TRANSACTION"
+              ]
+            },
+            "seller_receivable_breakdown": {
+              "gross_amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+              },
+              "paypal_fee": {
+                "currency_code": "USD",
+                "value": "3.98"
+              },
+              "net_amount": {
+                "currency_code": "USD",
+                "value": "96.02"
+              }
+            },
+            "links": [
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID",
+                "rel": "self",
+                "method": "GET"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/payments/captures/CAPTURE-ID/refund",
+                "rel": "refund",
+                "method": "POST"
+              },
+              {
+                "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+                "rel": "up",
+                "method": "GET"
+              }
+            ],
+            "create_time": "2024-03-20T16:47:58Z",
+            "update_time": "2024-03-20T16:47:58Z"
+          }
+        ]
+      }
+    }
+  ],
+  "payer": {
+    "name": {
+      "given_name": "Firstname",
+      "surname": "Lastname"
+    },
+    "email_address": "payer@example.com",
+    "payer_id": "PAYER-ID",
+    "address": {
+      "country_code": "US"
+    }
+  },
+  "create_time": "2024-03-20T16:38:38Z",
+  "update_time": "2024-03-20T16:47:58Z",
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    }
+  ]
+}
+Étape 5 : Suivi de l'expédition
+
+Si votre commande contient des produits physiques, vous pouvez utiliser l'API de suivi des expéditions pour ajouter des informations de suivi à vos colis, telles que le transporteur, l'article et la référence (SKU). Pour plus d'informations, consultez l'étape 4 : Suivi des expéditions dans la section précédente « Exemple de requête de commande JSON 2 : Flux de commande en plusieurs étapes » .
+
+Exemple de requête de commande JSON 3 : Flux de commande en plusieurs étapes avec l’API Authorize
+
+Ceci est similaire aux exemples précédents qui transmettent l'intention CAPTURE, mais vous devez utiliser l'un des points de terminaison de l'API Payments v2 pour finaliser la commande. Pour plus de détails, reportez-vous à l'exemple « Autoriser » de l' étape 3 : Autoriser ou capturer une commande dans la section précédente : Exemple de requête de commande JSON 2 : Flux de commande en plusieurs étapes .
+
+Étape 1 : Créer une commande
+
+Définissez la commande intentsur AUTHORIZE. Une requête de capture de commande réussie renvoie un 200 OKcode d'état HTTPS.
+
+Étape 2 : Approbation de l'acheteur
+
+À cette étape, l'acheteur approuve ou annule le paiement. Pour plus d'informations, veuillez consulter l'étape 2 : Approbation de l'acheteur, dans la section précédente « Exemple de requête de commande JSON 2 : Flux de commande en une seule étape » .
+
+Étape 3 : Autoriser la commande
+
+Une requête d'autorisation d'ordre accepte payment_sourcecomme entrée facultative, tout comme une requête de capture d'ordre.
+
+Exemple de demande d'autorisation de commande avec source de paiement
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '{
+    "intent": "AUTHORIZE",
+    "purchase_units": [
+        {
+            "reference_id": "d9f80740-38f0-11e8-b467-0ed5f89f718b",
+            "amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+            }
+        }
+    ],
+    "payment_source": {
+        "card": {
+            "number": "1111111111111111",
+             "expiry": "2028-12",
+             "name": "Firstname Lastname",
+            "billing_address": {
+                "address_line_1": "123 Main St.",
+                "admin_area_1": "CA",
+                "admin_area_2": "Anytown",
+                "postal_code": "12345",
+                "country_code": "US"
+            },
+            "attributes": {
+                "customer": {
+                    "email_address": "payer@example.com",
+                    "phone": {
+                        "phone_number": {
+                            "national_number": "5555555555"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}'
+Étape 4 : Capturer le paiement
+
+Capturez le paiement autorisé en appelant le point de terminaison de capture des paiements autorisés de l'API Payments v2 via une POSTrequête à /v2/payments/authorizations/AUTHORIZATION-ID/capture. Remplacez AUTHORIZATION-IDpar l'ID d'autorisation renvoyé à l'étape 3 : Autoriser la commande . Cette étape déclenche un appel à la passerelle de paiement pour capturer le paiement.
+
+Remarque : La capture des paiements n'est pas l'appel de capture de commande, et le corps de la requête n'est pas obligatoire.
+
+Étape 5 : Suivi de l'expédition
+
+Si votre commande contient des produits physiques, vous pouvez utiliser l'API de suivi des expéditions pour ajouter des informations de suivi à vos colis, telles que le transporteur, l'article et la référence (SKU). Pour plus d'informations, consultez l' étape 4 : Suivi des expéditions dans l' exemple de requête de commande JSON n° 2 : Flux de commande en plusieurs étapes .
+
+Exemple de requête de commande JSON n° 4 : Payer avec Venmo
+
+Les exemples et les procédures précédents utilisant PayPal comme moyen de paiement sont également valables pour Venmo. Utilisez les mêmes exemples de code, mais remplacez simplement «payment_source Venmo » par « Venmo ».
+
+Exemple de demande de création de commande via Venmo
+
+
+curl -v -X POST "https://api-m.sandbox.paypal.com/v2/checkout/orders/"
+-H 'Content-Type: application/json'
+-H 'Authorization: Bearer ACCESS-TOKEN'
+-d '
+{
+    "intent": "CAPTURE",
+    "purchase_units": [
+        {
+            "amount": {
+                "currency_code": "USD",
+                "value": "100.00"
+            }
+        }
+    ],
+    "payment_source": {
+        "venmo": {
+            "email_address": "payer@example.com",
+            "experience_context": {
+                "shipping_preference": "GET_FROM_FILE",
+                "brand_name": "EXAMPLE INC"
+            }
+        }
+    }
+}'
+Exemple de réponse à une commande via Venmo
+
+
+{
+  "id": "ORDER-ID",
+  "status": "PAYER_ACTION_REQUIRED",
+  "payment_source": {
+    "venmo": {
+      "email_address": "payer@example.com"
+    }
+  },
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v2/checkout/orders/ORDER-ID",
+      "rel": "self",
+      "method": "GET"
+    }
+  ]
+}

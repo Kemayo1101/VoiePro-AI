@@ -198,7 +198,7 @@ export default function PricingPage() {
         <h2 style={{ textAlign: "center", margin: "0 0 2rem", fontWeight: 800 }}>Questions fréquentes</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
           {[
-            { q: "Le paiement est-il sécurisé ?", r: "Oui. Tous les paiements sont traités via Jeko, notre partenaire de paiement sécurisé. Vos données bancaires ne nous parviennent jamais." },
+            { q: "Le paiement est-il sécurisé ?", r: "Oui. Tous les paiements sont traités via PayPal, l'un des leaders mondiaux du paiement sécurisé. Vous pouvez payer par carte bancaire ou compte PayPal. Vos données bancaires ne nous parviennent jamais." },
             { q: "Est-ce un abonnement ?", r: "Non ! Tous nos packs sont des paiements uniques. Vous achetez une fois et accédez aux données pour toujours." },
             { q: "Puis-je refaire le test ?", r: "Oui, vous pouvez refaire le test autant de fois que vous voulez. Chaque test génère une nouvelle analyse indépendante." },
             { q: "Les prix varient selon les pays ?", r: "Oui, nous adaptons les prix à votre devise locale pour rendre l'orientation accessible partout en Afrique et dans le monde." },
@@ -216,6 +216,7 @@ export default function PricingPage() {
           plan={selectedPlan}
           uid={user.uid}
           sessionId={undefined}
+          country={selectedCountry}
           onClose={() => setSelectedPlan(null)}
           onSuccess={() => { setSelectedPlan(null); if (user) api.get<{ planId: string }>(`/payments/subscription/${user.uid}`).then(setSubscription).catch(() => {}); }}
         />

@@ -5,6 +5,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider } from "@/contexts/AuthContext";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import LandingPage from "@/pages/LandingPage";
 import LoginPage from "@/pages/LoginPage";
 import QuizPage from "@/pages/QuizPage";
@@ -12,6 +13,8 @@ import ResultsPage from "@/pages/ResultsPage";
 import DashboardPage from "@/pages/DashboardPage";
 import PricingPage from "@/pages/PricingPage";
 import CareerDetailPage from "@/pages/CareerDetailPage";
+import CGUPage from "@/pages/CGUPage";
+import PrivacyPage from "@/pages/PrivacyPage";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient({
@@ -20,19 +23,24 @@ const queryClient = new QueryClient({
 
 function Router() {
   return (
-    <>
+    <div style={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
       <Navbar />
-      <Switch>
-        <Route path="/" component={LandingPage} />
-        <Route path="/login" component={LoginPage} />
-        <Route path="/quiz" component={QuizPage} />
-        <Route path="/results/:sessionId" component={ResultsPage} />
-        <Route path="/dashboard" component={DashboardPage} />
-        <Route path="/pricing" component={PricingPage} />
-        <Route path="/careers/:careerId" component={CareerDetailPage} />
-        <Route component={NotFound} />
-      </Switch>
-    </>
+      <main style={{ flex: 1 }}>
+        <Switch>
+          <Route path="/" component={LandingPage} />
+          <Route path="/login" component={LoginPage} />
+          <Route path="/quiz" component={QuizPage} />
+          <Route path="/results/:sessionId" component={ResultsPage} />
+          <Route path="/dashboard" component={DashboardPage} />
+          <Route path="/pricing" component={PricingPage} />
+          <Route path="/careers/:careerId" component={CareerDetailPage} />
+          <Route path="/cgu" component={CGUPage} />
+          <Route path="/confidentialite" component={PrivacyPage} />
+          <Route component={NotFound} />
+        </Switch>
+      </main>
+      <Footer />
+    </div>
   );
 }
 

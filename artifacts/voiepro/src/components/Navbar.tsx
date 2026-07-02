@@ -26,7 +26,7 @@ export function Navbar() {
           onClick={() => navigate("/")}
         >
           <img src="/logo.png" alt="VoiePro" style={{ height: 36, width: 36, objectFit: "contain" }} />
-          <span style={{ fontWeight: 800, fontSize: "1.25rem", background: "var(--blue)" }}>
+          <span style={{ fontWeight: 800, fontSize: "1.25rem", color: "var(--text-primary)" }}>
             VoiePro AI
           </span>
         </div>

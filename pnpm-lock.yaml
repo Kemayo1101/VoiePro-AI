@@ -419,6 +419,9 @@ importers:
       firebase:
         specifier: ^12.15.0
         version: 12.15.0
+      react-paypal-js:
+        specifier: 0.0.1-security
+        version: 0.0.1-security
     devDependencies:
       '@hookform/resolvers':
         specifier: ^3.10.0
@@ -3079,6 +3082,9 @@ packages:
 
   react-is@18.3.1:
     resolution: {integrity: sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg==}
+
+  react-paypal-js@0.0.1-security:
+    resolution: {integrity: sha512-mryql7EN5LyHtM0WmOE7bwlybGJBVpzXIg+fDPc8TwXs/jPkxm+MFoK35oNYPiBLZ8CHsdO0pNqyKet8McHXxg==}
 
   react-refresh@0.18.0:
     resolution: {integrity: sha512-QgT5//D3jfjJb6Gsjxv0Slpj23ip+HtOpnNgnb2S5zU3CB26G/IDPGoy4RJB42wzFE46DRsstbW6tKHoKbhAxw==}
@@ -6180,6 +6186,8 @@ snapshots:
   react-is@16.13.1: {}
 
   react-is@18.3.1: {}
+
+  react-paypal-js@0.0.1-security: {}
 
   react-refresh@0.18.0: {}
 

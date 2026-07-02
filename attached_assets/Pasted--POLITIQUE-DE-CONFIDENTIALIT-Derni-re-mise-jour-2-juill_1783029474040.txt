@@ -1,0 +1,119 @@
+# POLITIQUE DE CONFIDENTIALITÉ
+
+**Dernière mise à jour : 2 juillet 2026**
+
+## 1. Objet
+
+La présente Politique de confidentialité explique comment VoiePro collecte, utilise, protège et conserve les données personnelles des utilisateurs.
+
+Notre objectif est de garantir la confidentialité et la sécurité des informations confiées par nos utilisateurs.
+
+---
+
+## 2. Données collectées
+
+Selon les fonctionnalités utilisées, VoiePro peut collecter :
+
+* nom ;
+* adresse e-mail ;
+* âge ;
+* nationalité ;
+* pays ;
+* réponses au questionnaire ;
+* description libre du profil ;
+* résultats des analyses ;
+* historique des achats ;
+* informations techniques (adresse IP, navigateur, appareil, système d'exploitation) ;
+* données de navigation nécessaires au fonctionnement du service.
+
+VoiePro ne collecte jamais les numéros complets de cartes bancaires.
+
+---
+
+## 3. Finalités de la collecte
+
+Les données sont utilisées afin de :
+
+* créer et gérer les comptes utilisateurs ;
+* générer des analyses personnalisées ;
+* proposer des recommandations adaptées ;
+* générer les rapports PDF ;
+* améliorer les services ;
+* assurer la sécurité de la plateforme ;
+* prévenir la fraude ;
+* respecter nos obligations légales.
+
+---
+
+## 4. Paiements
+
+Les paiements sont traités par des prestataires spécialisés.
+
+VoiePro n'a jamais accès aux informations complètes de paiement.
+
+---
+
+## 5. Conservation des données
+
+Les données sont conservées uniquement pendant la durée nécessaire à la fourniture des services ou au respect des obligations légales.
+
+L'utilisateur peut demander la suppression de son compte, sous réserve des obligations légales de conservation.
+
+---
+
+## 6. Partage des données
+
+VoiePro ne vend pas les données personnelles de ses utilisateurs.
+
+Certaines informations peuvent être partagées uniquement avec des prestataires techniques nécessaires au fonctionnement du service (hébergement, traitement des paiements, envoi d'e-mails), dans le respect de la confidentialité.
+
+---
+
+## 7. Sécurité
+
+VoiePro met en œuvre des mesures techniques et organisationnelles destinées à protéger les données contre tout accès non autorisé, perte, divulgation ou modification.
+
+Aucun système n'étant totalement infaillible, une sécurité absolue ne peut toutefois être garantie.
+
+---
+
+## 8. Cookies
+
+VoiePro peut utiliser des cookies et technologies similaires afin :
+
+* d'assurer le bon fonctionnement du site ;
+* d'améliorer l'expérience utilisateur ;
+* de mesurer l'utilisation de la plateforme.
+
+L'utilisateur peut gérer les cookies via les paramètres de son navigateur lorsque cela est applicable.
+
+---
+
+## 9. Droits des utilisateurs
+
+Selon la législation applicable, l'utilisateur peut notamment :
+
+* accéder à ses données ;
+* demander leur rectification ;
+* demander leur suppression ;
+* demander une limitation du traitement ;
+* s'opposer à certains traitements ;
+* demander une copie de ses données lorsque ce droit est prévu.
+
+Les demandes peuvent être adressées à l'adresse de contact ci-dessous.
+
+---
+
+## 10. Modifications
+
+Cette Politique de confidentialité peut être modifiée afin de refléter l'évolution des services ou des obligations légales.
+
+La version la plus récente est toujours disponible sur la plateforme.
+
+---
+
+## 11. Contact
+
+Pour toute question relative à la confidentialité ou à l'exercice de vos droits :
+
+**Email :** [genesissaas1@gmail.com](mailto:genesissaas1@gmail.com)

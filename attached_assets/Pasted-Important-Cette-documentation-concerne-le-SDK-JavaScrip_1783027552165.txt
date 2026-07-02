@@ -1,0 +1,509 @@
+Important : Cette documentation concerne le SDK JavaScript v5 avec le CardFieldscomposant. Pour l’ancien HostedFieldscomposant, consultez la documentation archivée .
+
+Le kit de développement logiciel JavaScript affiche sur votre page les méthodes de paiement pertinentes et prises en charge par PayPal, offrant ainsi à vos acheteurs une expérience de paiement personnalisée et simplifiée.
+
+Ajouter le SDK
+Vous pouvez intégrer le SDK dans une balise script ou en tant que module :
+
+
+
+Balise script
+Vous pouvez ajouter le SDK dans une balise script. Cela charge l'objet principal PayPal dans la portée globale de la fenêtre du navigateur. Remplacez  YOUR_CLIENT_ID par votre ID client.
+
+Remarque : Chargez le SDK JavaScript directement depuis le serveur PayPal  https://www.paypal.com/sdk/js. Ne l’incluez pas dans un bundle et ne l’hébergez pas vous-même. Pour plus d’informations, consultez  la documentation relative au chargement du SDK JavaScript depuis le serveur PayPal .
+
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT " > </script>
+Module
+Vous pouvez utiliser le SDK comme un module. Charger le SDK comme un module présente certains avantages, notamment lors de l'utilisation d'un  framework JavaScript . Par exemple, vous pouvez optimiser les performances car le module vous permet de contrôler le comportement de chargement en JavaScript plutôt qu'en HTML. Cela peut également contribuer à réduire les bogues en encapsulant les données.
+
+Utilisez le  package npm paypal-js  pour l'intégration avec les outils front-end. 
+Utilisez le  package npm react-paypal-js  au sein du framework React.js. 
+Utilisez le package npm paypal-js pour l'intégration avec les outils front-end.Utilisez le package npm react-paypal-js au sein du framework React.js
+import { loadScript } from "@paypal/paypal-js" ;   
+chargerScript ( { "client-id" : VOTRE_ID_CLIENT } )   
+. alors ( ( paypal ) => {  
+    // Commencez à utiliser le script SDK JS de PayPal
+} )
+.catch ( ( err ) = > {  
+    console.error ( " échec du chargement du script SDK JS PayPal " , err ) ;
+} ) ;
+Configurez et personnalisez votre intégration
+Vous pouvez configurer et personnaliser votre intégration en transmettant des paramètres de requête et de script dans la balise script du SDK JavaScript. Ces paramètres personnalisent votre configuration et aident PayPal à déterminer les sources de financement et les boutons les plus pertinents à afficher à vos acheteurs.
+
+
+
+Paramètres de requête
+Les paramètres de requête permettent de définir un contenu ou des actions spécifiques en fonction des données transmises. Chaque donnée envoyée contient les éléments suivants :
+
+Une paire clé-valeur. La clé définit l'information recherchée, et la valeur fournit cette information. La clé est séparée de la valeur par un signe égal ( =).
+Un point d'interrogation ( ?) pour indiquer le début des paires clé-valeur dans la chaîne de requête.
+Utilisez des esperluettes ( &) si vous devez fournir plus d'un ensemble de valeurs à la fois.
+Informations nécessaires à PayPal pour traiter votre demande.
+Dans cet exemple, vous envoyez votre autorisation et vos composants en tant que paramètres de requête :
+
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&components=card-fields " > </script>
+Paramètres du script
+Les paramètres de script sont des paires clé-valeur supplémentaires que vous pouvez ajouter à la balise script pour fournir les informations nécessaires au fonctionnement de votre site, un jeton à usage unique ou des informations que vous souhaitez recueillir sur une page à des fins d'analyse.
+
+Par exemple, un jeton qui identifie votre acheteur :
+
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT" data - client - token = " abc123xyz ="" > </script>
+Paramètres de requête
+Utilisez les paramètres de test pour visualiser les résultats du SDK JavaScript. Si vous ne spécifiez aucun paramètre, la valeur par défaut sera utilisée.
+
+ID client
+Ce  client-ID compte PayPal permet de créer et de finaliser les transactions. Par défaut, les fonds de toutes les transactions sont versés sur ce compte. Si vous facilitez les transactions pour le compte d'autres marchands et que vous recevez des fonds sur leurs comptes, veuillez consulter la section correspondante  merchant-ID.
+
+Exemple de valeur	Défaut	Description
+test	aucun	Votre identifiant client REST PayPal. Il identifie votre compte PayPal et détermine la destination des paiements. Lors de vos tests en environnement de test, vous pouvez l'utiliser client-id=sbcomme raccourci.
+< script src = "https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT" >
+ </script>​​​
+pays de l'acheteur
+Le pays de l'acheteur détermine les sources de financement éligibles. Par défaut, il s'agit de la géolocalisation de son adresse IP. Tout pays pouvant être indiqué comme tel  locale est un pays d'acheteur valide.
+
+Remarque : le pays de l’acheteur est utilisé uniquement dans l’environnement de test. Ne transmettez pas ce paramètre de requête en production.
+
+Exemple de valeur	Défaut	Description
+US, CA, GB, DE,FR	automatique	Pays de l'acheteur. Disponible en environnement de test.
+< script src = "https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&buyer-country=US" >
+</script>​​​
+commettre
+Statut de validation de la transaction. Détermine s'il faut afficher un  bouton « Payer maintenant »  ou  « Continuer »  lors du processus de paiement.
+
+Utilisez le  bouton « Payer maintenant »  une fois que l'acheteur a effectué le paiement sur la page de récapitulatif PayPal. Par exemple, pour les articles livrés par voie numérique sans frais de livraison.
+Utilisez le  bouton Continuer  lorsque l'acheteur effectue le paiement sur votre site afin de prendre en compte les frais d'expédition, les taxes et autres éléments avant de soumettre la commande.
+Important : Lorsque vous intégrez une API PayPal, assurez-vous que la  commit valeur transmise dans l’appel API corresponde à celle transmise dans l’appel JavaScript.
+
+Exemple de valeur	Défaut	Description
+true,false	true	
+Activez cette option  true si la transaction est finalisée sur la page de récapitulatif PayPal ou  false si le montant débité change après le retour de l'acheteur sur votre site. Non applicable aux abonnements.
+
+trueUn bouton « Payer maintenant »  apparaît   dans le processus de paiement PayPal. Le montant final reste inchangé une fois que l'acheteur est retourné sur votre site après avoir quitté PayPal.
+falseUn bouton « Continuer »  apparaît   dans le processus de paiement PayPal. Le montant final peut varier après le retour de l'acheteur sur votre site, notamment en raison des frais de livraison, des taxes ou autres frais.
+< script src = "https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&commit=false" >
+</script>​​​
+composants
+Les composants PayPal que vous souhaitez afficher sur votre page. Chaque composant doit être séparé par une virgule ( ,). Si vous ne spécifiez aucun composant, le  buttons composant de paiement par défaut affichera automatiquement tous les boutons compatibles au même endroit sur votre page.
+
+Option	Description
+buttons	Insère tous les boutons de paiement éligibles sur votre page.
+marks	Affiche d'autres sources de financement sur votre page, en plus de PayPal, à l'aide de boutons radio .
+messages	Affiche le message relatif à l'offre de paiement différé la plus pertinente pour chaque achat.
+funding-eligibility	Vous permet de choisir les boutons de paiement (méthodes) que vous souhaitez afficher sur votre page web.
+hosted-fields	Affiche vos propres champs de carte de crédit et de débit hébergés.
+applepay	Affiche le bouton Apple Pay
+Par exemple, vous souhaitez proposer à vos acheteurs  l'option « Payer plus tard »  lorsqu'ils choisissent PayPal, ainsi que d'autres options de paiement :
+
+< script src = "https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&components=buttons,marks,messages="" >
+</script>​​​
+devise
+Devise de la transaction. Les fonds sont crédités sur votre compte dans la devise spécifiée. Par défaut :  USD.
+
+Exemple de valeur	Défaut	Description
+USD, CAD,EUR	USD	La devise de la transaction ou du plan d'abonnement.
+< script src = "https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT¤cy=EUR" >
+</script>​​​
+Devise	Code
+Dollar australien	AUD
+Real brésilien	BRL
+dollar canadien	CAD
+couronne tchèque	CZK
+couronne danoise	DKK
+Euro	EUR
+dollar de Hong Kong	HKD
+forint hongrois	HUF
+nouveau shekel israélien	ILS
+yen japonais	JPY
+ringgit malaisien	MYR
+peso mexicain	MXN
+Nouveau dollar taïwanais	TWD
+dollar néo-zélandais	NZD
+couronne norvégienne	NOK
+peso philippin	PHP
+Złoty polonais	PLN
+Livre sterling	GBP
+rouble russe	RUB
+dollar de Singapour	SGD
+couronne suédoise	SEK
+franc suisse	CHF
+Baht thaïlandais	THB
+Dollar américain	USD
+déboguer
+Définissez cette option  true pour activer le mode débogage. Le mode débogage est recommandé uniquement pour les tests et le débogage, car il augmente la taille du script et a un impact négatif sur les performances. Valeur par défaut :  false.
+
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&debug=true " > </script>
+Option	Description
+true	Activer le mode débogage.
+false	Désactiver le mode débogage.
+carte de désactivation
+Remarque : ce paramètre est obsolète.
+Dans les versions précédentes du SDK JavaScript qui affichaient des icônes de carte individuelles, ce paramètre désactivait certaines cartes pour la transaction. Les cartes non sélectionnées n'étaient pas affichées dans les boutons de paiement.
+
+Exemple de valeur	Défaut	Description
+visa	aucun	Fonctionnalités obsolètes . Cartes à désactiver pour qu'elles n'apparaissent plus dans les boutons de paiement.
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&disable-card=amex,jcb " > </script>
+Option	Description
+visa	Visa
+mastercard	MasterCard
+amex	American Express
+discover	Découvrir
+jcb	JCB
+elo	Elo
+hiper	Hyper
+financement pour les personnes handicapées
+Les sources de financement désactivées pour cette transaction ne s'affichent pas sous forme de boutons lors du paiement. Par défaut, l'éligibilité des sources de financement est déterminée selon divers critères. N'utilisez pas ce paramètre de requête pour désactiver les paiements par carte bancaire (crédit ou débit).
+
+Exemple de valeur	Défaut	Description
+card, credit,bancontact	aucun	Sources de financement à exclure des boutons de paiement. N'utilisez pas ce paramètre de requête pour désactiver les paiements par carte bancaire (crédit ou débit).
+Remarque : Acceptez  credit les  disable-funding commerçants qui appartiennent à ces catégories :
+
+marchands de jeux en argent réel
+Les commerçants non américains qui ne possèdent pas les licences et autorisations nécessaires pour afficher le   bouton Crédit
+< script src = "https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&disable-funding=credit,card" >
+</script>​​​
+Option	Description
+card	Cartes de crédit ou de débit
+credit	PayPal Credit (États-Unis, Royaume-Uni)
+paylater	Pay Later (États-Unis, Royaume-Uni), Pay in 4 (Australie), 4X PayPal (France), Später Bezahlen (Allemagne)
+bancontact	Bancontact
+blik	BLIK
+eps	eps
+giropay	giropay
+ideal	idéal
+mercadopago	Mercado Pago
+mybank	Ma banque
+p24	Przelewy24
+sepa	SEPA-Lastschrift
+sofort	Sofort
+venmo	Venmo
+activer le financement
+Les sources de financement autorisées pour la transaction. Par défaut, l'éligibilité d'une source de financement est déterminée en fonction de divers facteurs. L'option « Activer le financement » permet de garantir le versement d'un financement, s'il est éligible.
+
+Exemple de valeur	Défaut	Description
+venmo,paylater	aucun	Sources de financement à afficher sous forme de boutons au moment du paiement.
+< script src = "https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&enable-funding=venmo" >
+</script>​​​
+Option	Description
+card	Cartes de crédit ou de débit
+credit	PayPal Credit (États-Unis, Royaume-Uni)
+paylater	Pay Later (États-Unis, Royaume-Uni), Pay in 4 (Australie), 4X PayPal (France), Später Bezahlen (Allemagne)
+bancontact	Bancontact
+blik	BLIK
+eps	eps
+giropay	giropay
+ideal	idéal
+mercadopago	Mercado Pago
+mybank	Ma banque
+p24	Przelewy24
+sepa	SEPA-Lastschrift
+sofort	Sofort
+venmo	Venmo
+date d'intégration
+Date d'intégration du script, transmise en tant que  YYYY-MM-DD valeur. Par défaut, il s'agit de la date de création de votre identifiant client, c'est-à-dire la date à laquelle vous avez ajouté l'intégration PayPal à votre site. Ce paramètre garantit la compatibilité ascendante.
+
+Votre site bénéficiera automatiquement de toutes les modifications rétrocompatibles apportées au script PayPal.
+Ces changements comprennent :
+Nouvelles sources de financement
+Boutons
+Interfaces utilisateur mises à jour
+Corrections de bugs
+correctifs de sécurité
+Optimisations des performances
+Vous n'avez pas besoin de modifier les paramètres  integration-date pour activer les nouvelles fonctionnalités.
+Votre site ne recevra aucune mise à jour incompatible avec les versions précédentes du script PayPal effectuée après la date spécifiée  integration-date, ou après la date  client-id de création de votre site, si vous ne transmettez pas le  integration-date paramètre.
+Si votre configuration  client-id ne change pas, vous pouvez omettre le  integration-date paramètre et le script restera compatible avec les versions antérieures.
+Si vos  client-id modifications sont dynamiques, vous devez fournir une date d'intégration afin d'éviter toute rupture de compatibilité. Ce serait le cas, par exemple, si vous développez une application de panier permettant aux marchands de définir dynamiquement un identifiant client pour ajouter PayPal à leur boutique.
+Exemple de valeur	Défaut	Description
+2018-11-30	automatique	Date d'intégration. Utilisée pour garantir la rétrocompatibilité.
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&integration-date=2018-11-07 " > </script>
+intention
+L'objectif de la transaction. Cela détermine si les fonds sont prélevés immédiatement lorsque l'acheteur est présent sur la page. Par défaut :  capture.
+
+Important :  Lorsque vous intégrez une API PayPal, assurez-vous que la  intent valeur transmise dans l’appel API corresponde à celle transmise dans l’appel JavaScript.
+
+Option	Description
+capture	Les fonds sont encaissés immédiatement, pendant que l'acheteur est présent sur votre site.
+authorize	Les fonds sont autorisés immédiatement, puis réautorisés ou capturés ultérieurement.
+subscription	Utilisé conjointement vault=truepour préciser qu'il s'agit d'une transaction d'abonnement.
+tokenize	Utilisé avec vault=true« et » createBillingAgreementpour préciser qu'il s'agit d'une transaction de facturation (sans achat).
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&intent=authorize " > </script>
+Options d'intention lors de l'intégration avec des API plus anciennes
+
+Lorsque vous intégrez le SDK JavaScript à une API plus ancienne comme l'  API REST Orders V1  ou l'une de nos solutions NVP/SOAP, vous pouvez utiliser les options suivantes :
+
+Option	Description
+captureousale	Les fonds sont prélevés immédiatement pendant que l'acheteur est connecté à votre site. La valeur utilisée doit correspondre à intentcelle de l'appel API.
+authorize	Les fonds sont autorisés immédiatement, puis réautorisés ou capturés ultérieurement.
+order	Les fonds sont validés sans autorisation et vous pouvez les réautoriser ou les capturer ultérieurement.
+lieu
+La langue d'affichage détermine les composants. Par défaut, PayPal détecte la langue de l'acheteur en fonction de sa géolocalisation et des préférences de son navigateur. Il est recommandé de renseigner ce paramètre uniquement si vous souhaitez que les boutons PayPal s'affichent dans la même langue que le reste de votre site.
+
+Exemple de valeur	Défaut	Description
+en_US, fr_FR,de_DO	automatique	Paramètres régionaux utilisés pour localiser les éléments du site. PayPal recommande de ne pas définir ce paramètre, car les paramètres régionaux de l'acheteur sont automatiquement définis par PayPal.
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&locale=fr_FR " > </script>
+Nom du pays	Code	Localisations prises en charge
+Albanie	AL	sq-AL,en-AL
+Algérie	DZ	ar-DZ, en-DZ, fr-DZ, es-DZ,zh-DZ
+Andorre	ANNONCE	en-AD, fr-AD, es-AD,zh-AD
+Angola	AO	en-AO, fr-AO, es-AO,zh-AO
+Anguilla	IA	en-AI, fr-AI, es-AI,zh-AI
+Antigua-et-Barbuda	AG	en-AG, fr-AG, es-AG,zh-AG
+Argentine	AR	es-AR,en-AR
+Arménie	SUIS	en-AM, fr-AM, es-AM,zh-AM
+Aruba	AW	en-AW, fr-AW, es-AW,zh-AW
+Australie	AU	en-AU
+Autriche	À	de-AT,en-AT
+Azerbaïdjan	AZ	en-AZ, fr-AZ, es-AZ,zh-AZ
+Bahamas	BS	en-BS, fr-BS, es-BS,zh-BS
+Bahreïn	BH	ar-BH, en-BH, fr-BH, es-BH,zh-BH
+Barbade	BB	en-BB, fr-BB, es-BB,zh-BB
+Biélorussie	PAR	en-BY
+Belgique	ÊTRE	en-BE, nl-BE,fr-BE
+Belize	BZ	en-BZ, es-BZ, fr-BZ,zh-BZ
+Bénin	BJ	fr-BJ, en-BJ, es-BJ,zh-BJ
+Bermudes	BM	en-BM, fr-BM, es-BM,zh-BM
+Bhoutan	BT	en-BT
+Bolivie	BO	es-BO, en-BO, fr-BO,zh-BO
+Bosnie-Herzégovine	BA	en-BA
+Botswana	NW	en-BW, fr-BW, es-BW,zh-BW
+Brésil	BR	pt-BR,en-BR
+Îles Vierges britanniques	VG	en-VG, fr-VG, es-VG,zh-VG
+Brunei	BN	ms-BN,en-BN
+Bulgarie	BG	bg-BG,en-BG
+Burkina Faso	BF	fr-BF, en-BF, es-BF,zh-BF
+Burundi	BI	fr-BI, en-BI, es-BI,zh-BI
+Cambodge	KH	en-KH
+Cameroun	CM	fr-CM,en-CM
+Canada	Californie	en-CA,fr-CA
+Cap-Vert	CV	en-CV, fr-CV, es-CV,zh-CV
+Îles Caïmans	KY	en-KY, fr-KY, es-KY,zh-KY
+Chad	TD	fr-TD, en-TD, es-TD,zh-TD
+Chili	CL	es-CL, en-CL, fr-CL,zh-CL
+Chine	C2	zh-C2,en-C2
+Chine	CN	zh-CN,en-CN
+Colombie	CO	es-CO, en-CO, fr-CO,zh-CO
+Comores	KM	fr-KM, en-KM, es-KM,zh-KM
+Congo - Brazzaville	CG	en-CG, fr-CG, es-CG,zh-CG
+Congo - Kinshasa	CD	fr-CD, en-CD, es-CD,zh-CD
+Îles Cook	CK	en-CK, fr-CK, es-CK,zh-CK
+Costa Rica	CR	es-CR, en-CR, fr-CR,zh-CR
+Côte d'Ivoire	CI	fr-CI,en-CI
+Croatie	HEURE	en-HR
+Chypre	CY	en-CY
+Tchéquie	République tchèque	cs-CZ,en-CZ
+Danemark	DK	da-DK,en-DK
+Djibouti	DJ	fr-DJ, en-DJ, es-DJ,zh-DJ
+Dominique	DM	en-DM, fr-DM, es-DM,zh-DM
+République dominicaine	FAIRE	es-DO, en-DO, fr-DO,zh-DO
+Équateur	CE	es-EC, en-EC, fr-EC,zh-EC
+Egypte	EG	ar-EG, en-EG, fr-EG, es-EG,zh-EG
+Le Salvador	SV	es-SV, en-SV, fr-SV,zh-SV
+Érythrée	urgences	en-ER, fr-ER, es-ER,zh-ER
+Estonie	EE	et-EE, en-EE,ru-EE
+Eswatini	SZ	en-SZ, fr-SZ, es-SZ,zh-SZ
+Ethiopie	ET	en-ET, fr-ET, es-ET,zh-ET
+Îles Malouines	FK	en-FK, fr-FK, es-FK,zh-FK
+Îles Féroé	FO	da-FO, en-FO, fr-FO, es-FO,zh-FO
+Fidji	FJ	en-FJ, fr-FJ, es-FJ,zh-FJ
+Finlande	FI	fi-FI,en-FI
+France	FR	fr-FR,en-FR
+Guyane française	GF	fr-GF,en-GF
+Polynésie française	PF	en-PF, fr-PF, es-PF,zh-PF
+Gabon	Géorgie	fr-GA, en-GA, es-GA,zh-GA
+Gambie	GM	en-GM, fr-GM, es-GM,zh-GM
+Géorgie	GE	en-GE, fr-GE, es-GE,zh-GE
+Allemagne	DE	de-DE,en-DE
+Gibraltar	GI	en-GI, fr-GI, es-GI,zh-GI
+Grèce	GR	el-GR,en-GR
+Groenland	GL	da-GL, en-GL, fr-GL, es-GL,zh-GL
+Grenade	GD	en-GD, fr-GD, es-GD,zh-GD
+Guadeloupe	Médecin généraliste	fr-GP,en-GP
+Guatemala	GT	es-GT, en-GT, fr-GT,zh-GT
+Guinée	GN	fr-GN, en-GN, es-GN,zh-GN
+Guinée-Bissau	GW	en-GW, fr-GW, es-GW,zh-GW
+Guyane	GY	en-GY, fr-GY, es-GY,zh-GY
+Honduras	HN	es-HN, en-HN, fr-HN,zh-HN
+Hong Kong, RAS de Chine	Hong Kong	en-HK,zh-HK
+Hongrie	HU	hu-HU,en-HU
+Islande	EST	en-IS
+Inde	DANS	en-IN
+Indonésie	IDENTIFIANT	id-ID,en-ID
+Irlande	IE	en-IE, fr-IE, es-IE,zh-IE
+Israël	IL	he-IL,en-IL
+Italie	IL	it-IT,en-IT
+Jamaïque	JM	en-JM, es-JM, fr-JM,zh-JM
+Japon	JP	ja-JP,en-JP
+Jordanie	JO	ar-JO, en-JO, fr-JO, es-JO,zh-JO
+Kazakhstan	KZ	en-KZ, fr-KZ, es-KZ,zh-KZ
+Kenya	KE	en-KE, fr-KE, es-KE,zh-KE
+Kiribati	KI	en-KI, fr-KI, es-KI,zh-KI
+Koweit	KW	ar-KW, en-KW, fr-KW, es-KW,zh-KW
+Kirghizistan	KG	en-KG, fr-KG, es-KG,zh-KG
+Laos	LA	en-LA
+Lettonie	LV	lv-LV, en-LV,ru-LV
+Lesotho	LS	en-LS, fr-LS, es-LS,zh-LS
+Liechtenstein	LI	en-LI, fr-LI, es-LI,zh-LI
+Lituanie	LT	lt-LT, en-LT, ru-LT,zh-LT
+Luxembourg	LU	en-LU, de-LU, fr-LU, es-LU,zh-LU
+Madagascar	MG	en-MG, fr-MG, es-MG,zh-MG
+Malawi	MW	en-MW, fr-MW, es-MW,zh-MW
+Malaisie	MON	ms-MY,en-MY
+Maldives	MV	en-MV
+Mali	ML	fr-ML, en-ML, es-ML,zh-ML
+Malte	MT	en-MT
+Îles Marshall	MH	en-MH, fr-MH, es-MH,zh-MH
+Martinique	MQ	fr-MQ,en-MQ
+Mauritanie	M	en-MR, fr-MR, es-MR,zh-MR
+Île Maurice	MU	en-MU, fr-MU, es-MU,zh-MU
+Mayotte	YT	fr-YT,en-YT
+Mexique	MX	es-MX,en-MX
+Micronésie	FM	en-FM
+Moldavie	MARYLAND	en-MD
+Monaco	MC	fr-MC,en-MC
+Mongolie	MN	en-MN
+Monténégro	MOI	en-ME
+Montserrat	MS	en-MS, fr-MS, es-MS,zh-MS
+Maroc	MA	ar-MA, en-MA, fr-MA, es-MA,zh-MA
+Mozambique	MZ	en-MZ, fr-MZ, es-MZ,zh-MZ
+Namibie	N / A	en-NA, fr-NA, es-NA,zh-NA
+Nauru	NR	en-NR, fr-NR, es-NR,zh-NR
+Népal	NP	en-NP
+Pays-Bas	NL	nl-NL,en-NL
+Antilles néerlandaises	UN	en-AN, fr-AN, es-AN,zh-AN
+Nouvelle-Calédonie	Caroline du Nord	en-NC, fr-NC, es-NC,zh-NC
+Nouvelle-Zélande	Nouvelle-Zélande	en-NZ, fr-NZ, es-NZ,zh-NZ
+Nicaragua	NI	es-NI, en-NI, fr-NI,zh-NI
+Niger	NE	fr-NE, en-NE, es-NE,zh-NE
+Nigeria	NG	en-NG
+Niue	NU	en-NU, fr-NU, es-NU,zh-NU
+Île Norfolk	NF	en-NF, fr-NF, es-NF,zh-NF
+Macédoine du Nord	MK	en-MK
+Norvège	NON	no-NO,en-NO
+Oman	OM	ar-OM, en-OM, fr-OM, es-OM,zh-OM
+Palau	PW	en-PW, fr-PW, es-PW,zh-PW
+Panama	Pennsylvanie	es-PA, en-PA, fr-PA,zh-PA
+Papouasie-Nouvelle-Guinée	PG	en-PG, fr-PG, es-PG,zh-PG
+Paraguay	PY	es-PY,en-PY
+Pérou	PE	es-PE, en-PE, fr-PE,zh-PE
+Philippines	PH	en-PH,tl-PH
+Îles Pitcairn	PN	en-PN, fr-PN, es-PN,zh-PN
+Pologne	PL	pl-PL,en-PL
+Portugal	PT	pt-PT,en-PT
+Qatar	Assurance qualité	en-QA, fr-QA, es-QA, zh-QA,ar-QA
+Réunion	CONCERNANT	fr-RE,en-RE
+Roumanie	RO	ro-RO,en-RO
+Russie	RU	ru-RU,en-RU
+Rwanda	RW	fr-RW, en-RW, es-RW,zh-RW
+Samoa	WS	en-WS
+Saint-Marin	SM	en-SM, fr-SM, es-SM,zh-SM
+São Tomé & Príncipe	ST	en-ST, fr-ST, es-ST,zh-ST
+Arabie Saoudite	SA	ar-SA, en-SA, fr-SA, es-SA,zh-SA
+Sénégal	SN	fr-SN, en-SN, es-SN,zh-SN
+Serbie	RS	en-RS, fr-RS, es-RS,zh-RS
+Seychelles	SC	fr-SC, en-SC, es-SC,zh-SC
+Sierra Leone	SL	en-SL, fr-SL, es-SL,zh-SL
+Singapour	SG	en-SG
+Slovaquie	SK	sk-SK,en-SK
+Slovénie	SI	sl-SI,en-SI
+Îles Salomon	SB	en-SB, fr-SB, es-SB,zh-SB
+Somalie	DONC	en-SO, fr-SO, es-SO,zh-SO
+Afrique du Sud	ZA	en-ZA, fr-ZA, es-ZA,zh-ZA
+Corée du Sud	KR	ko-KR,en-KR
+Espagne	ES	es-ES,en-ES
+Sri Lanka	LK	si-LK,en-LK
+Sainte-Hélène	SH	en-SH, fr-SH, es-SH,zh-SH
+Saint-Kitts-et-Nevis	KN	en-KN, fr-KN, es-KN,zh-KN
+Sainte-Lucie	LC	en-LC, fr-LC, es-LC,zh-LC
+Saint-Pierre-et-Miquelon	PM	en-PM, fr-PM, es-PM,zh-PM
+Saint-Vincent-et-les-Grenadines	VC	en-VC, fr-VC, es-VC,zh-VC
+Suriname	SR	en-SR, fr-SR, es-SR,zh-SR
+Svalbard et Jan Mayen	SJ	en-SJ, fr-SJ, es-SJ,zh-SJ
+Suède	SE	sv-SE,en-SE
+Suisse	CH	de-CH, fr-CH,en-CH
+Taïwan	TW	zh-TW,en-TW
+Tadjikistan	TJ	en-TJ, fr-TJ, es-TJ,zh-TJ
+Tanzanie	TZ	en-TZ, fr-TZ, es-TZ,zh-TZ
+Thaïlande	ÈME	th-TH,en-TH
+Aller	TG	fr-TG, en-TG, es-TG,zh-TG
+Tonga	À	en-TO
+Trinité-et-Tobago	TT	en-TT, fr-TT, es-TT,zh-TT
+Tunisie	TN	ar-TN, en-TN, fr-TN, es-TN,zh-TN
+Turquie	TR	tr-TR,en-TR
+Turkménistan	MC	en-TM, fr-TM, es-TM,zh-TM
+Îles Turques-et-Caïques	TC	en-TC, fr-TC, es-TC,zh-TC
+Tuvalu	TV	en-TV, fr-TV, es-TV,zh-TV
+Ouganda	UG	en-UG, fr-UG, es-UG,zh-UG
+Ukraine	UA	en-UA, ru-UA, fr-UA, es-UA,zh-UA
+Émirats arabes unis	AE	en-AE, fr-AE, es-AE, zh-AE,ar-AE
+Royaume-Uni	GB	en-GB
+États-Unis	NOUS	en-US, fr-US, es-US,zh-US
+Uruguay	UY	es-UY, en-UY, fr-UY,zh-UY
+Vanuatu	VU	en-VU, fr-VU, es-VU,zh-VU
+Cité du Vatican	Virginie	en-VA, fr-VA, es-VA,zh-VA
+Venezuela	VE	es-VE, en-VE, fr-VE,zh-VE
+Vietnam	VN	vi-VN,en-VN
+Wallis-et-Futuna	WF	en-WF, fr-WF, es-WF,zh-WF
+Yémen	VOUS	ar-YE, en-YE, fr-YE, es-YE,zh-YE
+Zambie	ZM	en-ZM, fr-ZM, es-ZM,zh-ZM
+Zimbabwe	ZW	en-ZW
+identifiant du commerçant
+Mise à jour importante : les adresses e-mail PayPal sont désormais DEPRECATEDdes identifiants marchands et ne peuvent plus être utilisées. Veuillez utiliser votre identifiant marchand PayPal, disponible dans la section « Informations sur l’entreprise » de votre compte PayPal.
+L'identifiant du commerçant pour lequel vous facilitez une transaction.
+
+Utilisez ce paramètre uniquement pour les partenaires, les places de marché et les solutions de panier lorsque vous agissez pour le compte d'un autre marchand afin de faciliter ses transactions PayPal.
+
+Exemple de valeur	Défaut	Description
+ABC123	automatique	Le commerçant pour lequel vous facilitez la transaction.
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&merchant-id=XXX " > </script>
+Intégration	Cas d'utilisation	ID client	ID du commerçant	Paramètres supplémentaires
+Intégration autonome	Réception des fonds directement sur mon compte PayPal.	Veuillez transmettre un identifiant client associé à votre compte.	Ne transmettez pas d'identifiant de commerçant, car il est automatiquement calculé.	
+Intégration partenaire ou marketplace	Faciliter les paiements pour le compte d'autres commerçants.	Veuillez transmettre un identifiant client associé à votre compte partenaire ou à votre compte de place de marché.	Vous devez transmettre l'identifiant du commerçant pour lequel vous facilitez les paiements.	
+Intégration du panier	Faciliter les paiements pour le compte d'autres commerçants dont je possède les identifiants clients.	Transmettez l'identifiant client du commerçant pour lequel vous facilitez les paiements.	Ne transmettez pas d'identifiant de commerçant.	Transmettez le integration-dateparamètre pour éviter que votre intégration ne soit interrompue lors de l'ajout de nouveaux identifiants clients à votre site.
+sauter
+Conservez ou non les informations de paiement de la transaction. Enregistrez les informations de paiement de vos clients pour les contrats de facturation, les abonnements ou les paiements récurrents.
+
+Définissez cette valeur  true si le paiement établit un accord de facturation, une transaction de référence, un abonnement ou un paiement récurrent. Valeur par défaut :  false.
+
+Remarque : Tous les modes de paiement ne peuvent pas être enregistrés.
+
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT&vault=true " > </script>
+Option	Description
+true	Afficher uniquement les sources de financement que vous pouvez enregistrer ou utiliser pour créer un accord de facturation, une transaction de référence, un abonnement ou un paiement récurrent.
+false	Afficher toutes les sources de financement.
+Paramètres du script
+Les paramètres de script sont des paires clé-valeur supplémentaires que vous pouvez ajouter à la balise script pour fournir les informations dont vous avez besoin.
+
+nonce csp de données
+Transmettez un jeton à usage unique de politique de sécurité du contenu si vous les utilisez sur votre site. Consultez  la politique de sécurité du contenu  pour plus de détails.
+
+Option	Description
+data-csp-nonce	Jeton CSP à usage unique utilisé pour afficher le bouton.
+< script src = "https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID" data - csp - nonce = "MY_CSP_NONCE" >
+jeton client de données
+Jeton client utilisé pour identifier vos acheteurs.
+
+Option	Description
+data-client-token	Jeton client utilisé pour identifier vos acheteurs.
+< script src = "https://sandbox.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT" data - client - token = " abc123xyz =" " > </script>
+type de page de données
+Indiquez le type de page à consigner pour les interactions avec les composants utilisés, ainsi que le type de page sur laquelle le SDK JavaScript est chargé. Cet attribut accepte les types de page suivants :  product-listing, search-results,  product-details,  mini-cart,  cart ou  checkout.
+
+Option	Description
+data-page-type	Type de page de journalisation et interactions pour le SDK JavaScript.
+< script src = " https://www.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT " data - page - type = " product - details" > </script>
+identifiant d'attribution du partenaire de données
+Communiquez votre identifiant d'attribution partenaire, ou code BN (Build Notation), pour recevoir l'attribution des revenus. Votre code BN vous est attribué lors de votre inscription en tant que partenaire et permet le suivi de toutes vos transactions. Pour trouver votre code BN :
+
+Connectez-vous au  tableau de bord développeur  avec votre compte PayPal.
+Dans le menu de navigation de gauche, sélectionnez Mes applications et identifiants.
+Sélectionnez votre application.
+Dans les paramètres de l'application, trouvez votre code BN.
+Option	Description
+data-partner-attribution-id	Identifiant d'attribution du partenaire utilisé pour l'attribution des revenus.
+< script src = " https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID " data - partner - attribution - id = " MY_PARTNER_ATTRIBUTION_ID" > </script>
+jeton d'identification utilisateur de données
+Attribut permettant de transmettre les données  id_token de votre serveur au SDK JavaScript.
+
+Option	Description
+data-user-id-token	Attribut permettant de transmettre l'identifiant id_tokende votre serveur au SDK JavaScript. L'API OAuth 2.0 pour récupérer un identifiant access_tokenpossède un paramètre supplémentaire, response_typequi peut être défini sur id_token.
+< script src = " https://sandbox.paypal.com/sdk/js?client-id=VOTRE_ID_CLIENT " data - user - id - token = " VOTRE - ID-TOKEN" > </script>
