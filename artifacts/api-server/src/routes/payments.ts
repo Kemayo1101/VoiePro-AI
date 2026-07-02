@@ -186,7 +186,7 @@ router.post("/payments/paypal/capture-order", async (req, res) => {
 const JEKO_BASE = "https://api.jeko.africa";
 const JEKO_API_KEY = () => process.env.JEKO_API_KEY ?? "";
 const JEKO_API_KEY_ID = () => process.env.JEKO_API_KEY_ID ?? "";
-const JEKO_STORE_ID = () => process.env.JEKO_STORE_ID ?? "";
+const JEKO_WALLET_ID = () => process.env.JEKO_WALLET_ID ?? process.env.JEKO_STORE_ID ?? "";
 const JEKO_WEBHOOK_SECRET = () => process.env.JEKO_WEBHOOK_SECRET ?? "";
 
 function getAppDomain(): string {
@@ -207,14 +207,13 @@ router.post("/payments/jeko/create", async (req, res) => {
   const reference = uuidv4();
   const xofRate = CURRENCY_RATES["XOF"]?.rate ?? 655.96;
   const amountXOF = Math.round(plan.priceUsd * xofRate);
-  const amountCents = amountXOF * 100;
 
   const appDomain = getAppDomain();
   const successUrl = `${appDomain}/payment/success?ref=${reference}`;
   const errorUrl = `${appDomain}/payment/error?ref=${reference}`;
 
   try {
-    const jekoResp = await fetch(`${JEKO_BASE}/payment-requests`, {
+    const jekoResp = await fetch(`${JEKO_BASE}/payment_requests`, {
       method: "POST",
       headers: {
         "X-API-KEY": JEKO_API_KEY(),
@@ -222,18 +221,13 @@ router.post("/payments/jeko/create", async (req, res) => {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        amountCents,
+        walletId: JEKO_WALLET_ID(),
+        amount: amountXOF,
         currency: "XOF",
         reference,
-        storeId: JEKO_STORE_ID(),
         description: `VoiePro AI — ${plan.name}`,
-        paymentDetails: {
-          type: "redirect",
-          data: {
-            successUrl,
-            errorUrl,
-          },
-        },
+        successRedirectUrl: successUrl,
+        failureRedirectUrl: errorUrl,
       }),
     });
 
