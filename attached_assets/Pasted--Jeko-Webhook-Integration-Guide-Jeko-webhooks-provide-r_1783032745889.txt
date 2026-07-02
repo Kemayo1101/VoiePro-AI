@@ -1,0 +1,345 @@
+# Jeko Webhook Integration Guide
+
+Jeko webhooks provide real-time notifications when payment requests created via the Partner API are completed. This guide covers configuration, authentication, payload structure, testing, error handling, and best practices.
+
+## Quick start
+
+### 1) Configure your webhook endpoint
+
+- Endpoint: Your HTTPS webhook URL
+- Secret: A secure string used for signature verification
+
+Configure these in the Cockpit at cockpit.jeko.africa → Settings → Webhook & API.
+
+### 2) Verify webhook authenticity
+
+All webhook requests include a Jeko-Signature header containing an HMAC-SHA256 signature of the raw request body.
+
+```jsx
+// Node.js (Express) verification using raw request body (Buffer)
+const crypto = require('crypto');
+const express = require('express');
+
+function verifyWebhookSignature(payloadBuffer, signature, secret) {
+	if (!signature || !secret) return false;
+	const expected = crypto
+		.createHmac('sha256', secret)
+		.update(payloadBuffer)
+		.digest('hex');
+	try {
+		// timing-safe compare
+		return crypto.timingSafeEqual(
+			Buffer.from(signature, 'hex'),
+			Buffer.from(expected, 'hex')
+		);
+	} catch {
+		return false;
+	}
+}
+
+const app = express();
+
+// Use express.raw to access the raw body for HMAC verification
+app.post('/webhook/jeko', express.raw({ type: 'application/json' }), (req, res) => {
+	const signature = req.headers['jeko-signature'];
+	const payloadBuffer = req.body; // Buffer
+
+	if (!verifyWebhookSignature(payloadBuffer, signature, process.env.WEBHOOK_SECRET)) {
+		return res.status(401).send('Invalid signature');
+	}
+
+	const data = JSON.parse(payloadBuffer.toString('utf8'));
+	// ... process data safely here
+	return res.status(200).send('OK');
+});
+```
+
+### 3) Handle webhook events
+
+Process the notification and correlate it with your original payment request.
+
+```jsx
+app.post('/webhook/jeko', express.raw({ type: 'application/json' }), async (req, res) => {
+	const signature = req.headers['jeko-signature'];
+	const payload = req.body; // Buffer
+
+	if (!verifyWebhookSignature(payload, signature, process.env.WEBHOOK_SECRET)) {
+		return res.status(401).send('Invalid signature');
+	}
+
+	const webhookData = JSON.parse(payload.toString('utf8'));
+
+	// Correlate with your API payment request if present
+	if (webhookData.apiTransactionableDetails) {
+		const { id, reference } = webhookData.apiTransactionableDetails;
+		console.log(`Payment completed for request: ${reference} (ID: ${id})`);
+		await updatePaymentStatus(reference, webhookData.status);
+	}
+
+	return res.status(200).send('OK');
+});
+```
+
+---
+
+## Webhook payload
+
+### Example (pending)
+
+```json
+{
+  "id": "txn_1234567890",
+  "amount": {
+    "amount": "10000",
+    "currency": "XOF",
+  },
+  "fees": {
+    "amount": "10000",
+    "currency": "XOF",
+  }
+  "status": "pending",
+  "counterpartLabel": "Customer Name",
+  "counterpartIdentifier": "+2250701234567",
+  "paymentMethod": "wave",
+  "transactionType": "payment", //transfer
+  "businessName": "Your Business Name",
+  "storeName": "Your Store Name",
+  "description": "Payment for order #12345",
+  "executedAt": "2024-01-15 14:30:25",
+  "apiTransactionableDetails": {
+    "id": "pr_abc123def456",
+    "reference": "PAY-2024-001"
+  }
+}
+```
+
+### Example (success)
+
+```json
+{
+  "id": "txn_1234567890",
+  "amount": {
+    "amount": "10000",
+    "currency": "XOF",
+  },
+  "fees": {
+    "amount": "10000",
+    "currency": "XOF",
+  }
+  "status": "success",
+  "counterpartLabel": "Customer Name",
+  "counterpartIdentifier": "+2250701234567",
+  "paymentMethod": "wave",
+  "transactionType": "payment",
+  "businessName": "Your Business Name",
+  "storeName": "Your Store Name",
+  "description": "Payment for order #12345",
+  "executedAt": "2024-01-15 14:30:25",
+  "apiTransactionableDetails": {
+    "id": "pr_abc123def456",
+    "reference": "PAY-2024-001"
+  }
+}
+```
+
+### Example (error)
+
+```json
+{
+  "id": "txn_1234567890",
+  "amount": {
+    "amount": "10000",
+    "currency": "XOF",
+  },
+  "fees": {
+    "amount": "10000",
+    "currency": "XOF",
+  }
+  "status": "error",
+  "counterpartLabel": "Customer Name",
+  "counterpartIdentifier": "+2250701234567",
+  "paymentMethod": "wave",
+  "transactionType": "payment",
+  "businessName": "Your Business Name",
+  "storeName": "Your Store Name",
+  "description": "Payment for order #12345",
+  "executedAt": "2024-01-15 14:30:25",
+  "apiTransactionableDetails": {
+    "id": "pr_abc123def456",
+    "reference": "PAY-2024-001"
+  }
+}
+```
+
+### Field descriptions
+
+| Field | Type | Description |
+| --- | --- | --- |
+| id | string | Unique transaction identifier |
+| amount | object | Payment amount with currency and precision |
+| amount.amount | string | Amount in smallest currency unit |
+| amount.currency | string | ISO currency code, for example XOF |
+| fees.amount | number | Amount in smallest currency unit |
+| fees.currency | string | ISO currency code, for example XOF |
+| status | string | pending, succes, error |
+| counterpartLabel | string | Display name of the payer |
+| counterpartIdentifier | string | Payer identifier, for example phone number or device ID |
+| paymentMethod | string | orange, wave, mtn, moov, djamo |
+| transactionType | string | payment, transfer |
+| businessName | string | Your business name |
+| storeName | string | Store where transaction was processed |
+| description | string | Transaction description |
+| executedAt | string | Timestamp "YYYY-MM-DD HH:mm:ss" |
+| apiTransactionableDetails | object | Present only for Partner API transactions |
+
+### API transaction details
+
+| Field | Type | Description |
+| --- | --- | --- |
+| id | string (OPTIONAL) | Payment request ID in Jeko |
+| reference | string (OPTIONAL) | Your original payment request reference provided by the client |
+| paymentLinkId | string (OPTIONAL) |  |
+
+### Amount handling
+
+- amount is the smallest currency unit
+- currency is the ISO code
+- For XOF: 10000 represents 100.00 XOF
+
+---
+
+## Security best practices
+
+### 1) Signature verification
+
+Always verify the Jeko-Signature before processing the payload.
+
+```jsx
+const crypto = require('crypto');
+
+function verifyWebhookSignature(payloadBuffer, signature, secret) {
+	if (!signature || !secret) return false;
+	const expected = crypto.createHmac('sha256', secret).update(payloadBuffer).digest('hex');
+	try {
+		return crypto.timingSafeEqual(Buffer.from(signature, 'hex'), Buffer.from(expected, 'hex'));
+	} catch {
+		return false;
+	}
+}
+```
+
+### 2) Use HTTPS
+
+Always use HTTPS endpoints to protect data in transit.
+
+### 3) Idempotency
+
+Process duplicate webhooks safely.
+
+```jsx
+const processed = new Set();
+
+async function processWebhook(webhook) {
+	const id = webhook.id;
+	if (processed.has(id)) {
+		console.log(`Webhook ${id} already processed`);
+		return;
+	}
+	await processPaymentUpdate(webhook);
+	processed.add(id);
+}
+```
+
+---
+
+## Error handling and retry policy
+
+### Response codes
+
+- 200–299: Success, webhook processed
+- Error: Client error, will not be retried
+
+### Retry policy
+
+- Retry attempts: up to 3
+- Backoff: exponential
+- Intervals: 1s, 2s, 4s
+- Timeout: 30 seconds per request
+
+### Handling failures
+
+```jsx
+app.post('/webhook/jeko', express.raw({ type: 'application/json' }), async (req, res) => {
+	try {
+		if (!verifyWebhookSignature(req.body, req.headers['jeko-signature'], process.env.WEBHOOK_SECRET)) {
+			return res.status(401).send('Invalid signature');
+		}
+		const data = JSON.parse(req.body.toString('utf8'));
+		await processWebhookData(data);
+		return res.status(200).send('OK');
+	} catch (error) {
+		console.error('Webhook processing error:', error);
+		return isRetryableError(error)
+			? res.status(500).send('Internal Server Error')
+			: res.status(400).send('Bad Request');
+	}
+});
+```
+
+---
+
+## Integration checklist
+
+- [ ]  Set up HTTPS webhook endpoint
+- [ ]  Configure webhook URL and secret in business settings
+- [ ]  Implement signature verification
+- [ ]  Parse and validate payloads
+- [ ]  Implement idempotency handling
+- [ ]  Add error handling and logging
+- [ ]  Test different payment methods
+- [ ]  Test retry scenarios
+- [ ]  Monitor delivery and processing
+
+---
+
+## Testing
+
+### Test webhook endpoint
+
+Use a tunneling tool such as ngrok to expose your local server.
+
+```bash
+npm install -g ngrok
+ngrok http 3000
+# Use the HTTPS URL provided by ngrok in your webhook configuration
+```
+
+### Test webhook processing
+
+Create a test payment request from your environment and observe the webhook callback.
+
+```jsx
+// Replace with your actual URL and parameters
+const response = await fetch('https://api.your-jeko-endpoint.example/payment-requests', {
+	method: 'POST',
+	headers: {
+		'X-API-KEY': 'your-api-key',
+		'X-API-KEY-ID': 'your-api-key-id',
+		'Content-Type': 'application/json'
+	},
+	body: JSON.stringify({
+		amountCents: 1000,
+		currency: 'XOF',
+		reference: `TEST-${Date.now()}`,
+		storeId: 'your-store-id',
+		paymentDetails: {
+			type: 'redirect',
+			data: {
+				paymentMethod: 'wave',
+				successUrl: 'https://your-site.example/success',
+				errorUrl: 'https://your-site.example/error'
+			}
+		}
+	})
+});
+```

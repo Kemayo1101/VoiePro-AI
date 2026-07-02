@@ -15,6 +15,7 @@ import PricingPage from "@/pages/PricingPage";
 import CareerDetailPage from "@/pages/CareerDetailPage";
 import CGUPage from "@/pages/CGUPage";
 import PrivacyPage from "@/pages/PrivacyPage";
+import PaymentReturnPage from "@/pages/PaymentReturnPage";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient({
@@ -36,6 +37,8 @@ function Router() {
           <Route path="/careers/:careerId" component={CareerDetailPage} />
           <Route path="/cgu" component={CGUPage} />
           <Route path="/confidentialite" component={PrivacyPage} />
+          <Route path="/payment/success" component={() => <PaymentReturnPage type="success" />} />
+          <Route path="/payment/error" component={() => <PaymentReturnPage type="error" />} />
           <Route component={NotFound} />
         </Switch>
       </main>

@@ -26,6 +26,10 @@ app.use(
   }),
 );
 app.use(cors());
+
+// Capture raw body for Jeko webhook BEFORE json middleware (needed for HMAC signature verification)
+app.use("/api/payments/jeko/webhook", express.raw({ type: "application/json" }));
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
