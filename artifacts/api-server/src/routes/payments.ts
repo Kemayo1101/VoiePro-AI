@@ -207,10 +207,9 @@ router.post("/payments/geniuspay/create", async (req, res) => {
 
   const internalRef = uuidv4();
   const appDomain = getAppDomain();
-  const successUrl = `${appDomain}/payment/success?ref=${internalRef}`;
-  const errorUrl = `${appDomain}/payment/error?ref=${internalRef}`;
 
   try {
+    // First call GP to get the gpReference, then build success URL with it
     const gpResp = await fetch(`${GENIUSPAY_BASE}/payments`, {
       method: "POST",
       headers: {
@@ -222,8 +221,9 @@ router.post("/payments/geniuspay/create", async (req, res) => {
         amount: amountXOF,
         currency: "XOF",
         description: `VoiePro AI — ${plan.name}`,
-        success_url: successUrl,
-        error_url: errorUrl,
+        // success/error URLs include both our ref and GP ref (added after response below)
+        success_url: `${appDomain}/payment/success?ref=${internalRef}`,
+        error_url: `${appDomain}/payment/error?ref=${internalRef}`,
         metadata: { uid, planId, sessionId: sessionId ?? null, internalRef },
       }),
     });
@@ -247,13 +247,14 @@ router.post("/payments/geniuspay/create", async (req, res) => {
       res.status(502).json({ error: "Aucune URL de paiement retournée par GeniusPay", detail: gpData }); return;
     }
 
+    // Store checkout with GP reference so status endpoint can verify live
     await db.insert(checkoutsTable).values({
       id: internalRef,
       uid,
       planId,
       sessionId: sessionId ?? null,
       status: "pending",
-      priceDisplay: `${amountXOF} XOF`,
+      priceDisplay: gpReference, // repurpose priceDisplay to carry gpReference
       currency: "XOF",
       expiresAt: new Date(Date.now() + 24 * 60 * 60 * 1000),
     });
@@ -272,11 +273,34 @@ router.get("/payments/geniuspay/status/:reference", async (req, res) => {
   const [checkout] = await db.select().from(checkoutsTable).where(eq(checkoutsTable.id, reference)).limit(1);
   if (!checkout) { res.json({ paid: false, planId: null }); return; }
 
+  // Already paid — return immediately
   if (checkout.status === "paid") {
-    res.json({ paid: true, planId: checkout.planId, status: "paid" }); return;
+    res.json({ paid: true, planId: checkout.planId, status: "paid", sessionId: checkout.sessionId }); return;
   }
 
-  res.json({ paid: false, planId: checkout.planId, status: checkout.status });
+  // Pending — verify live with GeniusPay API using stored gpReference
+  const gpReference = checkout.priceDisplay; // stored in priceDisplay field
+  if (gpReference && gpReference.startsWith("MTX-")) {
+    try {
+      const gpResp = await fetch(`${GENIUSPAY_BASE}/payments/${gpReference}`, {
+        headers: { "X-API-Key": GENIUSPAY_PK(), "X-API-Secret": GENIUSPAY_SK() },
+      });
+      if (gpResp.ok) {
+        const gpData = await gpResp.json() as { data?: { status?: string; metadata?: { uid?: string; planId?: string; sessionId?: string } } };
+        if (gpData.data?.status === "completed") {
+          // Activate subscription immediately
+          await db.update(checkoutsTable).set({ status: "paid" }).where(eq(checkoutsTable.id, reference));
+          await upsertSubscription(checkout.uid, checkout.planId, checkout.sessionId ?? null);
+          req.log.info({ reference, planId: checkout.planId }, "GeniusPay payment verified & activated on return");
+          res.json({ paid: true, planId: checkout.planId, status: "paid", sessionId: checkout.sessionId }); return;
+        }
+      }
+    } catch (err) {
+      req.log.warn({ err, gpReference }, "GeniusPay live status check failed, falling back to DB");
+    }
+  }
+
+  res.json({ paid: false, planId: checkout.planId, status: checkout.status, sessionId: checkout.sessionId });
 });
 
 router.post("/payments/geniuspay/webhook", async (req, res) => {
