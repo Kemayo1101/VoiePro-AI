@@ -1,8 +1,8 @@
 import { Router } from "express";
 import { v4 as uuidv4 } from "uuid";
 import { db } from "@workspace/db";
-import { quizSessionsTable } from "@workspace/db/schema";
-import { eq } from "drizzle-orm";
+import { quizSessionsTable, resultsTable } from "@workspace/db/schema";
+import { eq, and, isNull } from "drizzle-orm";
 import { getNextQuestion, normalizeQuestion } from "../lib/quizEngine";
 import { getAllQuestions } from "../lib/data";
 import { analyzeText, generateTargetedQuestions, mergeTextAndAnswers } from "../lib/textAnalyzer";
@@ -218,6 +218,27 @@ router.post("/quiz/submit-hybrid", async (req, res) => {
     .where(eq(quizSessionsTable.id, sessionId));
 
   res.json({ sessionId, isComplete: true, totalAnswers: Object.keys(merged).length });
+});
+
+// Link an anonymous session to a user account after login
+router.post("/quiz/claim-session", async (req, res) => {
+  const { sessionId, uid } = req.body as { sessionId?: string; uid?: string };
+  if (!sessionId || !uid) { res.status(400).json({ error: "sessionId and uid required" }); return; }
+
+  // Only claim if the session exists and has no uid (anonymous)
+  const [session] = await db.select().from(quizSessionsTable)
+    .where(and(eq(quizSessionsTable.id, sessionId), isNull(quizSessionsTable.uid)))
+    .limit(1);
+
+  if (!session) { res.json({ claimed: false, reason: "not_found_or_already_owned" }); return; }
+
+  await db.update(quizSessionsTable).set({ uid }).where(eq(quizSessionsTable.id, sessionId));
+  await db.update(resultsTable).set({ uid }).where(
+    and(eq(resultsTable.sessionId, sessionId), isNull(resultsTable.uid))
+  );
+
+  req.log.info({ sessionId, uid }, "Anonymous quiz session claimed after login");
+  res.json({ claimed: true, sessionId });
 });
 
 export default router;

@@ -66,6 +66,8 @@ export default function QuizPage() {
       mode: selectedMode,
       country: null,
     });
+    // Persist session ID so it can be claimed after login on any device
+    localStorage.setItem("voiepro-pending-session", session.id);
     return session.id;
   };
 

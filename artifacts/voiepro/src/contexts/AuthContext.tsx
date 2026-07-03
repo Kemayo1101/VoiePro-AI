@@ -39,6 +39,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setUser(u);
       setLoading(false);
       if (u) {
+        // Register/update profile in our DB
         try {
           await api.post("/auth/profile", {
             uid: u.uid,
@@ -47,6 +48,16 @@ export function AuthProvider({ children }: { children: ReactNode }) {
             avatarUrl: u.photoURL ?? null,
           });
         } catch {}
+
+        // Claim any anonymous quiz session created before login
+        const pendingSession = localStorage.getItem("voiepro-pending-session");
+        if (pendingSession) {
+          try {
+            await api.post("/quiz/claim-session", { sessionId: pendingSession, uid: u.uid });
+          } catch {}
+          // Always clear — even if claim fails (session may already be owned)
+          localStorage.removeItem("voiepro-pending-session");
+        }
       }
     });
     return unsub;
