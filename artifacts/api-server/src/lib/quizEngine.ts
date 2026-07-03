@@ -134,6 +134,37 @@ export function getNextQuestion(
   return null;
 }
 
+// Semantic mappings for specific answer values that directly signal dimension level
+const ANSWER_DIM_SCORE: Record<string, number> = {
+  // Personnalité — ambition / drive
+  tres_positif: 9, adapte_bien: 7, accepte_difficilement: 4, difficile: 3, tres_difficile: 2,
+  tres_competitif: 9, competitif: 7, collaboratif: 5, non_competitif: 3,
+  leader_formel: 9, leader_informel: 8, specialiste: 6, executant_efficace: 5, mediateur: 6, observateur: 4, createur_idees: 7,
+  // Personnalité — rigueur
+  tres_rigoureux: 9, rigoureux_quand_besoin: 7, creatif_desordre: 5, besoin_aide: 4, desorganise: 2,
+  // Personnalité — réaction à l'échec
+  rebondit_vite: 9, apprend_continue: 8, affecte_mais_surmonte: 6, demotivant: 3, evite_risques: 3,
+  // Stabilité émotionnelle
+  tres_stable: 9, stable: 7, variable: 5, intense: 4, tres_emotif: 3,
+  // Aptitudes cognitives — compétences en prog
+  expert: 10, avance: 8, intermediaire: 6, debutant: 4, notions: 3, aucune: 1,
+  // Aptitudes cognitives — vitesse
+  tres_rapide_surface: 7, rapide_efficace: 8, lent_profond: 6, variable_speed: 5,
+  // Objectifs — horizon
+  "3_mois": 9, "6_mois": 8, "1_an": 7, "2_3_ans": 6, "5_ans_plus": 4,
+  // Valeurs — impact social
+  imperatif: 9, important: 7, bonus: 5, indifferent: 3, non: 1,
+  // Compétences — auto-évaluation vs pairs
+  top5: 10, top20: 8, dans_la_moyenne: 5, en_dessous: 3, tres_en_dessous: 1,
+  // Style travail — gestion deadlines
+  anticipe_toujours: 9, dans_les_temps: 7, procrastine_mais_livre: 5, sous_pression_meilleur: 6, deadline_probleme: 2,
+  // Formation longue
+  oui_absolument: 9, oui_conditions: 7, prefere_court: 4, impossible: 1,
+  // Temps formation/semaine
+  temps_plein: 9, "10_20h": 7, "5_10h": 5, "2_5h": 3, moins_2h: 1,
+};
+
+
 export function calculateDimensionScores(answers: Record<string, string>): Record<string, number> {
   const allQ = getAllQuestions();
   const dimScores: Record<string, number[]> = {};
@@ -146,25 +177,47 @@ export function calculateDimensionScores(answers: Record<string, string>): Recor
     if (!dimScores[dim]) dimScores[dim] = [];
 
     let score = 5;
+
     if (q.type === "scale" || q.type === "scale_bipolar") {
       const v = parseFloat(answer);
-      if (!isNaN(v)) score = (v / 10) * 10;
+      if (!isNaN(v)) {
+        // Normalise to 0-10 range. Default scale is 1-5, so: (v - 1) / (5 - 1) * 10
+        const opts = q.options as { min?: number; max?: number } | null;
+        const scaleMin = (opts && typeof opts === "object" && !Array.isArray(opts) ? opts.min : null) ?? 1;
+        const scaleMax = (opts && typeof opts === "object" && !Array.isArray(opts) ? opts.max : null) ?? 5;
+        const range = Math.max(1, scaleMax - scaleMin);
+        score = ((v - scaleMin) / range) * 10;
+      }
     } else if (q.type === "boolean") {
       score = answer === "oui" || answer === "true" ? 8 : 3;
     } else if (q.type === "number") {
       const v = parseFloat(answer);
       if (!isNaN(v)) score = Math.min(10, Math.max(0, v / 10));
     } else if (q.type === "single_choice" || q.type === "dropdown") {
-      score = 6;
+      // Use semantic mapping if available, otherwise neutral 6
+      score = ANSWER_DIM_SCORE[answer] ?? 6;
     } else if (q.type === "multi_choice" || q.type === "rank_top3" || q.type === "rank_top5") {
-      score = 7;
+      // For multi-choice: count how many high-signal choices were made
+      const tokens = answer.split(",").map((t) => t.trim()).filter(Boolean);
+      const tokenScores = tokens
+        .map((t) => ANSWER_DIM_SCORE[t])
+        .filter((s): s is number => s !== undefined);
+      score = tokenScores.length > 0
+        ? tokenScores.reduce((a, b) => a + b, 0) / tokenScores.length
+        : 7;
     } else if (q.type === "open_text") {
-      score = answer.length > 50 ? 8 : 5;
+      // Longer, more detailed answers signal stronger engagement with this dimension
+      const len = answer.trim().length;
+      if (len > 200) score = 9;
+      else if (len > 100) score = 8;
+      else if (len > 50) score = 7;
+      else if (len > 20) score = 5;
+      else score = 3;
     } else if (q.type === "scenario") {
-      score = 6.5;
+      score = ANSWER_DIM_SCORE[answer] ?? 6.5;
     }
 
-    dimScores[dim].push(score);
+    dimScores[dim].push(Math.max(0, Math.min(10, score)));
   }
 
   const result: Record<string, number> = {};

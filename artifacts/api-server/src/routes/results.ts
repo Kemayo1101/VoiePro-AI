@@ -12,6 +12,7 @@ import {
   getRecommendedActivities,
 } from "../lib/matchingEngine";
 import { calculateDimensionScores } from "../lib/quizEngine";
+import { analyzeText } from "../lib/textAnalyzer";
 
 const router = Router();
 
@@ -40,7 +41,16 @@ router.get("/results/:sessionId", async (req, res) => {
   if (!session) { res.status(404).json({ error: "Session not found" }); return; }
 
   const answers = (session.answers as Record<string, string>) ?? {};
-  const topCareers = matchCareers(answers);
+
+  // Extract text analysis signals for description_libre and hybrid modes
+  let textSignals: Record<string, number> | undefined;
+  const freeText = answers["free_text"] ?? "";
+  if ((session.mode === "description_libre" || session.mode === "hybrid") && freeText.length > 20) {
+    const textResult = analyzeText(freeText);
+    textSignals = textResult.sectorSignals;
+  }
+
+  const topCareers = matchCareers(answers, textSignals);
   const { score: confidenceScore, label: confidenceLabel } = calculateConfidence(answers);
   const dimScores = calculateDimensionScores(answers);
   const profileSummary = generateProfileSummary(dimScores, topCareers);
