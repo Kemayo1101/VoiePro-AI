@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { getCareersData, getSalairesData } from "../lib/data";
+import { getCareersData, getSalairesData, getMarketData } from "../lib/data";
 
 const router = Router();
 
@@ -66,6 +66,22 @@ router.post("/careers/compare", (req, res) => {
   res.json({ careers: matched });
 });
 
+// Match a career name to market.json entry by fuzzy keyword overlap
+function findMarketEntry(metierName: string): Record<string, unknown> | null {
+  const market = getMarketData() as { metiers?: Array<Record<string, unknown>> };
+  if (!market.metiers) return null;
+  const normalize = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s]/g, "");
+  const tokens = normalize(metierName).split(/\s+/).filter((t) => t.length > 3);
+  let best: Record<string, unknown> | null = null;
+  let bestScore = 0;
+  for (const m of market.metiers) {
+    const nom = normalize(String(m.nom ?? ""));
+    const matches = tokens.filter((t) => nom.includes(t)).length;
+    if (matches > bestScore) { bestScore = matches; best = m; }
+  }
+  return bestScore >= 2 ? best : null;
+}
+
 router.get("/careers/:careerId", (req, res) => {
   const { careerId } = req.params;
   const { careers } = getCareersData();
@@ -81,6 +97,11 @@ router.get("/careers/:careerId", (req, res) => {
     if (metiers[career.metier]) salairesByCountry[pays] = metiers[career.metier];
   }
 
+  // Enrich with market.json data when available
+  const marketEntry = findMarketEntry(career.metier);
+  const tendanceGlobal = career.tendance_globale_detail as Record<string, unknown>;
+  const tendanceAfrique = (career.tendance_afrique_ouest ?? {}) as Record<string, unknown>;
+
   res.json({
     id: career.id,
     metier: career.metier,
@@ -91,13 +112,32 @@ router.get("/careers/:careerId", (req, res) => {
     niveauEtudes: career.niveau_etudes,
     formationsRecommandees: career.formations_recommandees,
     tendance: career.tendance,
-    tendanceGlobale: career.tendance_globale_detail,
-    tendanceMarche: career.tendance_afrique_ouest ?? {},
+    tendanceGlobale: tendanceGlobal,
+    tendanceMarche: tendanceAfrique,
     salairesByCountry,
+    salairesFCFA: career.salaires_fcfa_detail ?? null,
     simulateurVie: career.simulateur_vie ?? {},
-    planAction: career.plan_action_12_mois ? Object.values(career.plan_action_12_mois) : [],
+    planAction: Array.isArray(career.plan_action_12_mois)
+      ? career.plan_action_12_mois
+      : career.plan_action_12_mois ? Object.values(career.plan_action_12_mois) : [],
     statsEmploi: career.statistiques_emploi,
-    scoreMarche: (career.tendance_globale_detail as { score_tendance?: number })?.score_tendance ?? null,
+    evolutionCarriere: career.evolution_carriere ?? null,
+    debouches: career.debouches ?? [],
+    alertesMarche: career.alertes_marche ?? [],
+    certifications: career.certifications_cles ?? [],
+    typeTravail: career.type_travail ?? null,
+    recruteurs: (tendanceAfrique.principaux_recruteurs_locaux as string[]) ?? [],
+    scoreMarche: (tendanceGlobal.score_tendance as number) ?? null,
+    // From market.json (richer skills data)
+    competencesMarche: marketEntry
+      ? (marketEntry.competences_les_plus_demandees as Array<{ competence: string; score_demande: number }>) ?? []
+      : [],
+    alertesMarcheRiche: marketEntry
+      ? (marketEntry.alertes_marche as string[]) ?? []
+      : [],
+    certificationsMarche: marketEntry
+      ? (marketEntry.certifications_reconnues as Array<{ nom: string; valeur_marche: string; duree_prep: string }>) ?? []
+      : [],
   });
 });
 
