@@ -120,6 +120,30 @@ function parsePct(s?: unknown): number {
   return m ? parseInt(m[1], 10) : 0;
 }
 
+const PLAN_RANK: Record<string, number> = { free: 0, metiers: 1, formations: 2, premium: 3 };
+function planAtLeast(plan: string, required: string) {
+  return (PLAN_RANK[plan] ?? 0) >= (PLAN_RANK[required] ?? 0);
+}
+
+function LockedTabOverlay({ message, planName, price, onUpgrade }: { message: string; planName: string; price: string; onUpgrade: () => void }) {
+  return (
+    <div style={{ textAlign: "center", padding: "4rem 2rem", background: "rgba(29,78,216,0.04)", borderRadius: "1rem", border: "1px dashed var(--blue)" }}>
+      <div style={{ fontSize: "3rem", marginBottom: "0.75rem" }}>🔒</div>
+      <h3 style={{ margin: "0 0 0.5rem", fontWeight: 800 }}>{message}</h3>
+      <p style={{ color: "var(--text-secondary)", marginBottom: "1.5rem", fontSize: "0.9rem" }}>
+        Disponible avec le <strong>{planName}</strong>
+      </p>
+      <button
+        className="btn-primary"
+        style={{ fontSize: "1rem", padding: "0.75rem 2rem" }}
+        onClick={onUpgrade}
+      >
+        🚀 {planName} — {price}
+      </button>
+    </div>
+  );
+}
+
 /* ── Main Page ───────────────────────────────────────────────── */
 export default function CareerDetailPage() {
   const params = useParams<{ careerId: string }>();
@@ -128,6 +152,14 @@ export default function CareerDetailPage() {
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<"overview" | "market" | "simulator" | "salary" | "action">("overview");
   const [simYear, setSimYear] = useState<"annee_1" | "annee_3" | "annee_5" | "annee_10">("annee_1");
+
+  // Read plan from URL search params (passed by ResultsPage)
+  const urlPlan = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("plan") ?? "free" : "free";
+  const effectivePlan = PLAN_RANK[urlPlan] !== undefined ? urlPlan : "free";
+
+  const canSeeMarket = planAtLeast(effectivePlan, "formations");
+  const canSeeSimulator = planAtLeast(effectivePlan, "premium");
+  const canSeeSalary = planAtLeast(effectivePlan, "premium");
 
   useEffect(() => {
     api.get<CareerDetail>(`/careers/${careerId}`)
@@ -188,11 +220,11 @@ export default function CareerDetailPage() {
     : career.competencesRequises.slice(0, 8).map((s, i) => ({ competence: s, score_demande: 90 - i * 5 }));
 
   const tabs = [
-    { key: "overview", label: "📋 Aperçu" },
-    { key: "market", label: "📈 Tendances marché" },
-    { key: "simulator", label: "🔮 Simulateur de vie" },
-    { key: "salary", label: "💰 Salaires" },
-    { key: "action", label: "🗺️ Plan d'action" },
+    { key: "overview", label: "📋 Aperçu", locked: false },
+    { key: "market", label: `📈 Tendances${!canSeeMarket ? " 🔒" : ""}`, locked: !canSeeMarket },
+    { key: "simulator", label: `🔮 Simulateur${!canSeeSimulator ? " 🔒" : ""}`, locked: !canSeeSimulator },
+    { key: "salary", label: `💰 Salaires${!canSeeSalary ? " 🔒" : ""}`, locked: !canSeeSalary },
+    { key: "action", label: "🗺️ Plan d'action", locked: false },
   ] as const;
 
   const salaryCountries = Object.entries(career.salairesByCountry).filter(([, v]) => v?.moyen);
@@ -285,7 +317,15 @@ export default function CareerDetailPage() {
       {/* ═══════════════════════════════════════════════════════ */}
       {/* ── MARCHÉ ── */}
       {/* ═══════════════════════════════════════════════════════ */}
-      {activeTab === "market" && (
+      {activeTab === "market" && !canSeeMarket && (
+        <LockedTabOverlay
+          message="Tendances du marché verrouillées"
+          planName="Pack Formations"
+          price="$3.99"
+          onUpgrade={() => window.history.back()}
+        />
+      )}
+      {activeTab === "market" && canSeeMarket && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
 
           {/* Score global + mini KPIs */}
@@ -470,7 +510,15 @@ export default function CareerDetailPage() {
       {/* ═══════════════════════════════════════════════════════ */}
       {/* ── SIMULATEUR DE VIE ── */}
       {/* ═══════════════════════════════════════════════════════ */}
-      {activeTab === "simulator" && (
+      {activeTab === "simulator" && !canSeeSimulator && (
+        <LockedTabOverlay
+          message="Simulateur de vie verrouillé"
+          planName="Pack Premium"
+          price="$7.99"
+          onUpgrade={() => window.history.back()}
+        />
+      )}
+      {activeTab === "simulator" && canSeeSimulator && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
 
           {/* Année slider */}
@@ -619,7 +667,15 @@ export default function CareerDetailPage() {
       {/* ═══════════════════════════════════════════════════════ */}
       {/* ── SALAIRES ── */}
       {/* ═══════════════════════════════════════════════════════ */}
-      {activeTab === "salary" && (
+      {activeTab === "salary" && !canSeeSalary && (
+        <LockedTabOverlay
+          message="Salaires adaptés au pays verrouillés"
+          planName="Pack Premium"
+          price="$7.99"
+          onUpgrade={() => window.history.back()}
+        />
+      )}
+      {activeTab === "salary" && canSeeSalary && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
           {/* FCFA detail */}
           {career.salairesFCFA && (

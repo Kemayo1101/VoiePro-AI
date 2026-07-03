@@ -49,6 +49,12 @@ interface Subscription {
   status: string;
 }
 
+const PLAN_RANK: Record<string, number> = { free: 0, metiers: 1, formations: 2, premium: 3 };
+
+function planAtLeast(effectivePlan: string, required: string): boolean {
+  return (PLAN_RANK[effectivePlan] ?? 0) >= (PLAN_RANK[required] ?? 0);
+}
+
 export default function ResultsPage() {
   const params = useParams<{ sessionId: string }>();
   const sessionId = params.sessionId;
@@ -91,7 +97,7 @@ export default function ResultsPage() {
     if (sessionId) load();
   }, [sessionId, user]);
 
-  const handlePaymentSuccess = async (planId: string) => {
+  const handlePaymentSuccess = async (_planId: string) => {
     setSelectedPlan(null);
     const r = await api.get<Results>(`/results/${sessionId}`);
     setResults(r);
@@ -99,6 +105,11 @@ export default function ResultsPage() {
       const sub = await api.get<Subscription>(`/payments/subscription/${user.uid}`);
       setSubscription(sub);
     }
+  };
+
+  const openPlan = (planId: string) => {
+    const plan = plans.find((p) => p.id === planId);
+    if (plan) setSelectedPlan(plan);
   };
 
   const generatePdf = async () => {
@@ -138,7 +149,19 @@ export default function ResultsPage() {
     }
   };
 
-  const visibleCareers = effectivePlan === "free" ? results?.topCareers.slice(0, 3) : results?.topCareers;
+  const isFree = effectivePlan === "free";
+  const canSeeCareers10 = planAtLeast(effectivePlan, "metiers");
+  const canSeeFormations = planAtLeast(effectivePlan, "formations");
+  const canDownloadPdf = planAtLeast(effectivePlan, "metiers");
+  const canEmail = planAtLeast(effectivePlan, "premium");
+
+  const unlockedCareers = isFree
+    ? (results?.topCareers.slice(0, 3) ?? [])
+    : (results?.topCareers ?? []);
+
+  const lockedCareers = isFree
+    ? (results?.topCareers.slice(3) ?? [])
+    : [];
 
   if (loading) {
     return (
@@ -169,6 +192,7 @@ export default function ResultsPage() {
         <p style={{ color: "var(--text-secondary)" }}>Analyse basée sur vos réponses — {new Date(results.createdAt).toLocaleDateString("fr-FR")}</p>
       </div>
 
+      {/* ── Hero: confidence + summary ── */}
       <div style={{ display: "flex", gap: "1.5rem", justifyContent: "center", alignItems: "center", flexWrap: "wrap", marginBottom: "2.5rem" }}>
         <ConfidenceScore score={results.confidenceScore} label={results.confidenceLabel} />
         <div style={{ flex: 1, minWidth: 250 }}>
@@ -179,9 +203,24 @@ export default function ResultsPage() {
         </div>
       </div>
 
+      {/* ── Plan badge ── */}
+      {!isFree && (
+        <div style={{ display: "flex", justifyContent: "center", marginBottom: "1.5rem" }}>
+          <span className="badge badge-green" style={{ fontSize: "0.875rem", padding: "0.4rem 1.25rem" }}>
+            ✅ {plans.find(p => p.id === effectivePlan)?.name ?? effectivePlan} activé
+          </span>
+        </div>
+      )}
+
+      {/* ── Tabs ── */}
       <div style={{ display: "flex", gap: "0.5rem", marginBottom: "1.5rem", overflowX: "auto", paddingBottom: "0.25rem" }}>
         {(["careers", "profile", "formations", "report"] as const).map((tab) => {
-          const labels: Record<typeof tab, string> = { careers: "🎯 Métiers", profile: "👤 Profil", formations: "📚 Formations", report: "📄 Rapport" };
+          const labels: Record<typeof tab, string> = {
+            careers: "🎯 Métiers",
+            profile: "👤 Profil",
+            formations: `📚 Formations${!canSeeFormations ? " 🔒" : ""}`,
+            report: `📄 Rapport${!canDownloadPdf ? " 🔒" : ""}`,
+          };
           return (
             <button
               key={tab}
@@ -194,44 +233,80 @@ export default function ResultsPage() {
         })}
       </div>
 
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* ── TAB: MÉTIERS ── */}
+      {/* ═══════════════════════════════════════════════════════ */}
       {activeTab === "careers" && (
         <div>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "1rem" }}>
             <h2 style={{ margin: 0, fontSize: "1.25rem", fontWeight: 700 }}>
-              Métiers compatibles {effectivePlan !== "free" ? `(Top ${results.topCareers.length})` : "(Top 3 — Gratuit)"}
+              Métiers compatibles {canSeeCareers10 ? `(Top ${results.topCareers.length})` : "(Top 3 — Gratuit)"}
             </h2>
-            {effectivePlan === "free" && (
+            {isFree && (
               <span className="badge badge-orange">🔒 {results.topCareers.length - 3} métiers verrouillés</span>
             )}
           </div>
 
-          <div style={{ display: "flex", flexDirection: "column", gap: "1rem", marginBottom: "1.5rem" }}>
-            {visibleCareers?.map((c, i) => (
-              <CareerCard key={c.id} career={c} rank={i + 1} locked={false} />
-            ))}
-            {effectivePlan === "free" && results.topCareers.slice(3, 5).map((c, i) => (
-              <CareerCard key={c.id} career={c} rank={i + 4} locked={true} />
+          {/* Unlocked careers */}
+          <div style={{ display: "flex", flexDirection: "column", gap: "1rem", marginBottom: isFree ? "0" : "1.5rem" }}>
+            {unlockedCareers.map((c, i) => (
+              <CareerCard key={c.id} career={c} rank={i + 1} locked={false} plan={effectivePlan} sessionId={sessionId} />
             ))}
           </div>
 
-          {effectivePlan === "free" && (
-            <div style={{ textAlign: "center", padding: "2rem", background: "rgba(29,78,216,0.05)", borderRadius: "1rem", border: "1px dashed var(--blue)" }}>
-              <div style={{ fontSize: "2rem", marginBottom: "0.5rem" }}>🔓</div>
-              <h3 style={{ margin: "0 0 0.5rem" }}>Débloquez tous vos métiers</h3>
-              <p style={{ color: "var(--text-secondary)", marginBottom: "1.25rem", fontSize: "0.9rem" }}>
-                Accédez aux 10 métiers compatibles avec analyses détaillées, données salariales et plan d'action
-              </p>
-              <button className="btn-primary" onClick={() => {
-                const plan = plans.find((p) => p.id === "metiers");
-                if (plan) setSelectedPlan(plan);
+          {/* Locked careers — blurred stack with overlay CTA */}
+          {isFree && lockedCareers.length > 0 && (
+            <div style={{ position: "relative", marginTop: "1rem" }}>
+              {/* Blurred preview (non-interactive) */}
+              <div style={{ filter: "blur(5px)", pointerEvents: "none", userSelect: "none", display: "flex", flexDirection: "column", gap: "1rem" }}>
+                {lockedCareers.map((c, i) => (
+                  <CareerCard key={c.id} career={c} rank={i + 4} locked={false} />
+                ))}
+              </div>
+
+              {/* Gradient overlay with CTA */}
+              <div style={{
+                position: "absolute", inset: 0,
+                background: "linear-gradient(to bottom, rgba(var(--bg-primary-rgb, 255,255,255), 0) 0%, var(--bg-primary, #fff) 35%)",
+                display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-end",
+                padding: "2rem",
               }}>
-                🚀 Pack Métiers — {plans.find((p) => p.id === "metiers")?.priceDisplay ?? "€1.00"}
+                <div style={{ textAlign: "center", maxWidth: 420 }}>
+                  <div style={{ fontSize: "2.25rem", marginBottom: "0.5rem" }}>🔓</div>
+                  <h3 style={{ margin: "0 0 0.5rem", fontSize: "1.2rem", fontWeight: 800 }}>
+                    {lockedCareers.length} métiers verrouillés
+                  </h3>
+                  <p style={{ color: "var(--text-secondary)", marginBottom: "1.25rem", fontSize: "0.9rem", lineHeight: 1.6 }}>
+                    Accédez aux 10 métiers compatibles avec analyses détaillées, données salariales et plan d'action personnalisé.
+                  </p>
+                  <button className="btn-primary" style={{ fontSize: "1rem", padding: "0.75rem 2rem" }} onClick={() => openPlan("metiers")}>
+                    🚀 Pack Métiers — {plans.find((p) => p.id === "metiers")?.priceDisplay ?? "$1.00"}
+                  </button>
+                  <p style={{ color: "var(--text-secondary)", fontSize: "0.78rem", marginTop: "0.75rem" }}>
+                    Paiement unique · Accès immédiat
+                  </p>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Upgrade prompt when metiers unlocked but not premium */}
+          {!isFree && !planAtLeast(effectivePlan, "premium") && (
+            <div style={{ marginTop: "1.5rem", textAlign: "center", padding: "1.25rem", background: "rgba(29,78,216,0.04)", borderRadius: "0.75rem", border: "1px solid rgba(29,78,216,0.12)" }}>
+              <p style={{ margin: "0 0 0.75rem", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
+                💎 Débloquez le simulateur de vie, les salaires locaux et le rapport complet
+              </p>
+              <button className="btn-secondary" style={{ fontSize: "0.85rem" }} onClick={() => openPlan("premium")}>
+                Pack Premium — {plans.find((p) => p.id === "premium")?.priceDisplay ?? "$7.99"}
               </button>
             </div>
           )}
         </div>
       )}
 
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* ── TAB: PROFIL ── */}
+      {/* ═══════════════════════════════════════════════════════ */}
       {activeTab === "profile" && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           <div className="card">
@@ -262,15 +337,25 @@ export default function ResultsPage() {
         </div>
       )}
 
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* ── TAB: FORMATIONS ── */}
+      {/* ═══════════════════════════════════════════════════════ */}
       {activeTab === "formations" && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
-          {effectivePlan === "free" || effectivePlan === "metiers" ? (
-            <div style={{ textAlign: "center", padding: "3rem 2rem", background: "rgba(29,78,216,0.05)", borderRadius: "1rem", border: "1px dashed var(--blue)" }}>
-              <div style={{ fontSize: "2.5rem", marginBottom: "0.75rem" }}>📚</div>
-              <h3 style={{ margin: "0 0 0.5rem" }}>Formations & Activités</h3>
-              <p style={{ color: "var(--text-secondary)", marginBottom: "1.25rem" }}>Débloquez les formations recommandées et activités complémentaires</p>
-              <button className="btn-primary" onClick={() => { const p = plans.find((pl) => pl.id === "formations"); if (p) setSelectedPlan(p); }}>
-                Pack Formations — {plans.find((p) => p.id === "formations")?.priceDisplay ?? "€3.99"}
+          {!canSeeFormations ? (
+            <div style={{ textAlign: "center", padding: "3rem 2rem", background: "rgba(29,78,216,0.04)", borderRadius: "1rem", border: "1px dashed var(--blue)" }}>
+              <div style={{ fontSize: "3rem", marginBottom: "0.75rem" }}>📚</div>
+              <h3 style={{ margin: "0 0 0.5rem", fontWeight: 800 }}>Formations & Activités verrouillées</h3>
+              <p style={{ color: "var(--text-secondary)", marginBottom: "0.5rem", lineHeight: 1.6 }}>
+                Formations recommandées, activités complémentaires et tendances du marché sont inclus dans le Pack Formations.
+              </p>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", justifyContent: "center", marginBottom: "1.5rem" }}>
+                {["🎓 Formations sur mesure", "⚡ Activités complémentaires", "📈 Tendances du marché", "📄 PDF Formations"].map(f => (
+                  <span key={f} className="badge badge-purple" style={{ fontSize: "0.8rem" }}>{f}</span>
+                ))}
+              </div>
+              <button className="btn-primary" style={{ fontSize: "1rem", padding: "0.75rem 2rem" }} onClick={() => openPlan("formations")}>
+                Pack Formations — {plans.find((p) => p.id === "formations")?.priceDisplay ?? "$3.99"}
               </button>
             </div>
           ) : (
@@ -297,43 +382,84 @@ export default function ResultsPage() {
                   ))}
                 </div>
               </div>
+              {!planAtLeast(effectivePlan, "premium") && (
+                <div style={{ textAlign: "center", padding: "1.25rem", background: "rgba(124,58,237,0.05)", borderRadius: "0.75rem", border: "1px solid rgba(124,58,237,0.15)" }}>
+                  <p style={{ margin: "0 0 0.75rem", fontSize: "0.875rem", color: "var(--text-secondary)" }}>
+                    💎 Simulateur de vie, salaires locaux et rapport complet avec le Pack Premium
+                  </p>
+                  <button className="btn-secondary" style={{ fontSize: "0.85rem" }} onClick={() => openPlan("premium")}>
+                    Pack Premium — {plans.find((p) => p.id === "premium")?.priceDisplay ?? "$7.99"}
+                  </button>
+                </div>
+              )}
             </>
           )}
         </div>
       )}
 
+      {/* ═══════════════════════════════════════════════════════ */}
+      {/* ── TAB: RAPPORT ── */}
+      {/* ═══════════════════════════════════════════════════════ */}
       {activeTab === "report" && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+
+          {/* PDF download */}
           <div className="card">
-            <h3 style={{ margin: "0 0 1rem", fontWeight: 700 }}>📄 Rapport PDF</h3>
-            <p style={{ color: "var(--text-secondary)", fontSize: "0.9rem", marginBottom: "1.25rem" }}>
-              Téléchargez votre rapport complet d'orientation au format PDF pour le consulter ou le partager.
-            </p>
-            {(effectivePlan === "formations" || effectivePlan === "premium") && user ? (
-              <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
-                <button className="btn-primary" onClick={generatePdf} disabled={generating}>
-                  {generating ? "⏳ Génération..." : "📥 Télécharger PDF"}
-                </button>
-                {pdfUrl && <a className="btn-secondary" href={pdfUrl} target="_blank" rel="noopener noreferrer">Voir le PDF</a>}
+            <h3 style={{ margin: "0 0 0.5rem", fontWeight: 700 }}>📥 Téléchargement PDF</h3>
+
+            {/* Metiers PDF */}
+            {!canDownloadPdf ? (
+              <div>
+                <p style={{ color: "var(--text-secondary)", fontSize: "0.9rem", marginBottom: "1rem" }}>
+                  Téléchargez votre rapport complet d'orientation au format PDF.
+                </p>
+                <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
+                  <div style={{ fontSize: "0.875rem", color: "var(--text-secondary)", padding: "0.75rem", background: "var(--bg-primary)", borderRadius: "0.5rem" }}>
+                    🔒 Disponible à partir du Pack Métiers ($1)
+                  </div>
+                  <button className="btn-primary" onClick={() => openPlan("metiers")}>
+                    Pack Métiers — {plans.find((p) => p.id === "metiers")?.priceDisplay ?? "$1.00"}
+                  </button>
+                </div>
               </div>
             ) : (
-              <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
-                <div style={{ fontSize: "0.875rem", color: "var(--text-secondary)", padding: "0.75rem", background: "var(--bg-primary)", borderRadius: "0.5rem" }}>
-                  🔒 Disponible avec Pack Formations ou Premium
-                </div>
-                <button className="btn-primary" onClick={() => { const p = plans.find((pl) => pl.id === "formations"); if (p) setSelectedPlan(p); }}>
-                  Débloquer — {plans.find((p) => p.id === "formations")?.priceDisplay}
-                </button>
+              <div>
+                <p style={{ color: "var(--text-secondary)", fontSize: "0.9rem", marginBottom: "1rem" }}>
+                  Rapport {effectivePlan === "metiers" ? "Métiers" : effectivePlan === "formations" ? "Formations & Activités" : "Premium complet"} inclus dans votre plan.
+                </p>
+                {user ? (
+                  <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
+                    <button className="btn-primary" onClick={generatePdf} disabled={generating}>
+                      {generating ? "⏳ Génération..." : "📥 Télécharger PDF"}
+                    </button>
+                    {pdfUrl && <a className="btn-secondary" href={pdfUrl} target="_blank" rel="noopener noreferrer">Voir le PDF</a>}
+                  </div>
+                ) : (
+                  <div style={{ fontSize: "0.875rem", color: "var(--text-secondary)", padding: "0.75rem", background: "var(--bg-primary)", borderRadius: "0.5rem" }}>
+                    🔐 Connectez-vous pour télécharger votre PDF
+                  </div>
+                )}
+
+                {/* Upgrade to formations if on metiers */}
+                {effectivePlan === "metiers" && (
+                  <div style={{ marginTop: "1rem", padding: "0.875rem", background: "rgba(29,78,216,0.05)", borderRadius: "0.5rem", fontSize: "0.875rem" }}>
+                    <strong>📚 Pack Formations</strong> inclut le rapport Formations & Activités +{" "}
+                    <button style={{ background: "none", border: "none", color: "var(--blue)", cursor: "pointer", fontWeight: 600, padding: 0, textDecoration: "underline" }} onClick={() => openPlan("formations")}>
+                      Débloquer ({plans.find(p => p.id === "formations")?.priceDisplay})
+                    </button>
+                  </div>
+                )}
               </div>
             )}
           </div>
 
+          {/* Email report */}
           <div className="card">
-            <h3 style={{ margin: "0 0 1rem", fontWeight: 700 }}>📧 Recevoir par email</h3>
-            <p style={{ color: "var(--text-secondary)", fontSize: "0.9rem", marginBottom: "1.25rem" }}>
-              Recevez votre rapport directement dans votre boîte mail.
+            <h3 style={{ margin: "0 0 0.5rem", fontWeight: 700 }}>📧 Recevoir par email</h3>
+            <p style={{ color: "var(--text-secondary)", fontSize: "0.9rem", marginBottom: "1rem" }}>
+              Recevez votre rapport complet directement dans votre boîte mail.
             </p>
-            {effectivePlan === "premium" && user?.email ? (
+            {canEmail && user?.email ? (
               <div>
                 <p style={{ fontSize: "0.875rem", marginBottom: "0.75rem" }}>Envoi à : <strong>{user.email}</strong></p>
                 {emailSent ? (
@@ -347,17 +473,38 @@ export default function ResultsPage() {
             ) : (
               <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
                 <div style={{ fontSize: "0.875rem", color: "var(--text-secondary)", padding: "0.75rem", background: "var(--bg-primary)", borderRadius: "0.5rem" }}>
-                  🔒 Disponible avec Pack Premium
+                  🔒 Disponible avec Pack Premium — rapport complet par email
                 </div>
-                <button className="btn-primary" onClick={() => { const p = plans.find((pl) => pl.id === "premium"); if (p) setSelectedPlan(p); }}>
-                  Pack Premium — {plans.find((p) => p.id === "premium")?.priceDisplay}
+                <button className="btn-primary" onClick={() => openPlan("premium")}>
+                  Pack Premium — {plans.find((p) => p.id === "premium")?.priceDisplay ?? "$7.99"}
                 </button>
               </div>
             )}
           </div>
+
+          {/* Plans comparison */}
+          {isFree && (
+            <div className="card" style={{ background: "rgba(29,78,216,0.03)" }}>
+              <h3 style={{ margin: "0 0 1rem", fontWeight: 700 }}>💎 Comparer les packs</h3>
+              <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
+                {plans.filter(p => p.id !== "free").map(plan => (
+                  <div key={plan.id} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0.875rem 1rem", background: "var(--bg-primary)", borderRadius: "0.75rem", gap: "1rem", flexWrap: "wrap" }}>
+                    <div>
+                      <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>{plan.name}</div>
+                      <div style={{ fontSize: "0.8rem", color: "var(--text-secondary)" }}>{plan.features.slice(0, 2).join(" · ")}</div>
+                    </div>
+                    <button className="btn-primary" style={{ fontSize: "0.85rem", padding: "0.5rem 1.25rem", whiteSpace: "nowrap" }} onClick={() => setSelectedPlan(plan)}>
+                      {plan.priceDisplay}
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       )}
 
+      {/* ── Bottom actions ── */}
       <div style={{ marginTop: "2.5rem", display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
         <button className="btn-secondary" onClick={() => navigate("/quiz")}>🔄 Refaire le test</button>
         {user && <button className="btn-secondary" onClick={() => navigate("/dashboard")}>📊 Mon dashboard</button>}

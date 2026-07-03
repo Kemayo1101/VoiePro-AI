@@ -16,14 +16,25 @@ interface Props {
   career: CareerMatch;
   rank: number;
   locked?: boolean;
+  plan?: string;
+  sessionId?: string;
 }
 
-export function CareerCard({ career, rank, locked = false }: Props) {
+export function CareerCard({ career, rank, locked = false, plan, sessionId }: Props) {
   const [, navigate] = useLocation();
 
   const scoreColor = career.score >= 80 ? "#22c55e" : career.score >= 60 ? "var(--blue)" : "#f97316";
   const tendanceBadge = career.tendance?.includes("forte") ? "badge-green" :
     career.tendance?.includes("stable") ? "badge-purple" : "badge-orange";
+
+  const handleClick = () => {
+    if (locked) return;
+    const params = new URLSearchParams();
+    if (plan) params.set("plan", plan);
+    if (sessionId) params.set("session", sessionId);
+    const qs = params.toString();
+    navigate(`/careers/${career.id}${qs ? `?${qs}` : ""}`);
+  };
 
   return (
     <div
@@ -32,10 +43,13 @@ export function CareerCard({ career, rank, locked = false }: Props) {
         position: "relative",
         overflow: "hidden",
         cursor: locked ? "default" : "pointer",
-        filter: locked ? "blur(4px)" : "none",
+        filter: locked ? "blur(5px)" : "none",
         userSelect: locked ? "none" : "auto",
+        transition: "transform 0.15s, box-shadow 0.15s",
       }}
-      onClick={() => !locked && navigate(`/careers/${career.id}`)}
+      onClick={handleClick}
+      onMouseEnter={(e) => { if (!locked) (e.currentTarget as HTMLDivElement).style.transform = "translateY(-2px)"; }}
+      onMouseLeave={(e) => { if (!locked) (e.currentTarget as HTMLDivElement).style.transform = ""; }}
     >
       {rank <= 3 && (
         <div style={{
