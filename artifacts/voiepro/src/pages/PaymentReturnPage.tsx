@@ -12,7 +12,7 @@ export default function PaymentReturnPage({ type }: { type: "success" | "error" 
 
   useEffect(() => {
     const ref = new URLSearchParams(window.location.search).get("ref");
-    const stored = localStorage.getItem("jeko_payment_context");
+    const stored = localStorage.getItem("mobilemoney_payment_context");
 
     if (!ref && !stored) {
       setStatus(type === "error" ? "error" : "pending");
@@ -25,7 +25,7 @@ export default function PaymentReturnPage({ type }: { type: "success" | "error" 
     }
 
     if (type === "error") {
-      localStorage.removeItem("jeko_payment_context");
+      localStorage.removeItem("mobilemoney_payment_context");
       setStatus("error");
       return;
     }
@@ -37,11 +37,11 @@ export default function PaymentReturnPage({ type }: { type: "success" | "error" 
     if (context?.planId) setPlanId(context.planId);
     if (context?.sessionId) setSessionId(context.sessionId ?? null);
 
-    api.get<{ paid: boolean; planId: string }>(`/payments/jeko/status/${reference}`)
+    api.get<{ paid: boolean; planId: string }>(`/payments/geniuspay/status/${reference}`)
       .then((data) => {
         if (data.paid) {
           setPlanId(data.planId);
-          localStorage.removeItem("jeko_payment_context");
+          localStorage.removeItem("mobilemoney_payment_context");
           setStatus("success");
         } else {
           setStatus("pending");

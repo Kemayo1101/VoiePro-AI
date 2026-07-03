@@ -19,24 +19,24 @@ interface Props {
   onSuccess: (planId: string) => void;
 }
 
-type Step = "choose" | "paypal" | "jeko" | "jeko-redirect" | "processing" | "success";
+type Step = "choose" | "paypal" | "geniuspay" | "geniuspay-redirect" | "processing" | "success";
 
 const PAYPAL_CLIENT_ID =
   (import.meta.env.VITE_PAYPAL_CLIENT_ID as string) ||
   "ARiroUT4U1T8WPL4mr__LGLbWLmhlyxcTrPN7lEaATDXY446GOEnHUdPDlJDn1GPyxk6HRdV2LgwLN5c";
 
-const JEKO_PROVIDERS = [
-  { name: "Wave", icon: "🌊", color: "#1a9bf4" },
-  { name: "Orange Money", icon: "🟠", color: "#ff6600" },
-  { name: "MTN Mobile Money", icon: "🟡", color: "#ffcc00" },
-  { name: "Moov Money", icon: "🔵", color: "#0066cc" },
-  { name: "Djamo", icon: "💳", color: "#7c3aed" },
+const MOBILE_PROVIDERS = [
+  { name: "Wave", icon: "🌊" },
+  { name: "Orange Money", icon: "🟠" },
+  { name: "MTN Mobile Money", icon: "🟡" },
+  { name: "Moov Money", icon: "🔵" },
+  { name: "Carte bancaire", icon: "💳" },
 ];
 
 export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess }: Props) {
   const [step, setStep] = useState<Step>("choose");
   const [error, setError] = useState("");
-  const [jekoLoading, setJekoLoading] = useState(false);
+  const [gpLoading, setGpLoading] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const buttonsRendered = useRef(false);
 
@@ -97,26 +97,26 @@ export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess
     }).render("#paypal-button-container");
   }
 
-  /* ── Jeko Mobile Money ── */
-  async function startJekoPayment() {
-    setJekoLoading(true);
+  /* ── GeniusPay Mobile Money ── */
+  async function startGeniusPayPayment() {
+    setGpLoading(true);
     setError("");
     try {
       const { paymentUrl, reference } = await api.post<{ paymentUrl: string; reference: string }>(
-        "/payments/jeko/create",
+        "/payments/geniuspay/create",
         { uid, planId: plan.id, sessionId: sessionId ?? null, country: country ?? null },
       );
 
-      localStorage.setItem("jeko_payment_context", JSON.stringify({
+      localStorage.setItem("mobilemoney_payment_context", JSON.stringify({
         uid, planId: plan.id, sessionId: sessionId ?? null, reference,
       }));
 
-      setStep("jeko-redirect");
+      setStep("geniuspay-redirect");
       setTimeout(() => { window.location.href = paymentUrl; }, 1000);
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : "Erreur Mobile Money";
       setError(msg);
-      setJekoLoading(false);
+      setGpLoading(false);
     }
   }
 
@@ -172,7 +172,7 @@ export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess
                   background: "var(--bg-primary)", color: "var(--text-primary)", fontWeight: 600,
                   cursor: "pointer", fontSize: "0.95rem",
                 }}
-                onClick={() => { setError(""); setStep("jeko"); }}
+                onClick={() => { setError(""); setStep("geniuspay"); }}
               >
                 📱 Mobile Money (Wave, Orange, MTN…)
               </button>
@@ -215,8 +215,8 @@ export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess
           </>
         )}
 
-        {/* ── STEP: JEKO ── */}
-        {step === "jeko" && (
+        {/* ── STEP: GENIUSPAY ── */}
+        {step === "geniuspay" && (
           <>
             <div style={{ textAlign: "center", marginBottom: "1rem" }}>
               <div style={{ fontSize: "2.5rem", marginBottom: "0.25rem" }}>📱</div>
@@ -232,7 +232,7 @@ export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess
             </div>
 
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginBottom: "1.25rem", justifyContent: "center" }}>
-              {JEKO_PROVIDERS.map((p) => (
+              {MOBILE_PROVIDERS.map((p) => (
                 <div key={p.name} style={{ display: "flex", alignItems: "center", gap: "0.35rem", background: "var(--bg-secondary)", border: "1px solid var(--border)", borderRadius: "0.5rem", padding: "0.35rem 0.6rem", fontSize: "0.78rem" }}>
                   <span>{p.icon}</span>
                   <span style={{ color: "var(--text-secondary)" }}>{p.name}</span>
@@ -241,7 +241,7 @@ export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess
             </div>
 
             <div style={{ background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "0.5rem", padding: "0.75rem", marginBottom: "1.25rem", fontSize: "0.8rem", color: "var(--text-secondary)" }}>
-              🔒 Vous serez redirigé vers la page de paiement sécurisée Jeko pour finaliser votre achat sur votre téléphone.
+              🔒 Vous serez redirigé vers la page de paiement sécurisée GeniusPay. Choisissez votre opérateur (Wave, Orange, MTN, Moov…) et finalisez depuis votre téléphone.
             </div>
 
             {error && <p style={{ color: "#ef4444", fontSize: "0.875rem", marginBottom: "0.75rem", textAlign: "center" }}>{error}</p>}
@@ -249,10 +249,10 @@ export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess
             <button
               className="btn-primary"
               style={{ width: "100%", padding: "0.875rem" }}
-              onClick={startJekoPayment}
-              disabled={jekoLoading}
+              onClick={startGeniusPayPayment}
+              disabled={gpLoading}
             >
-              {jekoLoading ? "Création du paiement…" : "Continuer vers le paiement →"}
+              {gpLoading ? "Création du paiement…" : "Continuer vers le paiement →"}
             </button>
 
             <button
@@ -265,13 +265,13 @@ export function PaymentModal({ plan, uid, sessionId, country, onClose, onSuccess
           </>
         )}
 
-        {/* ── STEP: JEKO REDIRECT ── */}
-        {step === "jeko-redirect" && (
+        {/* ── STEP: GENIUSPAY REDIRECT ── */}
+        {step === "geniuspay-redirect" && (
           <div style={{ textAlign: "center", padding: "2rem 1rem" }}>
             <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>📲</div>
             <h3 style={{ color: "var(--text-primary)", marginBottom: "0.5rem" }}>Redirection en cours…</h3>
             <p style={{ color: "var(--text-secondary)", lineHeight: 1.6 }}>
-              Vous allez être redirigé vers la page de paiement mobile. Complétez le paiement sur votre téléphone.
+              Vous allez être redirigé vers la page GeniusPay. Choisissez votre opérateur et complétez le paiement.
             </p>
           </div>
         )}
