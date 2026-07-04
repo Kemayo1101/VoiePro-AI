@@ -44,33 +44,27 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
     setNumberValue(initialValue);
   }, [question.id]);
 
-  const handleSingleChoice = (val: string) => {
+  const handleToggleSingle = (val: string) => {
     setSelected(val);
-    onAnswer(val);
   };
 
-  const handleMultiChoice = (val: string) => {
-    const max = question.maxChoices ?? 99;
-    let next: string[];
+  const handleToggleMulti = (val: string) => {
+    const maxChoices = question.maxChoices ?? 99;
     if (multiSelected.includes(val)) {
-      next = multiSelected.filter((v) => v !== val);
-    } else if (multiSelected.length < max) {
-      next = [...multiSelected, val];
-    } else {
-      next = multiSelected;
+      setMultiSelected(multiSelected.filter((v) => v !== val));
+    } else if (multiSelected.length < maxChoices) {
+      setMultiSelected([...multiSelected, val]);
     }
-    setMultiSelected(next);
-    if (next.length > 0) onAnswer(next.join(","));
-  };
-
-  const handleScale = (val: number) => {
-    setScaleValue(val);
-    onAnswer(String(val));
   };
 
   const opts = question.options ?? [];
   const min = question.scaleMin ?? 1;
   const max = question.scaleMax ?? 5;
+
+  const isSingleType = question.type === "single_choice" || question.type === "dropdown" || question.type === "boolean" || question.type === "image_choice" || question.type === "scenario";
+  const isMultiType = question.type === "multi_choice" || question.type === "rank_top3" || question.type === "rank_top5";
+  const isScaleWithOptions = (question.type === "scale" || question.type === "scale_bipolar") && opts.length > 0;
+  const isScaleSlider = (question.type === "scale" || question.type === "scale_bipolar") && opts.length === 0;
 
   return (
     <div className="animate-fade-in" style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
@@ -80,13 +74,14 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
         </p>
       )}
 
-      {(question.type === "single_choice" || question.type === "dropdown" || question.type === "boolean" || question.type === "image_choice" || question.type === "scenario") && (
+      {/* ── SINGLE CHOICE (radio style) ── */}
+      {isSingleType && (
         <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
           {opts.map((opt) => (
             <button
               key={opt.valeur}
               className={`option-btn${selected === opt.valeur ? " selected" : ""}`}
-              onClick={() => handleSingleChoice(opt.valeur)}
+              onClick={() => handleToggleSingle(opt.valeur)}
             >
               <span style={{ marginRight: "0.5rem" }}>{selected === opt.valeur ? "●" : "○"}</span>
               {opt.label}
@@ -94,60 +89,80 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
           ))}
           {question.type === "boolean" && opts.length === 0 && (
             <>
-              <button className={`option-btn${selected === "oui" ? " selected" : ""}`} onClick={() => handleSingleChoice("oui")}>
+              <button className={`option-btn${selected === "oui" ? " selected" : ""}`} onClick={() => handleToggleSingle("oui")}>
                 <span style={{ marginRight: "0.5rem" }}>{selected === "oui" ? "●" : "○"}</span>Oui
               </button>
-              <button className={`option-btn${selected === "non" ? " selected" : ""}`} onClick={() => handleSingleChoice("non")}>
+              <button className={`option-btn${selected === "non" ? " selected" : ""}`} onClick={() => handleToggleSingle("non")}>
                 <span style={{ marginRight: "0.5rem" }}>{selected === "non" ? "●" : "○"}</span>Non
               </button>
             </>
           )}
+          <button
+            className="btn-primary"
+            style={{ marginTop: "1rem" }}
+            disabled={!selected}
+            onClick={() => { if (selected) onAnswer(selected); }}
+          >
+            Valider →
+          </button>
         </div>
       )}
 
-      {(question.type === "multi_choice" || question.type === "rank_top3" || question.type === "rank_top5") && (
-        <div>
-          {question.maxChoices && (
-            <p style={{ color: "var(--text-secondary)", fontSize: "0.85rem", marginBottom: "0.75rem" }}>
-              Sélectionnez jusqu'à {question.maxChoices} réponse(s) — {multiSelected.length}/{question.maxChoices}
-            </p>
-          )}
-          <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
-            {opts.map((opt) => (
-              <button
-                key={opt.valeur}
-                className={`option-btn${multiSelected.includes(opt.valeur) ? " selected" : ""}`}
-                onClick={() => handleMultiChoice(opt.valeur)}
-              >
-                <span style={{ marginRight: "0.5rem" }}>{multiSelected.includes(opt.valeur) ? "☑" : "☐"}</span>
-                {opt.label}
-              </button>
-            ))}
-          </div>
-          {multiSelected.length > 0 && (
-            <button className="btn-primary" style={{ marginTop: "1rem" }} onClick={() => onAnswer(multiSelected.join(","))}>
-              Valider
+      {/* ── MULTI CHOICE (checkbox style) ── */}
+      {isMultiType && (
+        <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
+          <p style={{ color: "var(--text-secondary)", fontSize: "0.85rem", margin: "0 0 0.75rem" }}>
+            {question.maxChoices
+              ? `Sélectionnez jusqu'à ${question.maxChoices} réponse(s) — ${multiSelected.length}/${question.maxChoices} sélectionnée(s)`
+              : `${multiSelected.length} sélectionnée(s)`}
+          </p>
+          {opts.map((opt) => (
+            <button
+              key={opt.valeur}
+              className={`option-btn${multiSelected.includes(opt.valeur) ? " selected" : ""}`}
+              onClick={() => handleToggleMulti(opt.valeur)}
+            >
+              <span style={{ marginRight: "0.5rem" }}>{multiSelected.includes(opt.valeur) ? "☑" : "☐"}</span>
+              {opt.label}
             </button>
-          )}
+          ))}
+          <button
+            className="btn-primary"
+            style={{ marginTop: "1rem" }}
+            disabled={multiSelected.length === 0}
+            onClick={() => { if (multiSelected.length > 0) onAnswer(multiSelected.join(",")); }}
+          >
+            Valider ({multiSelected.length} {multiSelected.length <= 1 ? "réponse" : "réponses"}) →
+          </button>
         </div>
       )}
 
-      {(question.type === "scale" || question.type === "scale_bipolar") && opts.length > 0 && (
+      {/* ── SCALE WITH TEXT OPTIONS ── */}
+      {isScaleWithOptions && (
         <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
           {opts.map((opt) => (
             <button
               key={opt.valeur}
               className={`option-btn${selected === opt.valeur ? " selected" : ""}`}
-              onClick={() => handleSingleChoice(opt.valeur)}
+              onClick={() => handleToggleSingle(opt.valeur)}
             >
               <span style={{ marginRight: "0.5rem" }}>{selected === opt.valeur ? "●" : "○"}</span>
               {opt.label}
             </button>
           ))}
+          <button
+            className="btn-primary"
+            style={{ marginTop: "1rem" }}
+            disabled={!selected}
+            onClick={() => { if (selected) onAnswer(selected); }}
+          >
+            Valider →
+          </button>
         </div>
       )}
 
-      {(question.type === "scale" || question.type === "scale_bipolar") && opts.length === 0 && (
+      {/* ── SCALE SLIDER (fallback, no options) ── */}
+      {isScaleSlider && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             {question.scaleLabels?.[0] && <span style={{ fontSize: "0.85rem", color: "var(--text-secondary)" }}>{question.scaleLabels[0]}</span>}
@@ -168,10 +183,13 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
               <span key={i} style={{ fontSize: "0.75rem", color: "var(--text-secondary)" }}>{min + i}</span>
             ))}
           </div>
-          <button className="btn-primary" onClick={() => handleScale(scaleValue)}>Valider → {scaleValue}/{max}</button>
+          <button className="btn-primary" onClick={() => onAnswer(String(scaleValue))}>
+            Valider → {scaleValue}/{max}
+          </button>
         </div>
       )}
 
+      {/* ── NUMBER ── */}
       {question.type === "number" && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           <input
@@ -182,11 +200,12 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
             style={{ fontSize: "1.25rem", textAlign: "center" }}
           />
           <button className="btn-primary" disabled={!numberValue} onClick={() => onAnswer(numberValue)}>
-            Valider
+            Valider →
           </button>
         </div>
       )}
 
+      {/* ── OPEN TEXT ── */}
       {question.type === "open_text" && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           <textarea
@@ -197,7 +216,7 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
             style={{ resize: "vertical" }}
           />
           <button className="btn-primary" disabled={!textValue.trim()} onClick={() => onAnswer(textValue.trim())}>
-            Valider
+            Valider →
           </button>
         </div>
       )}
