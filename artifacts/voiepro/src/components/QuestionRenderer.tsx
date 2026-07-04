@@ -132,7 +132,22 @@ export function QuestionRenderer({ question, onAnswer, initialValue = "" }: Prop
         </div>
       )}
 
-      {(question.type === "scale" || question.type === "scale_bipolar") && (
+      {(question.type === "scale" || question.type === "scale_bipolar") && opts.length > 0 && (
+        <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
+          {opts.map((opt) => (
+            <button
+              key={opt.valeur}
+              className={`option-btn${selected === opt.valeur ? " selected" : ""}`}
+              onClick={() => handleSingleChoice(opt.valeur)}
+            >
+              <span style={{ marginRight: "0.5rem" }}>{selected === opt.valeur ? "●" : "○"}</span>
+              {opt.label}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {(question.type === "scale" || question.type === "scale_bipolar") && opts.length === 0 && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             {question.scaleLabels?.[0] && <span style={{ fontSize: "0.85rem", color: "var(--text-secondary)" }}>{question.scaleLabels[0]}</span>}

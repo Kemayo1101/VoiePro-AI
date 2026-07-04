@@ -114,6 +114,17 @@ function parseAutomationRisk(menace?: unknown): number {
   return 35;
 }
 
+function fcfaToEur(fcfaStr: string): string {
+  const matches = fcfaStr.match(/\d[\d\s]*/g);
+  if (!matches) return "";
+  const nums = matches
+    .map((m) => parseInt(m.replace(/\s/g, ""), 10))
+    .filter((n) => !isNaN(n) && n > 1000);
+  if (nums.length === 0) return "";
+  const eur = nums.map((n) => Math.round(n / 655.957).toLocaleString("fr-FR"));
+  return eur.join(" – ") + " €";
+}
+
 function parsePct(s?: unknown): number {
   if (!s) return 0;
   const m = String(s).match(/(\d+)/);
@@ -680,14 +691,22 @@ export default function CareerDetailPage() {
           {/* FCFA detail */}
           {career.salairesFCFA && (
             <div className="card">
-              <h3 style={{ margin: "0 0 1rem", fontWeight: 700 }}>🇨🇮 Salaires en Côte d'Ivoire (FCFA)</h3>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "0.75rem" }}>
-                {Object.entries(career.salairesFCFA).filter(([, v]) => v && typeof v === "string").map(([k, v]) => (
-                  <div key={k} style={{ background: "var(--bg-primary)", borderRadius: "0.75rem", padding: "1rem", textAlign: "center" }}>
-                    <div style={{ fontWeight: 700, color: "var(--blue)", fontSize: "1.05rem" }}>{String(v)}</div>
-                    <div style={{ fontSize: "0.7rem", color: "var(--text-secondary)", marginTop: "0.2rem" }}>{k.replace(/_/g, " ")}</div>
-                  </div>
-                ))}
+              <h3 style={{ margin: "0 0 1rem", fontWeight: 700 }}>💶 Salaires (FCFA & Euros)</h3>
+              <p style={{ margin: "0 0 1rem", fontSize: "0.8rem", color: "var(--text-secondary)" }}>
+                1 € = 655,957 FCFA (taux officiel fixe)
+              </p>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.75rem" }}>
+                {Object.entries(career.salairesFCFA).filter(([, v]) => v && typeof v === "string").map(([k, v]) => {
+                  const fcfaStr = String(v);
+                  const eurStr = fcfaToEur(fcfaStr);
+                  return (
+                    <div key={k} style={{ background: "var(--bg-primary)", borderRadius: "0.75rem", padding: "1rem", textAlign: "center" }}>
+                      <div style={{ fontWeight: 700, color: "var(--blue)", fontSize: "1rem" }}>{fcfaStr} FCFA</div>
+                      {eurStr && <div style={{ fontWeight: 600, color: "#22c55e", fontSize: "0.9rem", marginTop: "0.25rem" }}>≈ {eurStr}</div>}
+                      <div style={{ fontSize: "0.7rem", color: "var(--text-secondary)", marginTop: "0.3rem" }}>{k.replace(/_/g, " ")}</div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           )}

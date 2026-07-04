@@ -30,6 +30,9 @@ export interface Question {
   scaleMin?: number;
   scaleMax?: number;
   scaleLabels?: string[];
+  echelle?: number;
+  pole_gauche?: string;
+  pole_droit?: string;
 }
 
 export interface Module {

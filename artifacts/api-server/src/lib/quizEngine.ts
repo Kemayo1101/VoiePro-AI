@@ -181,10 +181,13 @@ export function calculateDimensionScores(answers: Record<string, string>): Recor
     if (q.type === "scale" || q.type === "scale_bipolar") {
       const v = parseFloat(answer);
       if (!isNaN(v)) {
-        // Normalise to 0-10 range. Default scale is 1-5, so: (v - 1) / (5 - 1) * 10
+        // Normalise to 0-10 range.
+        // When q.options is an array (text choices added), use q.echelle for the max.
+        // When q.options is an object with min/max (old slider format), use those.
         const opts = q.options as { min?: number; max?: number } | null;
-        const scaleMin = (opts && typeof opts === "object" && !Array.isArray(opts) ? opts.min : null) ?? 1;
-        const scaleMax = (opts && typeof opts === "object" && !Array.isArray(opts) ? opts.max : null) ?? 5;
+        const isLegacySliderOpts = opts && typeof opts === "object" && !Array.isArray(opts);
+        const scaleMin = isLegacySliderOpts ? (opts!.min ?? 1) : 1;
+        const scaleMax = isLegacySliderOpts ? (opts!.max ?? 5) : (q.echelle ?? 5);
         const range = Math.max(1, scaleMax - scaleMin);
         score = ((v - scaleMin) / range) * 10;
       }

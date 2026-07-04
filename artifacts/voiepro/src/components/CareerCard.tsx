@@ -91,7 +91,14 @@ export function CareerCard({ career, rank, locked = false, plan, sessionId }: Pr
           <span className="badge badge-green">🎯 {career.tauxEmploi}% emploi</span>
         )}
         {career.salaireMoyen && (
-          <span className="badge badge-purple">💰 {career.salaireMoyen}</span>
+          <span className="badge badge-purple">💰 {(() => {
+            const matches = career.salaireMoyen.match(/\d[\d\s]*/g);
+            if (!matches) return career.salaireMoyen;
+            const nums = matches.map((m: string) => parseInt(m.replace(/\s/g, ""), 10)).filter((n: number) => !isNaN(n) && n > 1000);
+            if (nums.length === 0) return career.salaireMoyen;
+            const eur = nums.map((n: number) => Math.round(n / 655.957).toLocaleString("fr-FR")).join(" – ") + " €";
+            return eur;
+          })()}</span>
         )}
         {!locked && (
           <span style={{ marginLeft: "auto", fontSize: "0.8rem", color: "var(--blue)", fontWeight: 600 }}>

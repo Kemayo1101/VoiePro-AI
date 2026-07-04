@@ -352,24 +352,24 @@
           "type": "single_choice",
           "options": [
             {
-              "valeur": "150-300k",
-              "label": "150 000 – 300 000 FCFA / mois (survie / démarrage)"
+              "valeur": "230-460eur",
+              "label": "230 – 460 € / mois (démarrage / survie)"
             },
             {
-              "valeur": "300-600k",
-              "label": "300 000 – 600 000 FCFA / mois (confort)"
+              "valeur": "460-915eur",
+              "label": "460 – 915 € / mois (confort modéré)"
             },
             {
-              "valeur": "600k-1m",
-              "label": "600 000 – 1 000 000 FCFA / mois (ambition)"
+              "valeur": "915-1525eur",
+              "label": "915 – 1 525 € / mois (ambition)"
             },
             {
-              "valeur": "1-3m",
-              "label": "1 000 000 – 3 000 000 FCFA / mois (haute performance)"
+              "valeur": "1525-4575eur",
+              "label": "1 500 – 4 600 € / mois (haute performance)"
             },
             {
-              "valeur": "3m+",
-              "label": "Plus de 3 000 000 FCFA / mois (top 1%)"
+              "valeur": "4600eur+",
+              "label": "Plus de 4 600 € / mois (top 1%)"
             },
             {
               "valeur": "non_prioritaire",
@@ -488,7 +488,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Extraversion/Introversion (Big Five) — oriente vers métiers de contact ou d'analyse"
+          "impact_scoring": "Extraversion/Introversion (Big Five) — oriente vers métiers de contact ou d'analyse",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Je suis profondément introverti(e) — je me ressource uniquement seul(e)"
+            },
+            {
+              "valeur": "2",
+              "label": "Je préfère la solitude, mais j'apprécie les échanges ponctuels"
+            },
+            {
+              "valeur": "4",
+              "label": "Je m'adapte facilement — aussi à l'aise seul(e) qu'en groupe"
+            },
+            {
+              "valeur": "6",
+              "label": "Je préfère l'interaction — je m'éteins quand je suis trop isolé(e)"
+            },
+            {
+              "valeur": "7",
+              "label": "Je suis profondément extraverti(e) — je vis dans le collectif"
+            }
+          ]
         },
         {
           "id": "Q013",
@@ -752,7 +774,29 @@
           "echelle": 10,
           "obligatoire": true,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Appétit au risque — filtre entrepreneur/trader vs fonctionnaire/salarié stable"
+          "impact_scoring": "Appétit au risque — filtre entrepreneur/trader vs fonctionnaire/salarié stable",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Je fuis totalement le risque — la sécurité est non-négociable"
+            },
+            {
+              "valeur": "3",
+              "label": "Je préfère la sécurité, mais j'accepte un petit risque calculé"
+            },
+            {
+              "valeur": "5",
+              "label": "J'accepte un risque modéré si le rapport gain/risque est bon"
+            },
+            {
+              "valeur": "8",
+              "label": "Je suis à l'aise avec les risques importants"
+            },
+            {
+              "valeur": "10",
+              "label": "J'adore le risque — pas de grand gain sans audace"
+            }
+          ]
         },
         {
           "id": "Q022",
@@ -835,7 +879,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Autonomie vs conformisme social — détermine l'alignement possible avec les aspirations réelles"
+          "impact_scoring": "Autonomie vs conformisme social — détermine l'alignement possible avec les aspirations réelles",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Je m'en moque complètement — je suis ma propre voie"
+            },
+            {
+              "valeur": "2",
+              "label": "Je m'en préoccupe peu, ça n'influence pas mes choix"
+            },
+            {
+              "valeur": "4",
+              "label": "J'y suis modérément sensible selon les situations"
+            },
+            {
+              "valeur": "6",
+              "label": "C'est assez important pour moi dans mes décisions de carrière"
+            },
+            {
+              "valeur": "7",
+              "label": "L'opinion des autres est très importante dans mes choix professionnels"
+            }
+          ]
         },
         {
           "id": "Q025",
@@ -1060,7 +1126,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Détail vs big picture — essentiel pour distinguer comptable/chirurgien vs stratège/entrepreneur"
+          "impact_scoring": "Détail vs big picture — essentiel pour distinguer comptable/chirurgien vs stratège/entrepreneur",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Très attentif(ve) aux détails — rien ne m'échappe, je suis minutieux/se"
+            },
+            {
+              "valeur": "2",
+              "label": "Assez précis(e) — je soigne les détails importants"
+            },
+            {
+              "valeur": "4",
+              "label": "J'équilibre bien détails et vue d'ensemble selon les besoins"
+            },
+            {
+              "valeur": "6",
+              "label": "Je préfère la vue d'ensemble — les détails me ralentissent"
+            },
+            {
+              "valeur": "7",
+              "label": "Je préfère nettement la vue d'ensemble — les détails m'ennuient"
+            }
+          ]
         },
         {
           "id": "Q031",
@@ -1132,7 +1220,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Autonomie cognitive — distingue les profils freelance/entrepreneur des profils salariés encadrés"
+          "impact_scoring": "Autonomie cognitive — distingue les profils freelance/entrepreneur des profils salariés encadrés",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "J'ai besoin d'un cadre strict et de directives claires"
+            },
+            {
+              "valeur": "2",
+              "label": "Je préfère des directives, mais j'apprécie un peu de liberté"
+            },
+            {
+              "valeur": "4",
+              "label": "J'aime l'équilibre entre encadrement et autonomie"
+            },
+            {
+              "valeur": "6",
+              "label": "Je préfère l'autonomie, avec quelques repères de temps en temps"
+            },
+            {
+              "valeur": "7",
+              "label": "Je m'épanouis dans une totale liberté — j'organise tout moi-même"
+            }
+          ]
         },
         {
           "id": "Q034",
@@ -1143,7 +1253,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Créativité — différencie les profils exécutants des profils innovateurs"
+          "impact_scoring": "Créativité — différencie les profils exécutants des profils innovateurs",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Non — je suis meilleur(e) pour exécuter et optimiser que pour inventer"
+            },
+            {
+              "valeur": "2",
+              "label": "Peu créatif(ve) — j'améliore les idées existantes plutôt que j'en crée"
+            },
+            {
+              "valeur": "4",
+              "label": "Créatif(ve) de façon occasionnelle quand le contexte s'y prête"
+            },
+            {
+              "valeur": "6",
+              "label": "Assez créatif(ve) — j'aime proposer des idées nouvelles"
+            },
+            {
+              "valeur": "7",
+              "label": "Oui — j'ai constamment de nouvelles idées et j'aime innover"
+            }
+          ]
         },
         {
           "id": "Q035",
@@ -1428,7 +1560,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "valeurs",
-          "impact_scoring": "Besoin de prestige — favorise les métiers à haute visibilité sociale"
+          "impact_scoring": "Besoin de prestige — favorise les métiers à haute visibilité sociale",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Pas du tout — je préfère travailler dans l'ombre, sans visibilité"
+            },
+            {
+              "valeur": "2",
+              "label": "Peu important — le contenu du travail m'intéresse bien plus"
+            },
+            {
+              "valeur": "4",
+              "label": "Modérément — la reconnaissance est agréable sans être essentielle"
+            },
+            {
+              "valeur": "6",
+              "label": "Assez important — j'apprécie être reconnu(e) et valorisé(e)"
+            },
+            {
+              "valeur": "7",
+              "label": "Très important — je veux une carrière reconnue et socialement valorisée"
+            }
+          ]
         },
         {
           "id": "Q043",
@@ -1880,7 +2034,29 @@
           "echelle": 7,
           "obligatoire": false,
           "dimension_analysee": "valeurs",
-          "impact_scoring": "Sensibilité écologique — renforce les secteurs environnement, RSE, énergie renouvelable"
+          "impact_scoring": "Sensibilité écologique — renforce les secteurs environnement, RSE, énergie renouvelable",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Faible — l'écologie n'est pas une priorité dans mes choix professionnels"
+            },
+            {
+              "valeur": "2",
+              "label": "Légère — j'y suis sensible mais ça ne guide pas mes décisions"
+            },
+            {
+              "valeur": "4",
+              "label": "Modérée — c'est un critère parmi d'autres dans mon choix de métier"
+            },
+            {
+              "valeur": "6",
+              "label": "Forte — je préfère travailler pour une organisation responsable"
+            },
+            {
+              "valeur": "7",
+              "label": "Très forte — c'est impératif, je veux impérativement une organisation éco-responsable"
+            }
+          ]
         },
         {
           "id": "Q055",
@@ -1930,7 +2106,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "competences",
-          "impact_scoring": "Compétences maths — filtre les métiers nécessitant une forte numératie (finance, ingénierie, IA)"
+          "impact_scoring": "Compétences maths — filtre les métiers nécessitant une forte numératie (finance, ingénierie, IA)",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Très faibles — je fuis les chiffres et les formules"
+            },
+            {
+              "valeur": "2",
+              "label": "Basiques — je maîtrise les calculs courants du quotidien"
+            },
+            {
+              "valeur": "4",
+              "label": "Correctes — bonne maîtrise des mathématiques du lycée"
+            },
+            {
+              "valeur": "6",
+              "label": "Bonnes — j'aime les problèmes logiques et quantitatifs"
+            },
+            {
+              "valeur": "7",
+              "label": "Excellentes — j'adore les maths et les problèmes complexes"
+            }
+          ]
         },
         {
           "id": "Q057",
@@ -1941,7 +2139,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "competences",
-          "impact_scoring": "Compétences rédactionnelles — essentielles pour droit, communication, journalisme, conseil"
+          "impact_scoring": "Compétences rédactionnelles — essentielles pour droit, communication, journalisme, conseil",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Très faibles — l'écriture est un effort constant pour moi"
+            },
+            {
+              "valeur": "2",
+              "label": "Basiques — j'écris correctement mais sans aisance particulière"
+            },
+            {
+              "valeur": "4",
+              "label": "Correctes — j'écris clairement ce que je pense"
+            },
+            {
+              "valeur": "6",
+              "label": "Bonnes — j'écris avec fluidité, structure et clarté"
+            },
+            {
+              "valeur": "7",
+              "label": "Excellentes — j'écris avec style, précision et impact"
+            }
+          ]
         },
         {
           "id": "Q058",
@@ -1952,7 +2172,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "competences",
-          "impact_scoring": "Communication orale — critique pour commercial, manager, avocat, enseignant, médecin"
+          "impact_scoring": "Communication orale — critique pour commercial, manager, avocat, enseignant, médecin",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Très faible — je suis très mal à l'aise à l'oral"
+            },
+            {
+              "valeur": "2",
+              "label": "Faible — je m'exprime mais avec effort et difficulté"
+            },
+            {
+              "valeur": "4",
+              "label": "Correcte — je communique bien en petits groupes ou en tête-à-tête"
+            },
+            {
+              "valeur": "6",
+              "label": "Bonne — je présente et argumente sans problème"
+            },
+            {
+              "valeur": "7",
+              "label": "Excellente — je suis à l'aise face à un public et je convaincs facilement"
+            }
+          ]
         },
         {
           "id": "Q059",
@@ -2087,7 +2329,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "competences",
-          "impact_scoring": "Compétences créatives — essentielles pour les métiers du design, art, communication"
+          "impact_scoring": "Compétences créatives — essentielles pour les métiers du design, art, communication",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Aucune — je ne pratique aucune activité créative technique"
+            },
+            {
+              "valeur": "2",
+              "label": "Basiques — quelques notions en hobby (photo, dessin amateur…)"
+            },
+            {
+              "valeur": "4",
+              "label": "Intermédiaires — je pratique régulièrement un domaine créatif"
+            },
+            {
+              "valeur": "6",
+              "label": "Avancées — mon niveau est reconnu, j'ai un portfolio ou des réalisations"
+            },
+            {
+              "valeur": "7",
+              "label": "Professionnelles — je crée avec un niveau de qualité expert ou semi-pro"
+            }
+          ]
         },
         {
           "id": "Q064",
@@ -2464,7 +2728,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "objectifs",
-          "impact_scoring": "Niveau de clarté — calibre la profondeur d'exploration nécessaire"
+          "impact_scoring": "Niveau de clarté — calibre la profondeur d'exploration nécessaire",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Aucune clarté — je suis complètement perdu(e) sur ma voie"
+            },
+            {
+              "valeur": "2",
+              "label": "Vague — j'ai quelques pistes mais rien de défini"
+            },
+            {
+              "valeur": "4",
+              "label": "Partielle — j'ai des idées mais pas encore de direction claire"
+            },
+            {
+              "valeur": "6",
+              "label": "Bonne — j'ai une direction, j'affine les détails"
+            },
+            {
+              "valeur": "7",
+              "label": "Totale — je sais exactement ce que je veux, j'ai besoin de validation"
+            }
+          ]
         },
         {
           "id": "Q076",
@@ -2819,7 +3105,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "style_travail",
-          "impact_scoring": "Multitâche vs monotâche — déterminant pour entrepreneur (multitâche) vs spécialiste (monotâche)"
+          "impact_scoring": "Multitâche vs monotâche — déterminant pour entrepreneur (multitâche) vs spécialiste (monotâche)",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Je suis bien plus efficace sur une seule chose à la fois"
+            },
+            {
+              "valeur": "2",
+              "label": "Je préfère me concentrer, avec quelques tâches parallèles à la marge"
+            },
+            {
+              "valeur": "4",
+              "label": "J'adapte selon les besoins sans réelle préférence"
+            },
+            {
+              "valeur": "6",
+              "label": "Je jongle bien avec plusieurs sujets en général"
+            },
+            {
+              "valeur": "7",
+              "label": "Je jongle naturellement avec de nombreux sujets simultanément"
+            }
+          ]
         },
         {
           "id": "Q088",
@@ -2903,7 +3211,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "interets",
-          "impact_scoring": "Spécialiste vs généraliste — oriente vers les métiers d'expertise ou de management généraliste"
+          "impact_scoring": "Spécialiste vs généraliste — oriente vers les métiers d'expertise ou de management généraliste",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Ultra-spécialiste — maîtriser une chose mieux que quiconque"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt spécialiste, avec quelques compétences secondaires"
+            },
+            {
+              "valeur": "4",
+              "label": "Un équilibre entre expertise et polyvalence"
+            },
+            {
+              "valeur": "6",
+              "label": "Plutôt généraliste, avec une ou deux spécialités"
+            },
+            {
+              "valeur": "7",
+              "label": "Généraliste — être utile dans de nombreux domaines différents"
+            }
+          ]
         },
         {
           "id": "Q091",
@@ -3096,7 +3426,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Concret vs abstrait — distingue les ingénieurs de terrain des stratèges théoriques"
+          "impact_scoring": "Concret vs abstrait — distingue les ingénieurs de terrain des stratèges théoriques",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Problèmes très concrets — ce que je fais doit être visible et tangible"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt concret, avec une part d'analyse"
+            },
+            {
+              "valeur": "4",
+              "label": "J'aime autant les problèmes concrets qu'abstraits"
+            },
+            {
+              "valeur": "6",
+              "label": "Plutôt abstrait — j'aime analyser, modéliser et conceptualiser"
+            },
+            {
+              "valeur": "7",
+              "label": "Problèmes abstraits — j'aime les idées, les concepts, la théorie pure"
+            }
+          ]
         },
         {
           "id": "Q097",
@@ -3245,7 +3597,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Empathie cognitive — essentielle pour médecin, psychologue, manager, commercial, thérapeute"
+          "impact_scoring": "Empathie cognitive — essentielle pour médecin, psychologue, manager, commercial, thérapeute",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Peu — j'ai souvent du mal à lire les émotions des autres"
+            },
+            {
+              "valeur": "2",
+              "label": "Un peu — je perçois les émotions très visibles ou extrêmes"
+            },
+            {
+              "valeur": "4",
+              "label": "Moyennement — je capte les signaux émotionnels évidents"
+            },
+            {
+              "valeur": "6",
+              "label": "Bien — je perçois souvent les états émotionnels sans qu'on me le dise"
+            },
+            {
+              "valeur": "7",
+              "label": "Très bien — je perçois naturellement et avec finesse les états émotionnels"
+            }
+          ]
         },
         {
           "id": "Q102",
@@ -3286,7 +3660,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Rapport à la vulnérabilité — informe sur la compatibilité avec des cultures de collaboration"
+          "impact_scoring": "Rapport à la vulnérabilité — informe sur la compatibilité avec des cultures de collaboration",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Non — je préfère me débrouiller seul(e), demander de l'aide me semble une faiblesse"
+            },
+            {
+              "valeur": "2",
+              "label": "Rarement — j'essaie tout seul d'abord, longtemps"
+            },
+            {
+              "valeur": "4",
+              "label": "Parfois — si la situation l'exige vraiment"
+            },
+            {
+              "valeur": "6",
+              "label": "Souvent — j'estime que c'est plus efficace de demander"
+            },
+            {
+              "valeur": "7",
+              "label": "Oui — demander de l'aide est un signe d'intelligence et d'efficacité"
+            }
+          ]
         },
         {
           "id": "Q104",
@@ -3452,7 +3848,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Aptitude pédagogique — essentielle pour enseignant, formateur, manager, médecin"
+          "impact_scoring": "Aptitude pédagogique — essentielle pour enseignant, formateur, manager, médecin",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Non — j'ai peu de patience pour enseigner ou expliquer"
+            },
+            {
+              "valeur": "2",
+              "label": "Peu — j'explique si nécessaire mais ça ne m'attire pas"
+            },
+            {
+              "valeur": "4",
+              "label": "Moyennement — j'explique correctement quand il le faut"
+            },
+            {
+              "valeur": "6",
+              "label": "Bien — j'aime transmettre et j'y arrive avec aisance"
+            },
+            {
+              "valeur": "7",
+              "label": "Oui — j'adore transmettre et j'ai naturellement le don d'expliquer"
+            }
+          ]
         },
         {
           "id": "Q110",
@@ -3502,7 +3920,29 @@
           "echelle": 7,
           "obligatoire": true,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Logique vs intuition — différencie les profils analytiques des profils créatifs/relationnels"
+          "impact_scoring": "Logique vs intuition — différencie les profils analytiques des profils créatifs/relationnels",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Pure logique — je décide uniquement sur des faits et des données"
+            },
+            {
+              "valeur": "2",
+              "label": "Surtout logique, avec une petite part d'intuition"
+            },
+            {
+              "valeur": "4",
+              "label": "Un équilibre entre logique et intuition selon les situations"
+            },
+            {
+              "valeur": "6",
+              "label": "Surtout intuition, validée par la logique quand possible"
+            },
+            {
+              "valeur": "7",
+              "label": "Pure intuition — je fais confiance à mon ressenti avant tout"
+            }
+          ]
         },
         {
           "id": "Q112",
@@ -3676,7 +4116,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "valeurs",
-          "impact_scoring": "Flash test valeurs — complète et affine le profil valeurs"
+          "impact_scoring": "Flash test valeurs — complète et affine le profil valeurs",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Sens avant tout — je travaillerais gratuitement si j'adorais ce que je fais"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt sens — l'argent compte mais ne me suffit pas"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre sens et rémunération"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt argent — la rémunération est un critère majeur"
+            },
+            {
+              "valeur": "5",
+              "label": "Argent d'abord — je ferai n'importe quoi si c'est bien payé"
+            }
+          ]
         },
         {
           "id": "Q122",
@@ -3687,7 +4149,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Flash test collaboration"
+          "impact_scoring": "Flash test collaboration",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Seul(e) — je performe mieux sans dépendre des autres"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt seul(e), avec quelques interactions ponctuelles"
+            },
+            {
+              "valeur": "3",
+              "label": "Un mix équilibré entre travail solo et collaboration"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt en équipe — j'aime collaborer et créer avec les autres"
+            },
+            {
+              "valeur": "5",
+              "label": "En équipe totalement — je ne m'épanouis que dans le collectif"
+            }
+          ]
         },
         {
           "id": "Q123",
@@ -3698,7 +4182,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "valeurs",
-          "impact_scoring": "Flash test sécurité vs autonomie"
+          "impact_scoring": "Flash test sécurité vs autonomie",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Stabilité totale — je veux prévoir et ne pas avoir de surprises"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt stabilité, avec un peu de flexibilité"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre stabilité et liberté"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt liberté — j'aime choisir comment et quand je travaille"
+            },
+            {
+              "valeur": "5",
+              "label": "Liberté totale — je veux choisir chaque jour comment je travaille"
+            }
+          ]
         },
         {
           "id": "Q124",
@@ -3709,7 +4215,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Flash test créativité vs exécution"
+          "impact_scoring": "Flash test créativité vs exécution",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Exécuter — j'excelle dans la mise en œuvre et l'optimisation"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt exécuter, avec quelques idées à proposer"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre création et mise en œuvre"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt créer — j'aime concevoir avant tout"
+            },
+            {
+              "valeur": "5",
+              "label": "Créer — j'ai besoin de concevoir et d'innover constamment"
+            }
+          ]
         },
         {
           "id": "Q125",
@@ -3720,7 +4248,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Flash test leadership"
+          "impact_scoring": "Flash test leadership",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Follower — j'excelle dans le soutien et l'exécution des décisions"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt suiveuse/suiveur, avec des prises d'initiative ponctuelles"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre — je dirige parfois, soutiens d'autres fois"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt leader — j'aime guider et influencer"
+            },
+            {
+              "valeur": "5",
+              "label": "Leader — j'ai besoin d'être au front, de décider et d'influencer"
+            }
+          ]
         },
         {
           "id": "Q126",
@@ -3731,7 +4281,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Flash test orientation temporelle"
+          "impact_scoring": "Flash test orientation temporelle",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Aujourd'hui — je veux des résultats immédiats, concrets"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt maintenant, mais avec une vision à court terme"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre résultats immédiats et investissement futur"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt demain — j'investis dans la durée"
+            },
+            {
+              "valeur": "5",
+              "label": "Demain — j'investis maintenant pour un futur meilleur"
+            }
+          ]
         },
         {
           "id": "Q127",
@@ -3742,7 +4314,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "objectifs",
-          "impact_scoring": "Flash test ambitions géographiques"
+          "impact_scoring": "Flash test ambitions géographiques",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Local — je veux construire ici, ancré(e) dans ma communauté"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt local, ouvert(e) à quelques opportunités régionales"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre ancrage local et ouverture internationale"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt international — j'aime les contextes multiculturels"
+            },
+            {
+              "valeur": "5",
+              "label": "International — je me vois sur la scène mondiale"
+            }
+          ]
         },
         {
           "id": "Q128",
@@ -3753,7 +4347,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "aptitudes_cognitives",
-          "impact_scoring": "Flash test manuel vs intellectuel"
+          "impact_scoring": "Flash test manuel vs intellectuel",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Mains — je préfère travailler concrètement et physiquement"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt mains, avec une part d'analyse"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre travail manuel et intellectuel"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt tête — j'analyse, conceptualise et planifie"
+            },
+            {
+              "valeur": "5",
+              "label": "Tête — je préfère réfléchir, analyser et concevoir"
+            }
+          ]
         },
         {
           "id": "Q129",
@@ -3764,7 +4380,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "personnalite",
-          "impact_scoring": "Flash test aversion au risque"
+          "impact_scoring": "Flash test aversion au risque",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Sécurité absolue — je protège ce que j'ai avant tout"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt sécurité, mais j'accepte de petits risques calculés"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre sécurité et prise de risque"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt risque — j'ose quand les opportunités sont bonnes"
+            },
+            {
+              "valeur": "5",
+              "label": "Risque assumé — pas de grand gain sans grand risque"
+            }
+          ]
         },
         {
           "id": "Q130",
@@ -3775,7 +4413,29 @@
           "echelle": 5,
           "obligatoire": false,
           "dimension_analysee": "valeurs",
-          "impact_scoring": "Flash test altruisme vs individualisme"
+          "impact_scoring": "Flash test altruisme vs individualisme",
+          "options": [
+            {
+              "valeur": "1",
+              "label": "Impact social — ma réussite se mesure à l'aide que j'apporte aux autres"
+            },
+            {
+              "valeur": "2",
+              "label": "Plutôt impact, mais la réussite personnelle compte aussi"
+            },
+            {
+              "valeur": "3",
+              "label": "Un équilibre entre impact collectif et réussite personnelle"
+            },
+            {
+              "valeur": "4",
+              "label": "Plutôt réussite personnelle, avec une dimension sociale"
+            },
+            {
+              "valeur": "5",
+              "label": "Réussite personnelle — je veux exceller pour moi d'abord"
+            }
+          ]
         },
         {
           "id": "Q131",
