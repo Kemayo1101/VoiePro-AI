@@ -171,6 +171,7 @@ export default function CareerDetailPage() {
   const canSeeMarket = planAtLeast(effectivePlan, "formations");
   const canSeeSimulator = planAtLeast(effectivePlan, "premium");
   const canSeeSalary = planAtLeast(effectivePlan, "premium");
+  const canSeePlanAction = planAtLeast(effectivePlan, "premium");
 
   useEffect(() => {
     api.get<CareerDetail>(`/careers/${careerId}`)
@@ -235,7 +236,7 @@ export default function CareerDetailPage() {
     { key: "market", label: `📈 Tendances${!canSeeMarket ? " 🔒" : ""}`, locked: !canSeeMarket },
     { key: "simulator", label: `🔮 Simulateur${!canSeeSimulator ? " 🔒" : ""}`, locked: !canSeeSimulator },
     { key: "salary", label: `💰 Salaires${!canSeeSalary ? " 🔒" : ""}`, locked: !canSeeSalary },
-    { key: "action", label: "🗺️ Plan d'action", locked: false },
+    { key: "action", label: `🗺️ Plan d'action${!canSeePlanAction ? " 🔒" : ""}`, locked: !canSeePlanAction },
   ] as const;
 
   const salaryCountries = Object.entries(career.salairesByCountry).filter(([, v]) => v?.moyen);
@@ -739,7 +740,15 @@ export default function CareerDetailPage() {
       {/* ═══════════════════════════════════════════════════════ */}
       {/* ── PLAN D'ACTION ── */}
       {/* ═══════════════════════════════════════════════════════ */}
-      {activeTab === "action" && (
+      {activeTab === "action" && !canSeePlanAction && (
+        <LockedTabOverlay
+          message="Plan d'action personnalisé verrouillé"
+          planName="Pack Premium"
+          price="€7,99"
+          onUpgrade={() => window.history.back()}
+        />
+      )}
+      {activeTab === "action" && canSeePlanAction && (
         <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
           <div className="card">
             <h3 style={{ margin: "0 0 0.5rem", fontWeight: 700 }}>🗺️ Plan d'action 12 mois</h3>
