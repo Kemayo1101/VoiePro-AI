@@ -26,12 +26,25 @@ if (!basePath) {
   );
 }
 
+// Resolve the public site URL for SEO/OG tags.
+// REPLIT_DOMAINS is set by Replit in both dev and production environments.
+const replitDomain = process.env.REPLIT_DOMAINS?.split(",")[0]?.trim();
+const siteUrl = replitDomain ? `https://${replitDomain}` : "https://voiepro.replit.app";
+
+const injectSiteUrl = () => ({
+  name: "inject-site-url",
+  transformIndexHtml(html: string) {
+    return html.replace(/__SITE_URL__/g, siteUrl);
+  },
+});
+
 export default defineConfig({
   base: basePath,
   plugins: [
     react(),
     tailwindcss(),
     runtimeErrorOverlay(),
+    injectSiteUrl(),
     ...(process.env.NODE_ENV !== "production" &&
     process.env.REPL_ID !== undefined
       ? [
